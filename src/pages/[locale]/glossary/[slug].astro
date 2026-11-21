@@ -1,0 +1,55 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ContentArticle from '../../../components/ContentArticle.astro';
+import { getSorted, getBySlug, resolveRelated, entrySlug } from '../../../lib/content';
+import { t, type Locale } from '../../../i18n';
+import { PREFIXED_LOCALES } from '../../../i18n/routing';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const locale of PREFIXED_LOCALES) {
+    const entries = await getSorted('glossary', locale);
+    const fallback = entries.length ? entries : await getSorted('glossary', 'zh');
+    for (const entry of fallback) {
+      const slug = entrySlug(entry.id);
+      const localized = (await getBySlug('glossary', slug, locale)) ?? entry;
+      paths.push({
+        params: { locale, slug },
+        props: { locale, entry: localized },
+      });
+    }
+  }
+  return paths;
+}
+
+const { locale, entry } = Astro.props as { locale: Locale; entry: NonNullable<Awaited<ReturnType<typeof getBySlug>>> };
+const { Content } = await render(entry);
+const related = await resolveRelated('glossary', entry.data.related, locale);
+const ui = t(locale);
+const slug = entrySlug(entry.id);
+const canonical = `/glossary/${slug}/`;
+---
+
+<BaseLayout
+  locale={locale}
+  title={entry.data.title}
+  description={entry.data.description}
+  canonical={canonical}
+  article
+  articleHeadline={entry.data.h1}
+  datePublished={entry.data.updated}
+  dateModified={entry.data.updated}
+  sources={entry.data.sources}
+  reviewedBy={entry.data.reviewedBy}
+  breadcrumbs={[
+    { name: ui.breadcrumbHome, path: '/' },
+    { name: ui.kindGlossary, path: '/glossary/' },
+    { name: entry.data.h1, path: canonical },
+  ]}
+  speakable
+>
+  <ContentArticle kind="glossary" entry={entry} related={related} locale={locale}>
+    <Content />
+  </ContentArticle>
+</BaseLayout>

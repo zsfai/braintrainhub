@@ -3,6 +3,7 @@ import ToolPageShell from '../ToolPageShell.astro';
 import SchulteTool from '../tools/SchulteTool.astro';
 import ReactionTool from '../tools/ReactionTool.astro';
 import NBackTool from '../tools/NBackTool.astro';
+import DualNBackTool from '../tools/DualNBackTool.astro';
 import StroopTool from '../tools/StroopTool.astro';
 import FocusTimerTool from '../tools/FocusTimerTool.astro';
 import { getToolPage, toolCanonical, type ToolSlug } from '../../lib/tool-pages';
@@ -30,11 +31,14 @@ const toolPath = toolCanonical(slug);
   methodLabel={page.methodLabel}
   planHref={page.planHref}
   planLabel={page.planLabel}
+  evidenceHref={page.evidenceHref}
+  evidenceLabel={page.evidenceLabel}
   toolPath={toolPath}
 >
   {slug === 'schulte' && <SchulteTool locale={locale} />}
   {slug === 'reaction' && <ReactionTool locale={locale} />}
   {slug === 'n-back' && <NBackTool locale={locale} />}
+  {slug === 'dual-nback' && <DualNBackTool locale={locale} />}
   {slug === 'stroop' && <StroopTool locale={locale} />}
   {slug === 'focus-timer' && <FocusTimerTool locale={locale} />}
 </ToolPageShell>

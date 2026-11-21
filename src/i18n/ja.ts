@@ -5,6 +5,7 @@ export const ja: UiDict = {
   tagline: '認知トレーニングと集中力の再構築',
   nav: [
     { href: '/tools/', label: 'ツール' },
+    { href: '/guides/', label: 'ガイド' },
     { href: '/principles/', label: '原理' },
     { href: '/methods/', label: '方法' },
     { href: '/plans/', label: 'プラン' },
@@ -44,6 +45,16 @@ export const ja: UiDict = {
   kindMethods: '方法',
   kindPlans: 'プラン',
   kindTools: 'ツール',
+  kindGuides: 'ガイド',
+  kindGlossary: '用語集',
+  toolEvidence: '証拠と期待',
+  evidenceHonestyTitle: '証拠についての誠実な説明',
+  evidenceHonestyBody:
+    '近転移（練習した課題の上達）は明確なことが多い一方、IQや日常集中への遠転移は弱いか議論中です。医療ではありません。',
+  progressTitle: '最近の進捗',
+  editorialPolicy: '編集方針',
+  sourcesLabel: '情報源の基準',
+  contactLabel: '連絡',
   toolHowTo: 'このツールの使い方',
   toolPrinciple: '原理',
   toolMethod: '方法',
@@ -91,6 +102,10 @@ export const ja: UiDict = {
     ],
     principlesBody:
       '認知トレーニング、注意練習、習慣再構築、教育などの表現を用います。持続的な苦痛がある場合は専門家に相談してください。',
+    editorialBody: '仕組み・何を鍛える/鍛えない・近遠転移の境界を明確に。恐怖マーケティングはしません。',
+    sourcesBody: '査読論文・メタ分析・教科書的レビューを優先。不確実な点は明記します。',
+    updatePolicyBody: 'ガイドと原理は証拠と製品更新に合わせて改訂します。',
+    contactBody: '誤字・リンク切れは hello@braintrainlab.com（医療相談不可）。',
   },
   faq: {
     title: 'FAQ',

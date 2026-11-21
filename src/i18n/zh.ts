@@ -5,6 +5,7 @@ export const zh: UiDict = {
   tagline: '认知训练与专注节律重建',
   nav: [
     { href: '/tools/', label: '训练工具' },
+    { href: '/guides/', label: '指南' },
     { href: '/principles/', label: '原理科普' },
     { href: '/methods/', label: '方法手段' },
     { href: '/plans/', label: '训练计划' },
@@ -44,24 +45,34 @@ export const zh: UiDict = {
   kindMethods: '方法手段',
   kindPlans: '训练计划',
   kindTools: '训练工具',
+  kindGuides: '专业指南',
+  kindGlossary: '术语表',
   toolHowTo: '怎么用这个工具',
   toolPrinciple: '原理',
   toolMethod: '方法',
   toolPlan: '计划',
+  toolEvidence: '证据与预期',
   viewAllPrinciples: '查看全部原理',
   viewAllFaq: '查看全部常见问题',
   relatedToolsTitle: '相关训练工具',
   updatedOn: '更新于',
+  evidenceHonestyTitle: '证据诚实声明',
+  evidenceHonestyBody:
+    '近迁移（练什么涨什么）通常明确；远迁移到智商、学业或日常专注的证据普遍较弱或有争议。本站工具用于专项练习与节律重建，不构成医疗或诊断。',
+  progressTitle: '近期进步曲线',
+  editorialPolicy: '编辑原则',
+  sourcesLabel: '主要信息来源标准',
+  contactLabel: '联系',
   home: {
-    title: 'BrainTrainLab',
+    title: 'BrainTrainLab｜专注力训练与认知训练工具',
     metaDescription:
-      'BrainTrainLab：在线认知训练、原理科普与可执行计划，帮助从短视频碎片化中重建专注与生活节律。',
+      'BrainTrainLab：在线专注力训练、认知训练工具、原理科普与可执行计划，帮助从短视频碎片化中重建专注与生活节律。',
     directAnswer:
       'BrainTrainLab 提供浏览器内认知训练、原理科普与可执行计划，面向短视频碎片化后的专注力与节律重建；内容仅供科普，非医疗服务。',
     heroLead:
       '短视频抽走的注意力，可以用训练与节律一点点找回来。这里有工具、原理与计划——只做专业科普，不做医疗承诺。',
     sectionTrain: '从训练开始',
-    sectionTrainLead: '五个在线工具，覆盖注意力、反应、工作记忆、抑制控制与专注节律。',
+    sectionTrainLead: '在线工具覆盖注意力、反应、工作记忆、抑制控制、Dual N-Back 与专注节律。',
     sectionPrinciples: '先懂原理',
     sectionPrinciplesLead: '理解注意系统、奖赏回路与认知负荷，选练习才不盲目。',
     sectionPlans: '跟着计划走',
@@ -73,15 +84,15 @@ export const zh: UiDict = {
   },
   about: {
     title: '关于 BrainTrainLab',
-    metaDescription: 'BrainTrainLab 的使命、内容边界与非医疗声明。',
+    metaDescription: 'BrainTrainLab 的使命、编辑原则、更新政策、信息来源标准与非医疗声明。',
     directAnswer:
       'BrainTrainLab 汇集认知训练工具、方法手段与原理科普，帮助重建专注与生活节律；具体边界见下文「我们做什么 / 我们不做什么」。',
     weDo: '我们做什么',
     weDont: '我们不做什么',
     principles: '内容原则',
     weDoItems: [
-      '可在线练习的认知训练工具（注意力、工作记忆、抑制控制、节律）',
-      '行为与认知科学取向的原理科普',
+      '可在线练习的认知训练工具（注意力、工作记忆、抑制控制、Dual N-Back、节律）',
+      '行为与认知科学取向的原理科普与证据指南',
       '环境、习惯与日程层面的方法手段',
       '把上述内容串起来的训练计划',
     ],
@@ -92,6 +103,14 @@ export const zh: UiDict = {
     ],
     principlesBody:
       '文案统一使用「认知训练 / 注意力练习 / 习惯重建 / 科普」等表述。涉及睡眠、动机与注意机制时，仅讨论表现与自我管理层面。若你正经历持续且严重的困扰，请寻求合格专业人士帮助。',
+    editorialBody:
+      '优先写清机制、练什么/不练什么、近迁移与远迁移边界；避免恐吓营销与「治愈大脑」话术。重大改写会更新文内日期，并尽量保留可核对的参考文献。',
+    sourcesBody:
+      '优先引用同行评议论文、荟萃分析与教科书级综述（如注意网络、工作记忆、认知负荷、睡眠与行为习惯领域）。二手科普需可追溯到原始研究；不确定处明确写「证据不足/有争议」。',
+    updatePolicyBody:
+      '指南与原理随证据综述与产品迭代更新；工具页在功能变更时同步修订使用说明与合理预期。FAQ 与 About 记录边界政策变更。',
+    contactBody:
+      '反馈笔误、死链或证据表述：请发邮件至 hello@braintrainlab.com（请勿发送医疗咨询）。我们按编辑原则核对后修正。',
   },
   faq: {
     title: '常见问题',
@@ -101,7 +120,7 @@ export const zh: UiDict = {
   },
   toolsIndex: {
     title: '训练工具',
-    metaDescription: '在线认知训练：舒尔特方格、反应时、N-Back、斯特鲁普与专注计时。',
+    metaDescription: '在线认知训练：舒尔特方格、反应时、N-Back、Dual N-Back、斯特鲁普与专注计时。',
     lead: '选一个今天能完成的练习。成绩保存在本机浏览器，可随时重置。',
   },
   notFound: {

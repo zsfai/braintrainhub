@@ -46,14 +46,23 @@ export type UiDict = {
   kindMethods: string;
   kindPlans: string;
   kindTools: string;
+  kindGuides: string;
+  kindGlossary: string;
   toolHowTo: string;
   toolPrinciple: string;
   toolMethod: string;
   toolPlan: string;
+  toolEvidence: string;
   viewAllPrinciples: string;
   viewAllFaq: string;
   relatedToolsTitle: string;
   updatedOn: string;
+  evidenceHonestyTitle: string;
+  evidenceHonestyBody: string;
+  progressTitle: string;
+  editorialPolicy: string;
+  sourcesLabel: string;
+  contactLabel: string;
   home: {
     heroLead: string;
     sectionTrain: string;
@@ -80,6 +89,10 @@ export type UiDict = {
     weDoItems: string[];
     weDontItems: string[];
     principlesBody: string;
+    editorialBody: string;
+    sourcesBody: string;
+    updatePolicyBody: string;
+    contactBody: string;
   };
   faq: {
     title: string;

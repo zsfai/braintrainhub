@@ -100,45 +100,109 @@ const data: Record<ContentKind | 'tools', Record<Locale, CollectionCopy>> = {
       lead: 'Выберите план под текущее состояние. Регулярность важнее.',
     },
   },
+  guides: {
+    zh: {
+      title: '专业指南',
+      description: '认知训练证据、N-Back/Dual N-Back、舒尔特方格、短视频专注重置与深度工作指南。',
+      lead: '指南把证据、合理预期与可执行步骤写清楚，并链回工具与计划——只做专业科普，不做医疗承诺。',
+    },
+    en: {
+      title: 'Guides',
+      description: 'Evidence, N-Back/Dual N-Back, Schulte, short-video focus reset, and deep-work guides.',
+      lead: 'Guides clarify evidence, expectations, and next steps—then link back to tools and plans.',
+    },
+    es: {
+      title: 'Guías',
+      description: 'Evidencia, N-Back/Dual, Schulte, reinicio tras vídeos cortos y trabajo profundo.',
+      lead: 'Evidencia, expectativas y pasos ejecutables—luego vuelves a herramientas y planes.',
+    },
+    ja: {
+      title: 'ガイド',
+      description: '証拠、N-Back/Dual、シュルテ、ショート動画後の集中、深い作業。',
+      lead: '証拠と期待値、次の一歩を明確にし、ツールとプランへつなぐ。',
+    },
+    ko: {
+      title: '가이드',
+      description: '근거, N-Back/Dual, 슐테, 숏폼 이후 집중, 딥워크.',
+      lead: '근거와 기대, 실행 단계를 정리하고 도구·플랜으로 연결합니다.',
+    },
+    ru: {
+      title: 'Гайды',
+      description: 'Доказательства, N-Back/Dual, Шульте, сброс после ленты, глубокая работа.',
+      lead: 'Доказательства, ожидания и шаги — затем к инструментам и планам.',
+    },
+  },
+  glossary: {
+    zh: {
+      title: '术语表',
+      description: '注意系统、工作记忆、抑制控制、认知负荷、可变奖赏、神经可塑性、Dual N-Back、舒尔特方格等术语速查。',
+      lead: '用短条目对齐关键概念，方便在原理、指南与工具之间跳转阅读。',
+    },
+    en: {
+      title: 'Glossary',
+      description: 'Attention systems, working memory, inhibition, load, variable reward, plasticity, Dual N-Back, Schulte.',
+      lead: 'Short definitions that connect principles, guides, and tools.',
+    },
+    es: {
+      title: 'Glosario',
+      description: 'Atención, memoria de trabajo, inhibición, carga, recompensa variable, plasticidad, Dual N-Back, Schulte.',
+      lead: 'Definiciones breves que conectan principios, guías y herramientas.',
+    },
+    ja: {
+      title: '用語集',
+      description: '注意、WM、抑制、負荷、可変報酬、可塑性、Dual N-Back、シュルテ。',
+      lead: '原理・ガイド・ツールをつなぐ短い定義。',
+    },
+    ko: {
+      title: '용어집',
+      description: '주의, 작업기억, 억제, 부하, 가변 보상, 가소성, Dual N-Back, 슐테.',
+      lead: '원리·가이드·도구를 잇는 짧은 정의.',
+    },
+    ru: {
+      title: 'Глоссарий',
+      description: 'Внимание, WM, торможение, нагрузка, переменная награда, пластичность, Dual N-Back, Шульте.',
+      lead: 'Краткие определения, связывающие принципы, гайды и инструменты.',
+    },
+  },
   tools: {
     zh: {
       title: '训练工具',
-      description: '舒尔特方格、反应时、N-Back、斯特鲁普与专注会话计时——在线认知训练工具合集。',
+      description: '舒尔特方格、反应时、N-Back、Dual N-Back、斯特鲁普与专注会话计时——在线认知训练工具合集。',
       lead: '',
       toolsDirectAnswer:
-        'BrainTrainLab 提供五个免费在线认知训练工具，成绩保存在本机；适用于注意力、工作记忆、抑制控制与专注节律练习，非医疗用途。',
+        'BrainTrainLab 提供免费在线认知训练工具（含 Dual N-Back），成绩保存在本机；适用于注意力、工作记忆、抑制控制与专注节律练习，非医疗用途。',
     },
     en: {
       title: 'Training tools',
-      description: 'Schulte, reaction time, N-Back, Stroop, and focus timer—in-browser drills.',
+      description: 'Schulte, reaction time, N-Back, Dual N-Back, Stroop, and focus timer—in-browser drills.',
       lead: '',
       toolsDirectAnswer:
-        'Five free in-browser cognitive drills; scores stay local. For attention, working memory, inhibition, and rhythm—not medical use.',
+        'Free in-browser cognitive drills including Dual N-Back; scores stay local. For attention, working memory, inhibition, and rhythm—not medical use.',
     },
     es: {
       title: 'Herramientas',
-      description: 'Schulte, tiempo de reacción, N-Back, Stroop y temporizador de foco.',
+      description: 'Schulte, reacción, N-Back, Dual N-Back, Stroop y temporizador de foco.',
       lead: '',
       toolsDirectAnswer:
-        'Cinco ejercicios gratis en el navegador; puntuaciones locales. Atención, memoria de trabajo, inhibición y ritmo—no uso médico.',
+        'Ejercicios gratis en el navegador (incl. Dual N-Back); puntuaciones locales—no uso médico.',
     },
     ja: {
       title: 'ツール',
-      description: 'シュルテ、反応、N-Back、ストループ、集中タイマー。',
+      description: 'シュルテ、反応、N-Back、Dual N-Back、ストループ、集中タイマー。',
       lead: '',
-      toolsDirectAnswer: '5つの無料ブラウザドリル。スコアはローカル。非医療。',
+      toolsDirectAnswer: '無料ブラウザドリル（Dual N-Back 含む）。スコアはローカル。非医療。',
     },
     ko: {
       title: '훈련 도구',
-      description: '슐테, 반응시, N-Back, 스트룹, 집중 타이머.',
+      description: '슐테, 반응시, N-Back, Dual N-Back, 스트룹, 집중 타이머.',
       lead: '',
-      toolsDirectAnswer: '5가지 무료 브라우저 드릴. 점수는 로컬 저장. 비의료.',
+      toolsDirectAnswer: '무료 브라우저 드릴(Dual N-Back 포함). 점수는 로컬. 비의료.',
     },
     ru: {
       title: 'Инструменты',
-      description: 'Шульте, реакция, N-Back, Струп, таймер фокуса.',
+      description: 'Шульте, реакция, N-Back, Dual N-Back, Струп, таймер фокуса.',
       lead: '',
-      toolsDirectAnswer: 'Пять бесплатных упражнений в браузере. Результаты локально. Не медицина.',
+      toolsDirectAnswer: 'Бесплатные упражнения в браузере (включая Dual N-Back). Локально. Не медицина.',
     },
   },
 };

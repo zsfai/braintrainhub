@@ -36,12 +36,20 @@ const zh: ToolMeta[] = [
     order: 3,
   },
   {
+    slug: 'dual-nback',
+    title: 'Dual N-Back',
+    description: '同时判断位置与字母是否与 N 步前相同，练习双通道工作记忆更新。',
+    focus: '双通道工作记忆',
+    path: '/tools/dual-nback/',
+    order: 4,
+  },
+  {
     slug: 'stroop',
     title: '斯特鲁普',
     description: '字义与颜色冲突时做出正确选择，练习抑制控制。',
     focus: '抑制控制',
     path: '/tools/stroop/',
-    order: 4,
+    order: 5,
   },
   {
     slug: 'focus-timer',
@@ -49,7 +57,7 @@ const zh: ToolMeta[] = [
     description: '用可调节专注/休息节奏，重建可持续的深度工作时段。',
     focus: '节律重建',
     path: '/tools/focus-timer/',
-    order: 5,
+    order: 6,
   },
 ];
 
@@ -79,12 +87,20 @@ const es: ToolMeta[] = [
     order: 3,
   },
   {
+    slug: 'dual-nback',
+    title: 'Dual N-Back',
+    description: 'Track position and letter vs N steps back—dual-stream working memory.',
+    focus: 'Dual-stream WM',
+    path: '/tools/dual-nback/',
+    order: 4,
+  },
+  {
     slug: 'stroop',
     title: 'Stroop',
     description: 'Elige el color de tinta cuando palabra y color chocan.',
     focus: 'Inhibición',
     path: '/tools/stroop/',
-    order: 4,
+    order: 5,
   },
   {
     slug: 'focus-timer',
@@ -92,7 +108,7 @@ const es: ToolMeta[] = [
     description: 'Ciclos de foco y descanso para ritmo de trabajo profundo.',
     focus: 'Ritmo',
     path: '/tools/focus-timer/',
-    order: 5,
+    order: 6,
   },
 ];
 
@@ -122,12 +138,20 @@ const en: ToolMeta[] = [
     order: 3,
   },
   {
+    slug: 'dual-nback',
+    title: 'Dual N-Back',
+    description: 'Posición y letra vs N pasos atrás—memoria de trabajo dual.',
+    focus: 'WM dual',
+    path: '/tools/dual-nback/',
+    order: 4,
+  },
+  {
     slug: 'stroop',
     title: 'Stroop',
     description: 'Pick ink color when word and color conflict—inhibition practice.',
     focus: 'Inhibition',
     path: '/tools/stroop/',
-    order: 4,
+    order: 5,
   },
   {
     slug: 'focus-timer',
@@ -135,7 +159,7 @@ const en: ToolMeta[] = [
     description: 'Adjustable focus/break cycles for deep work rhythm.',
     focus: 'Rhythm',
     path: '/tools/focus-timer/',
-    order: 5,
+    order: 6,
   },
 ];
 
@@ -165,12 +189,20 @@ const ja: ToolMeta[] = [
     order: 3,
   },
   {
+    slug: 'dual-nback',
+    title: 'Dual N-Back',
+    description: '位置と文字を N 手前と比較—二重ワーキングメモリ。',
+    focus: '二重 WM',
+    path: '/tools/dual-nback/',
+    order: 4,
+  },
+  {
     slug: 'stroop',
     title: 'ストループ',
     description: '字義と色の不一致でインク色を選ぶ—抑制。',
     focus: '抑制',
     path: '/tools/stroop/',
-    order: 4,
+    order: 5,
   },
   {
     slug: 'focus-timer',
@@ -178,7 +210,7 @@ const ja: ToolMeta[] = [
     description: '集中/休息サイクルで深い作業リズムを。',
     focus: 'リズム',
     path: '/tools/focus-timer/',
-    order: 5,
+    order: 6,
   },
 ];
 
@@ -208,12 +240,20 @@ const ko: ToolMeta[] = [
     order: 3,
   },
   {
+    slug: 'dual-nback',
+    title: 'Dual N-Back',
+    description: '위치와 글자를 N단계 전과 비교—이중 작업기억.',
+    focus: '이중 작업기억',
+    path: '/tools/dual-nback/',
+    order: 4,
+  },
+  {
     slug: 'stroop',
     title: '스트룹',
     description: '글자와 색 충돌 시 잉크 색 선택—억제.',
     focus: '억제',
     path: '/tools/stroop/',
-    order: 4,
+    order: 5,
   },
   {
     slug: 'focus-timer',
@@ -221,7 +261,7 @@ const ko: ToolMeta[] = [
     description: '집중/휴식 주기로 깊은 작업 리듬.',
     focus: '리듬',
     path: '/tools/focus-timer/',
-    order: 5,
+    order: 6,
   },
 ];
 
@@ -251,12 +291,20 @@ const ru: ToolMeta[] = [
     order: 3,
   },
   {
+    slug: 'dual-nback',
+    title: 'Dual N-Back',
+    description: 'Позиция и буква vs N шагов назад — двойная рабочая память.',
+    focus: 'Двойная WM',
+    path: '/tools/dual-nback/',
+    order: 4,
+  },
+  {
     slug: 'stroop',
     title: 'Струп',
     description: 'Цвет чернил при конфликте слова и цвета.',
     focus: 'Торможение',
     path: '/tools/stroop/',
-    order: 4,
+    order: 5,
   },
   {
     slug: 'focus-timer',
@@ -264,7 +312,7 @@ const ru: ToolMeta[] = [
     description: 'Циклы работы и пауз для глубокого фокуса.',
     focus: 'Ритм',
     path: '/tools/focus-timer/',
-    order: 5,
+    order: 6,
   },
 ];
 

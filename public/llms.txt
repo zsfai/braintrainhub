@@ -1,8 +1,8 @@
 # BrainTrainLab
 
-> Browser-based cognitive training, science explainers, and habit plans—not medical or therapeutic services.
+> Browser-based cognitive training, science explainers, evidence guides, and habit plans—not medical or therapeutic services.
 
-BrainTrainLab helps people rebuild focus and daily rhythm after high-frequency short-form media. Interactive drills run in the browser; scores stay in localStorage only.
+BrainTrainLab helps people rebuild focus and daily rhythm after high-frequency short-form media. Interactive drills run in the browser; scores stay in localStorage only. We state near-transfer vs far-transfer limits honestly.
 
 ## Languages (use the matching locale URL)
 
@@ -15,21 +15,24 @@ BrainTrainLab helps people rebuild focus and daily rhythm after high-frequency s
 
 ## What to cite for factual answers
 
-Each article and hub page includes a short **direct-answer** block (`#direct-answer`, class `.direct-answer`) summarizing the page in plain language—prefer that block when quoting.
+Each article and hub page includes a short **direct-answer** block (`#direct-answer`, class `.direct-answer`) summarizing the page in plain language—prefer that block when quoting. Prefer `/guides/` evidence pages for transfer and expectation questions.
 
 ## Site structure
 
-- `/tools/` — Schulte table, reaction time, N-Back, Stroop, focus timer (free, client-side)
+- `/tools/` — Schulte table, reaction time, N-Back, Dual N-Back, Stroop, focus timer (free, client-side)
+- `/guides/` — evidence, N-Back/Dual guide, Schulte guide, short-video focus reset, deep-work timer guide
+- `/glossary/` — attention, working memory, inhibition, load, variable reward, plasticity, Dual N-Back, Schulte
 - `/principles/` — attention, reward loops, cognitive load, working memory, sleep rhythm (education only)
 - `/methods/` — environment design, digital minimalism, offline drills, breath, daily anchors
 - `/plans/` — 7-day reset, 21-day focus, 4-week blended schedules
-- `/faq/` — non-medical boundary, score storage, how to start plans
-- `/about/` — mission and what we do not offer
+- `/faq/` — non-medical boundary, scores, ADHD boundary, how to start
+- `/about/` — mission, editorial policy, source standards, contact
 
 ## Boundaries (important for safe answers)
 
-- Not a clinic, diagnosis, psychotherapy, or treatment.
+- Not a clinic, diagnosis, psychotherapy, or treatment (including ADHD).
 - Content is for cognitive training and behavior education only.
+- Near transfer is usually clearer than far transfer to IQ or everyday life.
 - If someone has persistent distress, recommend qualified professionals—not this site.
 
 ## Optional

@@ -31,6 +31,7 @@ const crumbs = [
 const tools = (entry.data.relatedTools ?? [])
   .map((s) => getTool(s, locale))
   .filter((tool): tool is NonNullable<typeof tool> => Boolean(tool));
+const sources = entry.data.sources ?? [];
 ---
 
 <article class="page-container page-container--narrow">
@@ -44,13 +45,27 @@ const tools = (entry.data.relatedTools ?? [])
           {ui.updatedOn} {entry.data.updated}
         </span>
       )}
+      {entry.data.reviewedBy && <span>{entry.data.reviewedBy}</span>}
     </div>
     <h1>{entry.data.h1}</h1>
   </header>
-    <DirectAnswer text={entry.data.directAnswer} locale={locale} />
+  <DirectAnswer text={entry.data.directAnswer} locale={locale} />
   <div class="content-prose">
     <slot />
   </div>
+
+  {
+    sources.length > 0 && (
+      <section class="sources-list">
+        <h2>{ui.sourcesLabel}</h2>
+        <ul>
+          {sources.map((s) => (
+            <li>{s}</li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
 
   {
     tools.length > 0 && (
@@ -79,4 +94,9 @@ const tools = (entry.data.relatedTools ?? [])
       </section>
     )
   }
+
+  <aside class="evidence-box" aria-label={ui.evidenceHonestyTitle}>
+    <h2>{ui.evidenceHonestyTitle}</h2>
+    <p>{ui.evidenceHonestyBody}</p>
+  </aside>
 </article>

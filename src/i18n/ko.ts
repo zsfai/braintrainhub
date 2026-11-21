@@ -5,6 +5,7 @@ export const ko: UiDict = {
   tagline: '인지 훈련과 집중력 회복',
   nav: [
     { href: '/tools/', label: '도구' },
+    { href: '/guides/', label: '가이드' },
     { href: '/principles/', label: '원리' },
     { href: '/methods/', label: '방법' },
     { href: '/plans/', label: '플랜' },
@@ -44,6 +45,16 @@ export const ko: UiDict = {
   kindMethods: '방법',
   kindPlans: '플랜',
   kindTools: '도구',
+  kindGuides: '가이드',
+  kindGlossary: '용어집',
+  toolEvidence: '근거와 기대',
+  evidenceHonestyTitle: '근거에 대한 정직한 설명',
+  evidenceHonestyBody:
+    '근접 전이(연습한 과제 향상)는 대체로 분명하고, IQ·학업·일상 집중으로의 원거리 전이는 약하거나 논쟁적입니다. 의료가 아닙니다.',
+  progressTitle: '최근 진행',
+  editorialPolicy: '편집 원칙',
+  sourcesLabel: '출처 기준',
+  contactLabel: '연락',
   toolHowTo: '도구 사용법',
   toolPrinciple: '원리',
   toolMethod: '방법',
@@ -91,6 +102,10 @@ export const ko: UiDict = {
     ],
     principlesBody:
       '인지 훈련, 주의 연습, 습관 재구축, 교육 등의 표현을 사용합니다. 지속적 고통이 있으면 전문가에게 문의하세요.',
+    editorialBody: '메커니즘, 무엇을 훈련/비훈련하는지, 전이 경계를 분명히 합니다.',
+    sourcesBody: '동료심사 논문·메타분석·교과서급 리뷰를 우선합니다.',
+    updatePolicyBody: '가이드와 원리는 근거와 제품 변경에 따라 갱신합니다.',
+    contactBody: '오탈자·링크 오류: hello@braintrainlab.com (의료 상담 불가).',
   },
   faq: {
     title: 'FAQ',

@@ -14,6 +14,8 @@ const shared = {
   related: z.array(z.string()).default([]),
   updated: z.string().optional(),
   relatedTools: z.array(z.string()).default([]),
+  sources: z.array(z.string()).default([]),
+  reviewedBy: z.string().optional(),
 };
 
 const principles = defineCollection({
@@ -46,4 +48,22 @@ const plans = defineCollection({
   }),
 });
 
-export const collections = { principles, methods, plans };
+const guides = defineCollection({
+  loader: glob({
+    pattern: '**/*.md',
+    base: './src/content/guides',
+    generateId: ({ entry }) => entry.replace(/\.md$/, ''),
+  }),
+  schema: z.object(shared),
+});
+
+const glossary = defineCollection({
+  loader: glob({
+    pattern: '**/*.md',
+    base: './src/content/glossary',
+    generateId: ({ entry }) => entry.replace(/\.md$/, ''),
+  }),
+  schema: z.object(shared),
+});
+
+export const collections = { principles, methods, plans, guides, glossary };

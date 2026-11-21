@@ -28,8 +28,11 @@ const canonical = `/principles/${slug}/`;
   description={entry.data.description}
   canonical={canonical}
   article
+  articleHeadline={entry.data.h1}
   datePublished={entry.data.updated}
   dateModified={entry.data.updated}
+  sources={entry.data.sources}
+  reviewedBy={entry.data.reviewedBy}
   breadcrumbs={[
     { name: ui.breadcrumbHome, path: '/' },
     { name: ui.kindPrinciples, path: '/principles/' },

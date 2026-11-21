@@ -13,6 +13,8 @@ interface Props {
   methodLabel?: string;
   planHref?: string;
   planLabel?: string;
+  evidenceHref?: string;
+  evidenceLabel?: string;
   tips?: string[];
   toolPath: string;
 }
@@ -28,6 +30,8 @@ const {
   methodLabel,
   planHref,
   planLabel,
+  evidenceHref,
+  evidenceLabel,
   tips = [],
   toolPath,
 } = Astro.props;
@@ -68,6 +72,14 @@ const ui = t(locale);
       <a href={principleHref}>{ui.toolPrinciple}：{principleLabel}</a>
       {methodHref && methodLabel && <a href={methodHref}>{ui.toolMethod}：{methodLabel}</a>}
       {planHref && planLabel && <a href={planHref}>{ui.toolPlan}：{planLabel}</a>}
+      {evidenceHref && evidenceLabel && (
+        <a href={evidenceHref}>{ui.toolEvidence}：{evidenceLabel}</a>
+      )}
     </div>
   </section>
+
+  <aside class="evidence-box" aria-label={ui.evidenceHonestyTitle}>
+    <h2>{ui.evidenceHonestyTitle}</h2>
+    <p>{ui.evidenceHonestyBody}</p>
+  </aside>
 </div>

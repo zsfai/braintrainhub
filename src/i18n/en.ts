@@ -5,6 +5,7 @@ export const en: UiDict = {
   tagline: 'Cognitive training & focus recovery',
   nav: [
     { href: '/tools/', label: 'Tools' },
+    { href: '/guides/', label: 'Guides' },
     { href: '/principles/', label: 'Principles' },
     { href: '/methods/', label: 'Methods' },
     { href: '/plans/', label: 'Plans' },
@@ -44,25 +45,35 @@ export const en: UiDict = {
   kindMethods: 'Methods',
   kindPlans: 'Plans',
   kindTools: 'Tools',
+  kindGuides: 'Guides',
+  kindGlossary: 'Glossary',
   toolHowTo: 'How to use this tool',
   toolPrinciple: 'Principle',
   toolMethod: 'Method',
   toolPlan: 'Plan',
+  toolEvidence: 'Evidence & expectations',
   viewAllPrinciples: 'All principles',
   viewAllFaq: 'All FAQ',
   relatedToolsTitle: 'Related tools',
   updatedOn: 'Updated',
+  evidenceHonestyTitle: 'Evidence honesty',
+  evidenceHonestyBody:
+    'Near transfer (better at what you practice) is usually clear; far transfer to IQ, school grades, or everyday focus is weak or debated. Our tools are for specific practice and rhythm—not medical care.',
+  progressTitle: 'Recent progress',
+  editorialPolicy: 'Editorial policy',
+  sourcesLabel: 'Source standards',
+  contactLabel: 'Contact',
   home: {
-    title: 'BrainTrainLab',
+    title: 'BrainTrainLab | Focus & Cognitive Training Tools',
     metaDescription:
-      'Cognitive training tools, explainers, and actionable plans to rebuild focus after short-form video overload.',
+      'Focus training, cognitive drills, science explainers, and actionable plans to rebuild attention after short-form video overload.',
     directAnswer:
       'BrainTrainLab provides browser-based cognitive drills, science explainers, and training plans for focus and rhythm—not medical care.',
     heroLead:
       'Attention lost to endless clips can be rebuilt with practice and rhythm. Tools, principles, and plans—education only, no medical claims.',
     sectionTrain: 'Start with tools',
     sectionTrainLead:
-      'Five in-browser drills covering attention, reaction, working memory, inhibition, and focus sessions.',
+      'In-browser drills covering attention, reaction, working memory, inhibition, Dual N-Back, and focus sessions.',
     sectionPrinciples: 'Understand first',
     sectionPrinciplesLead:
       'Learn attention systems, reward loops, and cognitive load so you choose drills with intent.',
@@ -76,7 +87,7 @@ export const en: UiDict = {
   },
   about: {
     title: 'About BrainTrainLab',
-    metaDescription: 'Mission, boundaries, and non-medical disclaimer.',
+    metaDescription: 'Mission, editorial policy, source standards, and non-medical disclaimer.',
     directAnswer:
       'BrainTrainLab bundles tools, methods, and principle explainers for focus and rhythm. See what we do and do not offer below.',
     weDo: 'What we do',
@@ -95,6 +106,14 @@ export const en: UiDict = {
     ],
     principlesBody:
       'We use wording like cognitive training, attention practice, habit rebuilding, and education. For sleep, motivation, and attention we discuss self-management only. If you are in persistent distress, seek qualified professional help.',
+    editorialBody:
+      'We prioritize mechanisms, what training does and does not do, and near vs far transfer limits. No scare marketing or “cure your brain” claims. Major rewrites update on-page dates and keep checkable references when possible.',
+    sourcesBody:
+      'We prefer peer-reviewed papers, meta-analyses, and textbook-level reviews (attention networks, working memory, cognitive load, sleep, habits). Secondary explainers should trace to primary work; uncertainty is labeled as limited or debated.',
+    updatePolicyBody:
+      'Guides and principles update with evidence reviews and product changes; tool pages revise instructions when features change. FAQ and About record boundary-policy updates.',
+    contactBody:
+      'Report typos, broken links, or evidence wording issues at hello@braintrainlab.com (no medical consultations). We correct after editorial review.',
   },
   faq: {
     title: 'FAQ',
@@ -103,7 +122,7 @@ export const en: UiDict = {
   },
   toolsIndex: {
     title: 'Training tools',
-    metaDescription: 'Schulte table, reaction time, N-Back, Stroop, and focus timer.',
+    metaDescription: 'Schulte table, reaction time, N-Back, Dual N-Back, Stroop, and focus timer.',
     lead: 'Pick one session you can finish today. Scores stay in your browser; reset anytime.',
   },
   notFound: {

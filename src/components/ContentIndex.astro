@@ -1,5 +1,6 @@
 ---
 import Breadcrumb from './Breadcrumb.astro';
+import DirectAnswer from './DirectAnswer.astro';
 import { entrySlug, kindLabel, kindPath, levelLabel, type AnyEntry, type ContentKind } from '../lib/content';
 import { t, type Locale } from '../i18n';
 
@@ -28,6 +29,7 @@ const base = kindPath(kind, locale);
     <h1>{label}</h1>
     <p>{lead}</p>
   </header>
+  <DirectAnswer text={lead} locale={locale} />
   <div class="index-grid">
     {
       entries.map((entry, index) => (

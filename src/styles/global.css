@@ -544,6 +544,39 @@ a.index-item:focus-visible {
   text-underline-offset: 0.15em;
 }
 
+.evidence-box {
+  margin: 2rem 0 1rem;
+  padding: 1rem 1.15rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(15, 118, 110, 0.22);
+  background: rgba(15, 118, 110, 0.06);
+}
+
+.evidence-box h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+.evidence-box p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.sources-list {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border);
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.sources-list h2 {
+  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+  color: var(--ink);
+}
+
 /* 科普 / 非医疗声明 */
 .disclaimer {
   position: relative;

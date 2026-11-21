@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToolDetailPage from '../../../components/pages/ToolDetailPage.astro';
+import { getToolPage, toolCanonical } from '../../../lib/tool-pages';
+import { toolBreadcrumbs, toolPageUrl, toolSchemas } from '../../../lib/tool-page-seo';
+
+const locale = 'zh';
+const slug = 'dual-nback' as const;
+const page = getToolPage(slug, locale);
+const canonical = toolCanonical(slug);
+const schema = toolSchemas(
+  {
+    toolName: page.toolAppName,
+    url: toolPageUrl(locale, canonical),
+    description: page.description,
+    tips: page.tips,
+  },
+  locale,
+);
+---
+
+<BaseLayout
+  locale={locale}
+  title={page.title}
+  description={page.description}
+  canonical={canonical}
+  schema={schema}
+  speakable={['#direct-answer', '.tool-tips']}
+  breadcrumbs={toolBreadcrumbs(page.title, canonical, locale)}
+>
+  <ToolDetailPage locale={locale} slug={slug} />
+</BaseLayout>

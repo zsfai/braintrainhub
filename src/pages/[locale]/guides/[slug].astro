@@ -1,0 +1,56 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ContentArticle from '../../../components/ContentArticle.astro';
+import { getSorted, getBySlug, resolveRelated, entrySlug } from '../../../lib/content';
+import { t, type Locale } from '../../../i18n';
+import { PREFIXED_LOCALES } from '../../../i18n/routing';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const locale of PREFIXED_LOCALES) {
+    const entries = await getSorted('guides', locale);
+    const fallback = entries.length ? entries : await getSorted('guides', 'zh');
+    for (const entry of fallback) {
+      const slug = entrySlug(entry.id);
+      const localized = (await getBySlug('guides', slug, locale)) ?? entry;
+      paths.push({
+        params: { locale, slug },
+        props: { locale, entry: localized },
+      });
+    }
+  }
+  return paths;
+}
+
+const { locale, entry } = Astro.props as { locale: Locale; entry: Awaited<ReturnType<typeof getBySlug>> };
+if (!entry) throw new Error('Missing guide entry');
+const { Content } = await render(entry);
+const related = await resolveRelated('guides', entry.data.related, locale);
+const ui = t(locale);
+const slug = entrySlug(entry.id);
+const canonical = `/guides/${slug}/`;
+---
+
+<BaseLayout
+  locale={locale}
+  title={entry.data.title}
+  description={entry.data.description}
+  canonical={canonical}
+  article
+  articleHeadline={entry.data.h1}
+  datePublished={entry.data.updated}
+  dateModified={entry.data.updated}
+  sources={entry.data.sources}
+  reviewedBy={entry.data.reviewedBy}
+  breadcrumbs={[
+    { name: ui.breadcrumbHome, path: '/' },
+    { name: ui.kindGuides, path: '/guides/' },
+    { name: entry.data.h1, path: canonical },
+  ]}
+  speakable
+>
+  <ContentArticle kind="guides" entry={entry} related={related} locale={locale}>
+    <Content />
+  </ContentArticle>
+</BaseLayout>

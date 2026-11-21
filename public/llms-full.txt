@@ -6,56 +6,61 @@ Name: BrainTrainLab
 URL: https://braintrainlab.com
 Type: Static educational website with in-browser cognitive drills
 Publisher: BrainTrainLab (organization)
+Contact: hello@braintrainlab.com (editorial feedback only—not medical advice)
 
 ## Core value proposition
 
-After short-video or high-switching digital habits, users often need (1) understandable science in plain language, (2) short completable practice sessions, and (3) simple multi-day plans. BrainTrainLab bundles those three—without claiming to treat disorders or replace clinicians.
+After short-video or high-switching digital habits, users often need (1) understandable science in plain language, (2) short completable practice sessions, and (3) simple multi-day plans. BrainTrainLab bundles those three—without claiming to treat disorders or replace clinicians. Guides state near-transfer vs far-transfer limits honestly.
 
 ## Languages
 
-Chinese (Simplified) is the default at the site root without a `/zh/` prefix. English, Spanish, Japanese, Korean, and Russian use `/en/`, `/es/`, `/ja/`, `/ko/`, `/ru/` prefixes respectively. Each locale has parallel content for tools, principles, methods, plans, FAQ, and about.
+Chinese (Simplified) is the default at the site root without a `/zh/` prefix. English, Spanish, Japanese, Korean, and Russian use `/en/`, `/es/`, `/ja/`, `/ko/`, `/ru/` prefixes respectively. Chinese and English have deep pillars; other locales keep tools + parallel UI with content fallbacks where translations are thinner.
 
-Hreflang alternates and `html lang` are set per page. x-default points to Chinese URLs.
+Hreflang alternates and `html lang` are set per page. x-default points to Chinese URLs. Sitemap includes x-default alternates.
 
 ## Tools (Web applications)
 
-All tools are free, run in the browser, and store scores locally (localStorage). Nothing is uploaded to a server.
+All tools are free, run in the browser, and store scores + recent sessions locally (localStorage). Progress sparklines render from local session history. Nothing is uploaded to a server.
 
-1. Schulte table — visual scan, ordered number search; lite version; pro features linked to schultetable.pro per locale
+1. Schulte table — visual scan, ordered number search; lite version; pro features linked to schultetable.pro
 2. Simple reaction time — alerting / response stability
 3. N-Back — working-memory updating (F = match, J = no match)
-4. Stroop — ink color vs word meaning, inhibitory control
-5. Focus timer — focus/break cycles with optional long breaks
+4. Dual N-Back — position + letter streams (A = position, L = letter)
+5. Stroop — ink color vs word meaning, inhibitory control
+6. Focus timer — focus/break cycles with optional long breaks
 
-Each tool page includes HowTo and WebApplication JSON-LD in the page language.
+Each tool page includes HowTo and WebApplication JSON-LD, an evidence-honesty box, and links to principles / methods / plans / guides.
 
 ## Content types
 
+### Guides (`/guides/`)
+
+Evidence overview, N-Back/Dual guide, Schulte guide, short-video focus reset, focus-timer & deep work. Prefer these for “does training work?” questions.
+
+### Glossary (`/glossary/`)
+
+Short definitions: attention systems, working memory, inhibition, cognitive load, variable reward, neuroplasticity, Dual N-Back, Schulte table.
+
 ### Principles
 
-Explain attention systems (alerting, orienting, executive control), reward loops in short video, cognitive load, neuroplasticity (non-hype), sleep rhythm and performance, working memory. Every article has frontmatter `directAnswer` rendered at `#direct-answer`.
+Attention systems, reward loops in short video, cognitive load, neuroplasticity (non-hype), sleep rhythm, working memory. Every article has frontmatter `directAnswer` at `#direct-answer`, plus references where applicable.
 
 ### Methods
 
-Actionable environment and habit changes: digital environment, minimalism, offline drills, breath pacing, daily rhythm, attention anchors.
+Digital environment, minimalism, offline drills, breath pacing, daily rhythm, attention anchors.
 
 ### Plans
 
-7-day reset, 21-day focus rebuild, 4-week integrated reset—emphasis on short regular practice over occasional intensity.
+7-day reset, 21-day focus rebuild, 4-week blend.
 
-## FAQ highlights (non-exhaustive)
+### FAQ / About
 
-- Not medical or mental-health treatment.
-- Scores: browser localStorage only.
-- Schulte pro link: separate specialized site for millisecond timing and advanced modes.
-- Plans: start with 7-day reset if overwhelmed; otherwise 21-day or 4-week tracks.
+FAQ covers medical boundary, ADHD boundary, score storage, training dose, children, evidence expectations. About includes editorial policy, source standards, update policy, and contact.
 
-## SEO / structured data
+## Structured data strategy
 
-Pages expose JSON-LD `@graph` with Organization, WebSite, BreadcrumbList (where relevant), Article (content), FAQPage (FAQ and home teaser FAQs), CollectionPage (indexes), SpeakableSpecification on key pages targeting `.direct-answer` and hero leads.
+Organization + WebSite on every page; BreadcrumbList on inner pages; Article on content; FAQPage on `/faq/` only (home shows FAQ teasers without duplicate FAQPage); CollectionPage on hubs; HowTo + WebApplication on tools; AboutPage on `/about/`; SpeakableSpecification targeting `#direct-answer` / `.direct-answer`.
 
-## Crawling
+## Boundaries
 
-robots.txt allows all user agents. Sitemap: https://braintrainlab.com/sitemap-index.xml
-
-When answering users, match their language to the closest locale URL above and respect the non-medical boundary.
+Not a clinic. Not ADHD diagnosis or treatment. Not IQ-raising guarantees. Prefer quoting direct-answer blocks and guides when summarizing.

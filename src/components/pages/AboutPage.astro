@@ -25,7 +25,7 @@ const lp = (path: string) => localePath(locale, path);
     <h1>{about.title}</h1>
     <p>{ui.tagline}</p>
   </header>
-    <DirectAnswer text={about.directAnswer} locale={locale} />
+  <DirectAnswer text={about.directAnswer} locale={locale} />
 
   <div class="content-prose">
     <h2>{about.weDo}</h2>
@@ -44,5 +44,25 @@ const lp = (path: string) => localePath(locale, path);
 
     <h2>{about.principles}</h2>
     <p>{about.principlesBody}</p>
+
+    <h2>{ui.editorialPolicy}</h2>
+    <p>{about.editorialBody}</p>
+
+    <h2>{ui.sourcesLabel}</h2>
+    <p>{about.sourcesBody}</p>
+
+    <h2>{ui.updatedOn}</h2>
+    <p>{about.updatePolicyBody}</p>
+
+    <h2>{ui.contactLabel}</h2>
+    <p>{about.contactBody}</p>
+
+    <p>
+      <a href={lp('/guides/')}>{ui.kindGuides}</a>
+      ·
+      <a href={lp('/glossary/')}>{ui.kindGlossary}</a>
+      ·
+      <a href={lp('/faq/')}>{ui.footerFaq}</a>
+    </p>
   </div>
 </div>

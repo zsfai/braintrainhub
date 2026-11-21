@@ -1,0 +1,66 @@
+---
+import '../../styles/tools.css';
+import { getDualNBackMessages } from '../../i18n/dual-nback-messages';
+import { t, type Locale } from '../../i18n';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'zh' } = Astro.props;
+const ui = t(locale);
+const m = getDualNBackMessages(locale);
+---
+
+<div id="dual-nback-app" class="tool-shell">
+  <div class="tool-toolbar">
+    <div class="btn-row">
+      <label>
+        N
+        <select class="tool-select" data-n>
+          <option value="1">1-Back</option>
+          <option value="2" selected>2-Back</option>
+          <option value="3">3-Back</option>
+        </select>
+      </label>
+      <label>
+        {m.trials}
+        <select class="tool-select" data-len>
+          <option value="16">16</option>
+          <option value="20" selected>20</option>
+          <option value="24">24</option>
+        </select>
+      </label>
+      <button type="button" class="btn btn--primary" data-start>{ui.start}</button>
+    </div>
+    <div class="tool-stats">
+      <span>{m.progress} <strong data-round>0</strong></span>
+      <span>{m.score} <strong data-score>0/0</strong></span>
+      <span>{ui.bestScore} <strong data-best>—</strong></span>
+    </div>
+  </div>
+
+  <div class="dual-stage">
+    <div class="dual-grid" data-grid aria-hidden="true">
+      {Array.from({ length: 9 }).map((_, i) => (
+        <div class="dual-cell" data-cell={i}></div>
+      ))}
+    </div>
+    <div class="dual-letter" data-letter>·</div>
+  </div>
+
+  <div class="nback-actions">
+    <button type="button" class="btn btn--ghost" data-pos disabled>{m.positionMatch}</button>
+    <button type="button" class="btn btn--ghost" data-letter-btn disabled>{m.letterMatch}</button>
+  </div>
+  <p class="tool-stats" style="justify-content:center;margin-top:0.35rem;">{m.bothHint}</p>
+  <p class="tool-stats" data-detail style="justify-content:center;margin-top:0.5rem;"></p>
+  <p class="tool-feedback" data-feedback></p>
+  <div class="tool-sessions" data-sessions hidden></div>
+</div>
+
+<script>
+  import { initDualNBack } from '../../scripts/dual-nback/index.ts';
+  const app = document.getElementById('dual-nback-app');
+  if (app) initDualNBack(app);
+</script>

@@ -1,11 +1,23 @@
 export const SITE_URL = 'https://braintrainlab.com';
 export const SITE_NAME = 'BrainTrainLab';
 export const SITE_TAGLINE = '认知训练与专注力重建';
-export const OG_IMAGE = `${SITE_URL}/og.svg`;
+export const OG_IMAGE = `${SITE_URL}/og.png`;
+export const OG_IMAGE_WIDTH = 1200;
+export const OG_IMAGE_HEIGHT = 630;
 export const SITE_FAVICON = '/think.png';
+export const SITE_FAVICON_SVG = '/favicon.svg';
 export const THEME_COLOR = '#0F766E';
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
+export const SAME_AS = [
+  'https://github.com/braintrainlab',
+] as const;
+
+/** Optional verification / analytics from env (PUBLIC_* available at build). */
+export const GSC_VERIFICATION = import.meta.env.PUBLIC_GSC_VERIFICATION as string | undefined;
+export const BING_VERIFICATION = import.meta.env.PUBLIC_BING_VERIFICATION as string | undefined;
+export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_MEASUREMENT_ID as string | undefined;
+export const PLAUSIBLE_DOMAIN = import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN as string | undefined;
 
 export type BreadcrumbItem = {
   name: string;
@@ -21,6 +33,12 @@ const KNOWS_ABOUT = [
   'Digital wellness',
 ] as const;
 
+export function toIsoDate(date?: string): string | undefined {
+  if (!date) return undefined;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(date)) return `${date}T00:00:00.000Z`;
+  return date;
+}
+
 export function organizationSchema(description: string, inLanguage: string) {
   return {
     '@type': 'Organization',
@@ -33,7 +51,27 @@ export function organizationSchema(description: string, inLanguage: string) {
       '@type': 'ImageObject',
       url: `${SITE_URL}${SITE_FAVICON}`,
     },
+    sameAs: [...SAME_AS],
     knowsAbout: [...KNOWS_ABOUT],
+  };
+}
+
+export function aboutPageSchema(opts: {
+  url: string;
+  name: string;
+  description: string;
+  inLanguage: string;
+}) {
+  return {
+    '@type': 'AboutPage',
+    '@id': `${opts.url}#about`,
+    url: opts.url,
+    name: opts.name,
+    description: opts.description,
+    inLanguage: opts.inLanguage,
+    isPartOf: { '@id': WEBSITE_ID },
+    about: { '@id': ORG_ID },
+    mainEntity: { '@id': ORG_ID },
   };
 }
 
@@ -68,16 +106,28 @@ export function articleSchema(opts: {
   datePublished?: string;
   dateModified?: string;
   inLanguage?: string;
+  headline?: string;
+  sources?: string[];
+  reviewedBy?: string;
 }) {
   const lang = opts.inLanguage ?? 'zh-CN';
+  const published = toIsoDate(opts.datePublished);
+  const modified = toIsoDate(opts.dateModified ?? opts.datePublished);
   return {
     '@type': 'Article',
     '@id': `${opts.url}#article`,
-    headline: opts.title,
+    headline: opts.headline ?? opts.title,
     description: opts.description,
     url: opts.url,
     mainEntityOfPage: { '@type': 'WebPage', '@id': opts.url },
-    image: [OG_IMAGE],
+    image: [
+      {
+        '@type': 'ImageObject',
+        url: OG_IMAGE,
+        width: OG_IMAGE_WIDTH,
+        height: OG_IMAGE_HEIGHT,
+      },
+    ],
     inLanguage: lang,
     isAccessibleForFree: true,
     author: { '@type': 'Organization', '@id': ORG_ID, name: SITE_NAME },
@@ -90,8 +140,19 @@ export function articleSchema(opts: {
         url: `${SITE_URL}${SITE_FAVICON}`,
       },
     },
-    datePublished: opts.datePublished,
-    dateModified: opts.dateModified ?? opts.datePublished,
+    ...(opts.reviewedBy
+      ? {
+          reviewedBy: {
+            '@type': 'Organization',
+            name: opts.reviewedBy,
+          },
+        }
+      : {}),
+    ...(opts.sources?.length
+      ? { citation: opts.sources.map((s) => ({ '@type': 'CreativeWork', name: s })) }
+      : {}),
+    datePublished: published,
+    dateModified: modified,
   };
 }
 

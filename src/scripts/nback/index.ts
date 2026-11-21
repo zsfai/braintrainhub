@@ -83,12 +83,17 @@ export function initNBack(root: HTMLElement): void {
   }
 
   function paintSessions() {
-    const lines = loadSessions(TOOL_KEY).map((s) => {
+    const sessions = loadSessions(TOOL_KEY);
+    const lines = sessions.map((s) => {
       const acc = s.metrics.accuracy as number;
       const nn = s.metrics.n as number;
       return `${formatSessionTime(s.at)} · ${nn}-Back ${acc}%`;
     });
-    if (sessionsEl) renderSessionList(sessionsEl, lines);
+    const values = sessions
+      .map((s) => Number(s.metrics.accuracy))
+      .filter((v) => Number.isFinite(v))
+      .reverse();
+    if (sessionsEl) renderSessionList(sessionsEl, lines, values);
   }
 
   function setControls(enabled: boolean) {

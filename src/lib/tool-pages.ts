@@ -15,21 +15,27 @@ export type ToolPageConfig = {
   methodLabel?: string;
   planHref?: string;
   planLabel?: string;
+  evidenceHref?: string;
+  evidenceLabel?: string;
 };
 
-export type ToolSlug = 'schulte' | 'reaction' | 'n-back' | 'stroop' | 'focus-timer';
+export type ToolSlug = 'schulte' | 'reaction' | 'n-back' | 'stroop' | 'focus-timer' | 'dual-nback';
 
 const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = {
   schulte: {
     zh: {
       title: '舒尔特方格',
-      description: '轻量舒尔特方格在线练习；进阶训练请前往舒尔特方格专业站（schultetable.pro）。',
+      description:
+        '在线舒尔特方格训练：按序点击打乱数字，练习视觉搜索与注意力广度。含本地成绩与进步曲线；完整毫秒计时见 schultetable.pro。',
       focus: '注意力广度',
-      summary: '本站为轻量版：规格可选、倒计时开局、本地记录。毫秒计时与多模式请用外链专业站。',
+      summary:
+        '舒尔特方格练的是「看得多快、多宽」：视觉搜索、周边注意与任务内持续注意。近迁移（方格成绩变快）通常明确；不要期待它单独提高智商或治愈注意力问题。建议每天 1–3 局，先准后快，练完立刻回到正事。',
       tips: [
-        '开局 3 秒倒计时后计时，按 Space 可快速开始新一轮',
-        '先求少错，再求更快；注视中心、余光扫格',
-        '完整功能见「舒尔特方格」专业站（schultetable.pro）',
+        '开局 3 秒倒计时后计时；Space 可快速开新一轮',
+        '注视中心、余光扫格；先少错，再提速',
+        '适合作为深度工作或阅读前的 3–5 分钟热身',
+        '完整毫秒计时与多模式见舒尔特专业站（schultetable.pro）',
+        '证据与合理预期见「舒尔特指南」',
       ],
       toolAppName: '舒尔特方格训练',
       principleHref: '/principles/attention-systems/',
@@ -38,16 +44,22 @@ const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = 
       methodLabel: '离线纸笔练习',
       planHref: '/plans/7-day-reset/',
       planLabel: '7 日重置',
+      evidenceHref: '/guides/schulte-guide/',
+      evidenceLabel: '舒尔特方格指南',
     },
     en: {
       title: 'Schulte table',
-      description: 'Light Schulte practice in-browser; advanced timing and modes on schultetable.pro.',
+      description:
+        'Online Schulte table: tap numbers in order to train visual search and attention span. Local scores and progress sparkline; pro timing on schultetable.pro.',
       focus: 'Attention span',
-      summary: 'Lite build: grid size, countdown start, local records. Pro site for ms timing and modes.',
+      summary:
+        'Schulte trains how fast and wide you can search: visual scan, peripheral attention, and on-task focus. Near transfer to grid speed is clear; do not expect IQ gains or clinical fixes. Do 1–3 rounds daily, accuracy before speed, then return to real work.',
       tips: [
-        '3s countdown then timing; Space for a new round',
-        'Accuracy before speed; fixate center, scan peripherally',
-        'Full features on Schulte Table Pro (schultetable.pro)',
+        '3s countdown then timing; Space starts a new round',
+        'Fixate center, scan peripherally; accuracy before speed',
+        'Use as a 3–5 minute warm-up before deep work or reading',
+        'Millisecond timing and modes on Schulte Table Pro',
+        'See the Schulte guide for evidence and expectations',
       ],
       toolAppName: 'Schulte table training',
       principleHref: '/principles/attention-systems/',
@@ -56,6 +68,8 @@ const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = 
       methodLabel: 'Offline drills',
       planHref: '/plans/7-day-reset/',
       planLabel: '7-day reset',
+      evidenceHref: '/guides/schulte-guide/',
+      evidenceLabel: 'Schulte guide',
     },
     es: {
       title: 'Tabla Schulte',
@@ -466,6 +480,120 @@ const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = 
       planLabel: '7 дней',
     },
   },
+  'dual-nback': {
+    zh: {
+      title: 'Dual N-Back',
+      description:
+        '在线 Dual N-Back：同时判断位置与字母是否与 N 步前相同，双通道工作记忆训练。含进步曲线与证据说明。',
+      focus: '双通道工作记忆',
+      summary:
+        'Dual N-Back 同时追踪空间位置与字母序列。任务成绩提升常见；远迁移到智力或日常专注仍有争议。A=位置相同，L=字母相同，可同时按下。请配合指南建立合理预期。',
+      tips: [
+        '热身试次无需作答；位置按 A，字母按 L',
+        '都不同则不按；可同时按下两个键',
+        '从 2-Back、较短试次开始，准确优先',
+        '看进步曲线而非单次侥幸',
+        '完整规则与迁移争议见 N-Back 指南',
+      ],
+      toolAppName: 'Dual N-Back 训练',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: '工作记忆基础',
+      methodHref: '/methods/attention-anchors/',
+      methodLabel: '注意力锚点',
+      planHref: '/plans/21-day-focus/',
+      planLabel: '21 日专注重建',
+      evidenceHref: '/guides/nback-guide/',
+      evidenceLabel: 'N-Back / Dual N-Back 指南',
+    },
+    en: {
+      title: 'Dual N-Back',
+      description:
+        'Online Dual N-Back: track position and letter vs N steps back—dual-stream working memory with progress curves.',
+      focus: 'Dual-stream WM',
+      summary:
+        'Dual N-Back tracks a spatial stream and a letter stream together. Task gains are common; far transfer remains debated. A=position, L=letter; press both if needed.',
+      tips: [
+        'Warm-up trials need no response; A=position, L=letter',
+        'Press nothing if neither matches; both keys allowed',
+        'Start at 2-Back with shorter blocks; accuracy first',
+        'Trust the progress curve, not one lucky run',
+        'See the N-Back guide for protocol and transfer debate',
+      ],
+      toolAppName: 'Dual N-Back training',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Working memory basics',
+      methodHref: '/methods/attention-anchors/',
+      methodLabel: 'Attention anchors',
+      planHref: '/plans/21-day-focus/',
+      planLabel: '21-day focus',
+      evidenceHref: '/guides/nback-guide/',
+      evidenceLabel: 'N-Back / Dual N-Back guide',
+    },
+    es: {
+      title: 'Dual N-Back',
+      description: 'Posición y letra vs N pasos atrás—memoria de trabajo dual.',
+      focus: 'WM dual',
+      summary: 'A=posición, L=letra. Transferencia lejana debatida.',
+      tips: ['A posición, L letra', 'Nada si no hay match', 'Empieza en 2-Back'],
+      toolAppName: 'Dual N-Back',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Memoria de trabajo',
+      methodHref: '/methods/attention-anchors/',
+      methodLabel: 'Anclas',
+      planHref: '/plans/21-day-focus/',
+      planLabel: '21 días',
+      evidenceHref: '/guides/nback-guide/',
+      evidenceLabel: 'Guía N-Back',
+    },
+    ja: {
+      title: 'Dual N-Back',
+      description: '位置と文字を同時に N 手前と比較。',
+      focus: '二重 WM',
+      summary: 'A=位置、L=文字。遠転移は議論中。',
+      tips: ['A位置 L文字', 'どちらも違うなら押さない', '2-Backから'],
+      toolAppName: 'Dual N-Back',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'WM',
+      methodHref: '/methods/attention-anchors/',
+      methodLabel: 'アンカー',
+      planHref: '/plans/21-day-focus/',
+      planLabel: '21日',
+      evidenceHref: '/guides/nback-guide/',
+      evidenceLabel: 'N-Backガイド',
+    },
+    ko: {
+      title: 'Dual N-Back',
+      description: '위치와 글자를 N단계 전과 동시 비교.',
+      focus: '이중 WM',
+      summary: 'A=위치, L=글자. 원거리 전이는 논쟁적.',
+      tips: ['A 위치 L 글자', '둘 다 아니면 누르지 않기', '2-Back부터'],
+      toolAppName: 'Dual N-Back',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: '작업기억',
+      methodHref: '/methods/attention-anchors/',
+      methodLabel: '앵커',
+      planHref: '/plans/21-day-focus/',
+      planLabel: '21일',
+      evidenceHref: '/guides/nback-guide/',
+      evidenceLabel: 'N-Back 가이드',
+    },
+    ru: {
+      title: 'Dual N-Back',
+      description: 'Позиция и буква vs N шагов назад.',
+      focus: 'Двойная WM',
+      summary: 'A=позиция, L=буква. Дальний перенос спорен.',
+      tips: ['A позиция, L буква', 'Ничего если нет совпадений', 'С 2-Back'],
+      toolAppName: 'Dual N-Back',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Рабочая память',
+      methodHref: '/methods/attention-anchors/',
+      methodLabel: 'Якоря',
+      planHref: '/plans/21-day-focus/',
+      planLabel: '21 день',
+      evidenceHref: '/guides/nback-guide/',
+      evidenceLabel: 'Гайд N-Back',
+    },
+  },
 };
 
 function lp(locale: Locale, path: string) {
@@ -480,10 +608,18 @@ export function getToolPage(slug: ToolSlug, locale: Locale): ToolPageConfig {
     principleHref: lp(locale, base.principleHref),
     methodHref: base.methodHref ? lp(locale, base.methodHref) : undefined,
     planHref: base.planHref ? lp(locale, base.planHref) : undefined,
+    evidenceHref: base.evidenceHref ? lp(locale, base.evidenceHref) : undefined,
   };
 }
 
-export const TOOL_SLUGS: ToolSlug[] = ['schulte', 'reaction', 'n-back', 'stroop', 'focus-timer'];
+export const TOOL_SLUGS: ToolSlug[] = [
+  'schulte',
+  'reaction',
+  'n-back',
+  'dual-nback',
+  'stroop',
+  'focus-timer',
+];
 
 export function toolCanonical(slug: ToolSlug): string {
   return `/tools/${slug}/`;

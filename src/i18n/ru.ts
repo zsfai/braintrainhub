@@ -5,6 +5,7 @@ export const ru: UiDict = {
   tagline: 'Когнитивные тренировки и фокус',
   nav: [
     { href: '/tools/', label: 'Инструменты' },
+    { href: '/guides/', label: 'Гайды' },
     { href: '/principles/', label: 'Принципы' },
     { href: '/methods/', label: 'Методы' },
     { href: '/plans/', label: 'Планы' },
@@ -44,6 +45,16 @@ export const ru: UiDict = {
   kindMethods: 'Методы',
   kindPlans: 'Планы',
   kindTools: 'Инструменты',
+  kindGuides: 'Гайды',
+  kindGlossary: 'Глоссарий',
+  toolEvidence: 'Доказательства и ожидания',
+  evidenceHonestyTitle: 'Честно об доказательствах',
+  evidenceHonestyBody:
+    'Близкий перенос (рост в тренируемом навыке) обычно ясен; далёкий к IQ, учёбе или повседневному фокусу слаб или спорен. Это не медицина.',
+  progressTitle: 'Недавний прогресс',
+  editorialPolicy: 'Редакционная политика',
+  sourcesLabel: 'Стандарты источников',
+  contactLabel: 'Контакты',
   toolHowTo: 'Как пользоваться',
   toolPrinciple: 'Принцип',
   toolMethod: 'Метод',
@@ -92,6 +103,10 @@ export const ru: UiDict = {
     ],
     principlesBody:
       'Используем формулировки вроде когнитивного тренинга и образования. При стойких трудностях обратитесь к специалисту.',
+    editorialBody: 'Пишем о механизмах, границах тренировки и переноса — без пугающего маркетинга.',
+    sourcesBody: 'Предпочитаем рецензируемые статьи, метаанализы и обзоры.',
+    updatePolicyBody: 'Гайды и принципы обновляются с доказательствами и продуктом.',
+    contactBody: 'Ошибки и битые ссылки: hello@braintrainlab.com (не медкабинет).',
   },
   faq: {
     title: 'FAQ',

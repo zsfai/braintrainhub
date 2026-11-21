@@ -5,6 +5,7 @@ export const es: UiDict = {
   tagline: 'Entrenamiento cognitivo y recuperación del foco',
   nav: [
     { href: '/tools/', label: 'Herramientas' },
+    { href: '/guides/', label: 'Guías' },
     { href: '/principles/', label: 'Principios' },
     { href: '/methods/', label: 'Métodos' },
     { href: '/plans/', label: 'Planes' },
@@ -44,6 +45,16 @@ export const es: UiDict = {
   kindMethods: 'Métodos',
   kindPlans: 'Planes',
   kindTools: 'Herramientas',
+  kindGuides: 'Guías',
+  kindGlossary: 'Glosario',
+  toolEvidence: 'Evidencia y expectativas',
+  evidenceHonestyTitle: 'Honestidad sobre la evidencia',
+  evidenceHonestyBody:
+    'La transferencia cercana (mejorar en lo practicado) suele ser clara; la lejana a CI, notas o foco cotidiano es débil o debatida. No es atención médica.',
+  progressTitle: 'Progreso reciente',
+  editorialPolicy: 'Política editorial',
+  sourcesLabel: 'Estándares de fuentes',
+  contactLabel: 'Contacto',
   toolHowTo: 'Cómo usar esta herramienta',
   toolPrinciple: 'Principio',
   toolMethod: 'Método',
@@ -95,6 +106,10 @@ export const es: UiDict = {
     ],
     principlesBody:
       'Usamos términos como entrenamiento cognitivo, práctica de atención y educación. Si tienes malestar persistente, busca ayuda profesional cualificada.',
+    editorialBody: 'Priorizamos mecanismos, qué entrena y qué no, y límites de transferencia.',
+    sourcesBody: 'Preferimos papers revisados, metaanálisis y revisiones de referencia.',
+    updatePolicyBody: 'Guías y principios se actualizan con evidencia y cambios de producto.',
+    contactBody: 'Errores o enlaces rotos: hello@braintrainlab.com (sin consultas médicas).',
   },
   faq: {
     title: 'Preguntas frecuentes',
