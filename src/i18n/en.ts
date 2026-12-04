@@ -73,7 +73,7 @@ export const en: UiDict = {
       'Attention lost to endless clips can be rebuilt with practice and rhythm. Tools, principles, and plans—education only, no medical claims.',
     sectionTrain: 'Start with tools',
     sectionTrainLead:
-      'In-browser drills covering attention, reaction, working memory, inhibition, Dual N-Back, and focus sessions.',
+      'In-browser drills covering attention, reaction, working memory, inhibition, Dual N-Back, Sudoku, and focus sessions.',
     sectionPrinciples: 'Understand first',
     sectionPrinciplesLead:
       'Learn attention systems, reward loops, and cognitive load so you choose drills with intent.',
@@ -94,7 +94,7 @@ export const en: UiDict = {
     weDont: 'What we do not do',
     principles: 'Content principles',
     weDoItems: [
-      'In-browser cognitive drills (attention, working memory, inhibition, rhythm)',
+      'In-browser cognitive drills (attention, working memory, inhibition, Sudoku, rhythm)',
       'Behavioral and cognitive science explainers',
       'Environment, habit, and schedule methods',
       'Training plans that connect the above',
@@ -122,7 +122,7 @@ export const en: UiDict = {
   },
   toolsIndex: {
     title: 'Training tools',
-    metaDescription: 'Schulte table, reaction time, N-Back, Dual N-Back, Stroop, and focus timer.',
+    metaDescription: 'Schulte table, reaction time, N-Back, Dual N-Back, Stroop, focus timer, and Sudoku.',
     lead: 'Pick one session you can finish today. Scores stay in your browser; reset anytime.',
   },
   notFound: {

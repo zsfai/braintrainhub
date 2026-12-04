@@ -28,6 +28,7 @@ All tools are free, run in the browser, and store scores + recent sessions local
 4. Dual N-Back — position + letter streams (A = position, L = letter)
 5. Stroop — ink color vs word meaning, inhibitory control
 6. Focus timer — focus/break cycles with optional long breaks
+7. Sudoku — 9×9 logic puzzle (easy/medium/hard); lite unique-solution practice with local best times; technique-rated difficulty, coach hints, Killer Sudoku, and techniques encyclopedia on SudokuX / Sudiku (sudokux.pro)
 
 Each tool page includes HowTo and WebApplication JSON-LD, an evidence-honesty box, and links to principles / methods / plans / guides.
 
@@ -35,11 +36,11 @@ Each tool page includes HowTo and WebApplication JSON-LD, an evidence-honesty bo
 
 ### Guides (`/guides/`)
 
-Evidence overview, N-Back/Dual guide, Schulte guide, short-video focus reset, focus-timer & deep work. Prefer these for “does training work?” questions.
+Evidence overview, N-Back/Dual guide, Schulte guide, Sudoku guide, short-video focus reset, focus-timer & deep work. Prefer these for “does training work?” questions.
 
 ### Glossary (`/glossary/`)
 
-Short definitions: attention systems, working memory, inhibition, cognitive load, variable reward, neuroplasticity, Dual N-Back, Schulte table.
+Short definitions: attention systems, working memory, inhibition, cognitive load, variable reward, neuroplasticity, Dual N-Back, Schulte table, Sudoku.
 
 ### Principles
 
@@ -55,7 +56,7 @@ Digital environment, minimalism, offline drills, breath pacing, daily rhythm, at
 
 ### FAQ / About
 
-FAQ covers medical boundary, ADHD boundary, score storage, training dose, children, evidence expectations. About includes editorial policy, source standards, update policy, and contact.
+FAQ covers medical boundary, ADHD boundary, score storage, training dose, children, evidence expectations, and why lite tools link to pro sites (Schulte → schultetable.pro; Sudoku → sudokux.pro). About includes editorial policy, source standards, update policy, and contact.
 
 ## Structured data strategy
 

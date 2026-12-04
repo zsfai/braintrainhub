@@ -9,11 +9,13 @@ level: intermediate
 related:
   - nback-guide
   - schulte-guide
+  - sudoku-guide
   - focus-timer-deep-work
-updated: "2026-03-21"
+updated: "2026-12-04"
 relatedTools:
   - n-back
   - schulte
+  - sudoku
   - stroop
   - focus-timer
 ---
@@ -71,6 +73,7 @@ relatedTools:
 | 坐下来开始做事 | [注意力锚点](/methods/attention-anchors/)、专注会话 | 中等：启动结构 |
 | 感受工作记忆极限 | [N-Back](/tools/n-back/) | 主要：专项 |
 | 有序视觉搜索 | [舒尔特](/tools/schulte/) | 主要：专项 |
+| 逻辑约束推理热身 | [数独](/tools/sudoku/) | 主要：专项（轻量）；进阶见 SudokuX |
 | 「变聪明」 | 重新定义目标 | 单独训练不够 |
 
 刷短视频后的重建，优先看 [短视频后专注重建 7 步](/guides/short-video-focus-reset/)；深度工作会话看 [专注会话与深度工作](/guides/focus-timer-deep-work/)。
@@ -113,6 +116,7 @@ relatedTools:
 
 - 要操作 N-Back：读 [N-Back 完整指南](/guides/nback-guide/)  
 - 要操作舒尔特：读 [舒尔特指南](/guides/schulte-guide/)  
+- 要操作数独：读 [数独指南](/guides/sudoku-guide/)  
 - 刷片后当下重建：读 [短视频后 7 步](/guides/short-video-focus-reset/)  
 - 深工结构：读 [专注会话与深度工作](/guides/focus-timer-deep-work/)  
 - 本页只负责：**证据地图与预期校准**  

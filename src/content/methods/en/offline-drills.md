@@ -13,6 +13,7 @@ updated: "2026-11-08"
 relatedTools:
   - schulte
   - reaction
+  - sudoku
 ---
 
 Online tools log scores easily, but screens can still trigger scrolling. Offline drills offer **physical cutoff**.
@@ -20,8 +21,9 @@ Online tools log scores easily, but screens can still trigger scrolling. Offline
 ## Three Easy Drills
 
 1. **Paper Schulte**: hand-draw a 5×5 number grid, time with a watch; mirror online [Schulte tool](/en/tools/schulte/) strategy (central fixation, ordered scan).
-2. **15-minute walk without headphones**: notice steps and breath—not meditation perfection, just no new information feed.
-3. **Environment scan**: pick a room, find 10 red objects in order—orienting without algorithmic recommendations.
+2. **Paper Sudoku**: one Easy puzzle is enough; mirror the online [Sudoku tool](/en/tools/sudoku/); coach mode on [sudokux.pro](https://sudokux.pro/).
+3. **15-minute walk without headphones**: notice steps and breath—not meditation perfection, just no new information feed.
+4. **Environment scan**: pick a room, find 10 red objects in order—orienting without algorithmic recommendations.
 
 ## When to Use
 

@@ -19,7 +19,14 @@ export type ToolPageConfig = {
   evidenceLabel?: string;
 };
 
-export type ToolSlug = 'schulte' | 'reaction' | 'n-back' | 'stroop' | 'focus-timer' | 'dual-nback';
+export type ToolSlug =
+  | 'schulte'
+  | 'reaction'
+  | 'n-back'
+  | 'stroop'
+  | 'focus-timer'
+  | 'dual-nback'
+  | 'sudoku';
 
 const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = {
   schulte: {
@@ -594,6 +601,120 @@ const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = 
       evidenceLabel: 'Гайд N-Back',
     },
   },
+  sudoku: {
+    zh: {
+      title: '数独',
+      description:
+        '在线轻量数独：9×9 填数练习逻辑推理与工作记忆。含本地成绩；技巧评级、教练提示与杀手数独见专业站 SudokuX（sudokux.pro）。',
+      focus: '逻辑推理',
+      summary:
+        '数独练的是约束满足与工作记忆：在行、列、宫不重复的规则下推理填数。本站提供简单/中等/困难练习与本地最佳用时；完整技巧阶梯、教练提示与每日挑战请用 SudokuX。',
+      tips: [
+        '点击格子后用数字键或底部数字盘填入；Delete/Backspace 清除',
+        '方向键移动选中格；Space 开新一局',
+        '先选易局求稳，再提高难度；错误会计入本局',
+        '专业技巧评级、教练模式与杀手数独见 SudokuX（sudokux.pro）',
+        '证据与合理预期见「数独指南」',
+      ],
+      toolAppName: '数独训练',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: '工作记忆基础',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: '离线纸笔练习',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7 日重置',
+      evidenceHref: '/guides/sudoku-guide/',
+      evidenceLabel: '数独指南',
+    },
+    en: {
+      title: 'Sudoku',
+      description:
+        'Lite online Sudoku for logic and working memory. Local best times; technique ratings, coach hints, and Killer Sudoku on SudokuX (sudokux.pro).',
+      focus: 'Logic',
+      summary:
+        'Sudoku trains constraint reasoning and working memory on a 9×9 grid. This site is a simple practice build with easy/medium/hard and local scores; full coach mode lives on SudokuX.',
+      tips: [
+        'Select a cell, then use 1–9 or the pad; Delete/Backspace clears',
+        'Arrow keys move; Space starts a new puzzle',
+        'Start easy, then raise difficulty; wrong digits count as errors',
+        'Technique ratings and coach hints on SudokuX (sudokux.pro)',
+        'See the Sudoku guide for evidence and expectations',
+      ],
+      toolAppName: 'Sudoku training',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Working memory basics',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'Offline drills',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7-day reset',
+      evidenceHref: '/guides/sudoku-guide/',
+      evidenceLabel: 'Sudoku guide',
+    },
+    es: {
+      title: 'Sudoku',
+      description: 'Sudoku ligero online; versión Pro con coach en SudokuX.',
+      focus: 'Lógica',
+      summary: 'Rellena 1–9 sin repetir en fila, columna o caja. Pro en sudokux.pro.',
+      tips: ['Clic + 1–9; Delete borra', 'Flechas mueven; Espacio nueva partida', 'Pro: sudokux.pro'],
+      toolAppName: 'Sudoku',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Memoria de trabajo',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'Práctica offline',
+      planHref: '/plans/7-day-reset/',
+      planLabel: 'Reinicio 7 días',
+      evidenceHref: '/guides/sudoku-guide/',
+      evidenceLabel: 'Guía Sudoku',
+    },
+    ja: {
+      title: '数独',
+      description: '軽量数独。Pro は SudokuX（sudokux.pro）。',
+      focus: '論理',
+      summary: '行・列・枠で重複なく埋める。本格コーチは SudokuX。',
+      tips: ['マス選択後 1–9', '矢印で移動、Space で新規', 'Pro: sudokux.pro'],
+      toolAppName: '数独',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'WM',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'オフライン練習',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7日',
+      evidenceHref: '/guides/sudoku-guide/',
+      evidenceLabel: '数独ガイド',
+    },
+    ko: {
+      title: '스도쿠',
+      description: '가벼운 스도쿠. Pro는 SudokuX.',
+      focus: '논리',
+      summary: '행·열·박스에 1–9. 코치 모드는 SudokuX.',
+      tips: ['칸 선택 후 1–9', '화살표 이동, Space 새 판', 'Pro: sudokux.pro'],
+      toolAppName: '스도쿠',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: '작업기억',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: '오프라인 연습',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7일',
+      evidenceHref: '/guides/sudoku-guide/',
+      evidenceLabel: '스도쿠 가이드',
+    },
+    ru: {
+      title: 'Судоку',
+      description: 'Лёгкое судоку онлайн; Pro — SudokuX.',
+      focus: 'Логика',
+      summary: 'Заполните 1–9 без повторов. Коуч — на sudokux.pro.',
+      tips: ['Клик + 1–9; Delete очищает', 'Стрелки и Пробел — новая партия', 'Pro: sudokux.pro'],
+      toolAppName: 'Судоку',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Рабочая память',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'Офлайн-практика',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7 дней',
+      evidenceHref: '/guides/sudoku-guide/',
+      evidenceLabel: 'Гайд судоку',
+    },
+  },
 };
 
 function lp(locale: Locale, path: string) {
@@ -619,6 +740,7 @@ export const TOOL_SLUGS: ToolSlug[] = [
   'dual-nback',
   'stroop',
   'focus-timer',
+  'sudoku',
 ];
 
 export function toolCanonical(slug: ToolSlug): string {

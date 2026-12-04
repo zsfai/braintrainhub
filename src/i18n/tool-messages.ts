@@ -21,6 +21,28 @@ export type ToolMessages = {
     complete: (time: string, err: number) => string;
     again: string;
   };
+  sudoku: {
+    proTitle: string;
+    proDesc: string;
+    proLink: string;
+    difficulty: string;
+    easy: string;
+    medium: string;
+    hard: string;
+    startSpace: string;
+    clear: string;
+    time: string;
+    errors: string;
+    gridAria: string;
+    padAria: string;
+    idle: string;
+    prep: string;
+    inProgress: string;
+    wrong: string;
+    progress: (left: number) => string;
+    complete: (time: string, err: number) => string;
+    again: string;
+  };
   reaction: {
     startBlock: string;
     bestMedian: string;
@@ -121,6 +143,28 @@ const messages: Record<Locale, ToolMessages> = {
       find: (n) => `请找 ${n}`,
       complete: (time, err) => `完成！用时 ${time}，错误 ${err} 次。需要毫秒级计时与进阶模式？见上方专业舒尔特链接。`,
       again: '再来一轮',
+    },
+    sudoku: {
+      proTitle: '需要专业级数独？',
+      proDesc: '本站为轻量练习版。技巧评级难度、教练提示、杀手数独与技巧百科请前往 SudokuX。',
+      proLink: 'Sudiku · sudokux.pro',
+      difficulty: '难度',
+      easy: '简单',
+      medium: '中等',
+      hard: '困难',
+      startSpace: '新局（Space）',
+      clear: '清除',
+      time: '用时',
+      errors: '错误',
+      gridAria: '数独棋盘',
+      padAria: '数字输入',
+      idle: '选择难度后开始。点击格子，用 1–9 或下方数字盘填入。',
+      prep: '行、列、宫各含 1–9 且不重复。先推理再落笔。',
+      inProgress: '进行中…',
+      wrong: '该格数字不正确',
+      progress: (left) => `还剩 ${left} 格`,
+      complete: (time, err) => `完成！用时 ${time}，错误 ${err} 次。技巧教练与进阶模式见上方 SudokuX。`,
+      again: '再来一局',
     },
     reaction: {
       startBlock: '开始一组（6 次）',
@@ -227,6 +271,28 @@ const messages: Record<Locale, ToolMessages> = {
       complete: (time, err) => `Done in ${time}, ${err} error(s). For ms timing and advanced modes, use the Pro link above.`,
       again: 'Another round',
     },
+    sudoku: {
+      proTitle: 'Need pro-level Sudoku?',
+      proDesc: 'This site is a lite build. Technique ratings, coach hints, Killer Sudoku, and the encyclopedia live on SudokuX.',
+      proLink: 'Sudiku · sudokux.pro',
+      difficulty: 'Difficulty',
+      easy: 'Easy',
+      medium: 'Medium',
+      hard: 'Hard',
+      startSpace: 'New game (Space)',
+      clear: 'Clear',
+      time: 'Time',
+      errors: 'Errors',
+      gridAria: 'Sudoku board',
+      padAria: 'Number pad',
+      idle: 'Pick a difficulty and start. Select a cell, then use 1–9 or the pad.',
+      prep: 'Each row, column, and box must hold 1–9 once. Reason before you place.',
+      inProgress: 'Running…',
+      wrong: 'That digit is incorrect',
+      progress: (left) => `${left} cells left`,
+      complete: (time, err) => `Done in ${time}, ${err} error(s). Coach mode and advanced play: SudokuX above.`,
+      again: 'Another puzzle',
+    },
     reaction: {
       startBlock: 'Start block (6 trials)',
       bestMedian: 'Best median',
@@ -331,6 +397,28 @@ const messages: Record<Locale, ToolMessages> = {
       find: (n) => `Busca ${n}`,
       complete: (time, err) => `Listo: ${time}, ${err} error(es). Para ms y modos Pro, enlace arriba.`,
       again: 'Otra ronda',
+    },
+    sudoku: {
+      proTitle: '¿Sudoku profesional?',
+      proDesc: 'Versión ligera aquí. Valoración por técnicas, coach y Killer en SudokuX.',
+      proLink: 'Sudiku · sudokux.pro',
+      difficulty: 'Dificultad',
+      easy: 'Fácil',
+      medium: 'Media',
+      hard: 'Difícil',
+      startSpace: 'Nueva (Espacio)',
+      clear: 'Borrar',
+      time: 'Tiempo',
+      errors: 'Errores',
+      gridAria: 'Tablero Sudoku',
+      padAria: 'Teclado numérico',
+      idle: 'Elige dificultad y empieza. Clic + 1–9.',
+      prep: 'Fila, columna y caja: 1–9 sin repetir.',
+      inProgress: 'En curso…',
+      wrong: 'Dígito incorrecto',
+      progress: (left) => `Quedan ${left}`,
+      complete: (time, err) => `Listo: ${time}, ${err} error(es). Pro: SudokuX arriba.`,
+      again: 'Otra partida',
     },
     reaction: {
       startBlock: 'Iniciar bloque (6 ensayos)',
@@ -437,6 +525,28 @@ const messages: Record<Locale, ToolMessages> = {
       complete: (time, err) => `完了 ${time}、ミス ${err}。Pro は上のリンクへ。`,
       again: 'もう一周',
     },
+    sudoku: {
+      proTitle: 'プロ級数独が必要？',
+      proDesc: '当サイトは軽量版。テクニック評価・コーチ・キラーは SudokuX へ。',
+      proLink: 'Sudiku · sudokux.pro',
+      difficulty: '難易度',
+      easy: '初級',
+      medium: '中級',
+      hard: '上級',
+      startSpace: '新規（Space）',
+      clear: '消去',
+      time: '時間',
+      errors: 'ミス',
+      gridAria: '数独盤',
+      padAria: '数字パッド',
+      idle: '難易度を選んで開始。マス選択後 1–9。',
+      prep: '行・列・枠で 1–9 が重複しないように。',
+      inProgress: '実行中…',
+      wrong: 'その数字は不正解',
+      progress: (left) => `残り ${left}`,
+      complete: (time, err) => `完了 ${time}、ミス ${err}。Pro は上の SudokuX。`,
+      again: 'もう一局',
+    },
     reaction: {
       startBlock: '開始（6 試行）',
       bestMedian: 'ベスト中央値',
@@ -540,6 +650,28 @@ const messages: Record<Locale, ToolMessages> = {
       inProgress: '진행 중…',
       find: (n) => `${n} 찾기`,
       complete: (time, err) => `완료 ${time}, 오류 ${err}. Pro 링크 참고.`,
+      again: '다시',
+    },
+    sudoku: {
+      proTitle: '프로 스도쿠가 필요하신가요?',
+      proDesc: '여기는 경량판입니다. 기법 등급·코치·킬러는 SudokuX.',
+      proLink: 'Sudiku · sudokux.pro',
+      difficulty: '난이도',
+      easy: '쉬움',
+      medium: '보통',
+      hard: '어려움',
+      startSpace: '새 판 (Space)',
+      clear: '지우기',
+      time: '시간',
+      errors: '오류',
+      gridAria: '스도쿠 판',
+      padAria: '숫자 패드',
+      idle: '난이도 선택 후 시작. 칸 선택 후 1–9.',
+      prep: '행·열·박스에 1–9가 한 번씩.',
+      inProgress: '진행 중…',
+      wrong: '잘못된 숫자',
+      progress: (left) => `남은 칸 ${left}`,
+      complete: (time, err) => `완료 ${time}, 오류 ${err}. Pro는 위 SudokuX.`,
       again: '다시',
     },
     reaction: {
@@ -646,6 +778,28 @@ const messages: Record<Locale, ToolMessages> = {
       find: (n) => `Найдите ${n}`,
       complete: (time, err) => `Готово: ${time}, ошибок ${err}. Pro — ссылка выше.`,
       again: 'Ещё раунд',
+    },
+    sudoku: {
+      proTitle: 'Нужно профессиональное судоку?',
+      proDesc: 'Здесь лёгкая версия. Рейтинг техник, коуч и Killer — на SudokuX.',
+      proLink: 'Sudiku · sudokux.pro',
+      difficulty: 'Сложность',
+      easy: 'Лёгкий',
+      medium: 'Средний',
+      hard: 'Сложный',
+      startSpace: 'Новая (Пробел)',
+      clear: 'Очистить',
+      time: 'Время',
+      errors: 'Ошибки',
+      gridAria: 'Поле судоку',
+      padAria: 'Цифровая панель',
+      idle: 'Выберите сложность и начните. Клик + 1–9.',
+      prep: 'В каждой строке, столбце и блоке — цифры 1–9 без повторов.',
+      inProgress: 'Идёт…',
+      wrong: 'Неверная цифра',
+      progress: (left) => `Осталось ${left}`,
+      complete: (time, err) => `Готово: ${time}, ошибок ${err}. Pro — SudokuX выше.`,
+      again: 'Ещё партия',
     },
     reaction: {
       startBlock: 'Старт (6 попыток)',

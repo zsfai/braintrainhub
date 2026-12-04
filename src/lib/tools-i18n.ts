@@ -59,6 +59,14 @@ const zh: ToolMeta[] = [
     path: '/tools/focus-timer/',
     order: 6,
   },
+  {
+    slug: 'sudoku',
+    title: '数独',
+    description: '在线轻量数独：填满行列宫，训练逻辑推理与工作记忆；专业版见 SudokuX。',
+    focus: '逻辑推理',
+    path: '/tools/sudoku/',
+    order: 7,
+  },
 ];
 
 const es: ToolMeta[] = [
@@ -109,6 +117,14 @@ const es: ToolMeta[] = [
     focus: 'Ritmo',
     path: '/tools/focus-timer/',
     order: 6,
+  },
+  {
+    slug: 'sudoku',
+    title: 'Sudoku',
+    description: 'Sudoku ligero: rellena filas, columnas y cajas; versión Pro en SudokuX.',
+    focus: 'Lógica',
+    path: '/tools/sudoku/',
+    order: 7,
   },
 ];
 
@@ -161,6 +177,14 @@ const en: ToolMeta[] = [
     path: '/tools/focus-timer/',
     order: 6,
   },
+  {
+    slug: 'sudoku',
+    title: 'Sudoku',
+    description: 'Lite Sudoku for logic and working memory; full coach mode on SudokuX.',
+    focus: 'Logic',
+    path: '/tools/sudoku/',
+    order: 7,
+  },
 ];
 
 const ja: ToolMeta[] = [
@@ -211,6 +235,14 @@ const ja: ToolMeta[] = [
     focus: 'リズム',
     path: '/tools/focus-timer/',
     order: 6,
+  },
+  {
+    slug: 'sudoku',
+    title: '数独',
+    description: '軽量数独で論理とワーキングメモリ。Pro は SudokuX。',
+    focus: '論理',
+    path: '/tools/sudoku/',
+    order: 7,
   },
 ];
 
@@ -263,6 +295,14 @@ const ko: ToolMeta[] = [
     path: '/tools/focus-timer/',
     order: 6,
   },
+  {
+    slug: 'sudoku',
+    title: '스도쿠',
+    description: '가벼운 스도쿠로 논리·작업기억 연습. Pro는 SudokuX.',
+    focus: '논리',
+    path: '/tools/sudoku/',
+    order: 7,
+  },
 ];
 
 const ru: ToolMeta[] = [
@@ -313,6 +353,14 @@ const ru: ToolMeta[] = [
     focus: 'Ритм',
     path: '/tools/focus-timer/',
     order: 6,
+  },
+  {
+    slug: 'sudoku',
+    title: 'Судоку',
+    description: 'Лёгкое судоку для логики и рабочей памяти; Pro — SudokuX.',
+    focus: 'Логика',
+    path: '/tools/sudoku/',
+    order: 7,
   },
 ];
 

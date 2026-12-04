@@ -72,7 +72,7 @@ export const ja: UiDict = {
     heroLead:
       '奪われた注意力は練習とリズムで少しずつ戻せます。ツール・原理・プラン—教育目的のみ。',
     sectionTrain: 'ツールから',
-    sectionTrainLead: '注意・反応・ワーキングメモリ・抑制・集中セッションの5種。',
+    sectionTrainLead: '注意・反応・ワーキングメモリ・抑制・Dual N-Back・数独・集中セッション。',
     sectionPrinciples: 'まず原理',
     sectionPrinciplesLead: '注意システム、報酬回路、認知負荷を理解して選ぶ。',
     sectionPlans: 'プランに沿って',
@@ -90,7 +90,7 @@ export const ja: UiDict = {
     weDont: '提供しないこと',
     principles: 'コンテンツ方針',
     weDoItems: [
-      'ブラウザ認知ドリル（注意、WM、抑制、リズム）',
+      'ブラウザ認知ドリル（注意、WM、抑制、数独、リズム）',
       '行動・認知科学の解説',
       '環境・習慣・スケジュールの方法',
       '上記をつなぐトレーニングプラン',
@@ -114,7 +114,7 @@ export const ja: UiDict = {
   },
   toolsIndex: {
     title: 'トレーニングツール',
-    metaDescription: 'シュルテ、反応時、N-Back、ストループ、集中タイマー。',
+    metaDescription: 'シュルテ、反応時、N-Back、ストループ、集中タイマー、数独。',
     lead: '今日終えられるセッションを選んでください。スコアはブラウザに保存されます。',
   },
   notFound: {

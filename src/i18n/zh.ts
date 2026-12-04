@@ -72,7 +72,7 @@ export const zh: UiDict = {
     heroLead:
       '短视频抽走的注意力，可以用训练与节律一点点找回来。这里有工具、原理与计划——只做专业科普，不做医疗承诺。',
     sectionTrain: '从训练开始',
-    sectionTrainLead: '在线工具覆盖注意力、反应、工作记忆、抑制控制、Dual N-Back 与专注节律。',
+    sectionTrainLead: '在线工具覆盖注意力、反应、工作记忆、抑制控制、Dual N-Back、数独与专注节律。',
     sectionPrinciples: '先懂原理',
     sectionPrinciplesLead: '理解注意系统、奖赏回路与认知负荷，选练习才不盲目。',
     sectionPlans: '跟着计划走',
@@ -91,7 +91,7 @@ export const zh: UiDict = {
     weDont: '我们不做什么',
     principles: '内容原则',
     weDoItems: [
-      '可在线练习的认知训练工具（注意力、工作记忆、抑制控制、Dual N-Back、节律）',
+      '可在线练习的认知训练工具（注意力、工作记忆、抑制控制、Dual N-Back、数独、节律）',
       '行为与认知科学取向的原理科普与证据指南',
       '环境、习惯与日程层面的方法手段',
       '把上述内容串起来的训练计划',
@@ -120,7 +120,7 @@ export const zh: UiDict = {
   },
   toolsIndex: {
     title: '训练工具',
-    metaDescription: '在线认知训练：舒尔特方格、反应时、N-Back、Dual N-Back、斯特鲁普与专注计时。',
+    metaDescription: '在线认知训练：舒尔特方格、反应时、N-Back、Dual N-Back、斯特鲁普、专注计时与数独。',
     lead: '选一个今天能完成的练习。成绩保存在本机浏览器，可随时重置。',
   },
   notFound: {

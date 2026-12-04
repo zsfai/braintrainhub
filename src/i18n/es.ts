@@ -73,7 +73,7 @@ export const es: UiDict = {
       'La atención perdida en clips infinitos puede recuperarse con práctica y ritmo. Solo divulgación, sin promesas médicas.',
     sectionTrain: 'Empieza con las herramientas',
     sectionTrainLead:
-      'Cinco ejercicios en el navegador: atención, reacción, memoria de trabajo, inhibición y sesiones de foco.',
+      'Ejercicios en el navegador: atención, reacción, memoria de trabajo, inhibición, Sudoku y sesiones de foco.',
     sectionPrinciples: 'Entiende primero',
     sectionPrinciplesLead:
       'Sistemas de atención, bucles de recompensa y carga cognitiva—elige con criterio.',
@@ -94,7 +94,7 @@ export const es: UiDict = {
     weDont: 'Qué no hacemos',
     principles: 'Principios del contenido',
     weDoItems: [
-      'Ejercicios cognitivos en el navegador (atención, memoria de trabajo, inhibición, ritmo)',
+      'Ejercicios cognitivos en el navegador (atención, memoria de trabajo, inhibición, Sudoku, ritmo)',
       'Divulgación de ciencia del comportamiento y cognición',
       'Métodos de entorno, hábitos y horarios',
       'Planes que conectan lo anterior',
@@ -118,7 +118,7 @@ export const es: UiDict = {
   },
   toolsIndex: {
     title: 'Herramientas de entrenamiento',
-    metaDescription: 'Schulte, tiempo de reacción, N-Back, Stroop y temporizador de foco.',
+    metaDescription: 'Schulte, tiempo de reacción, N-Back, Stroop, temporizador de foco y Sudoku.',
     lead: 'Elige una sesión que puedas terminar hoy. Las puntuaciones quedan en tu navegador.',
   },
   notFound: {

@@ -48,6 +48,11 @@ const zh: FaqItem[] = [
       '本站提供轻量舒尔特练习与进步曲线；毫秒级计时、多模式与打印等专业功能由 Schulte Table Pro 提供。',
   },
   {
+    question: '数独为什么要链到 sudokux.pro？',
+    answer:
+      '本站提供轻量数独练习与本地成绩；技巧评级难度、教练提示、杀手数独与技巧百科等专业功能由 SudokuX（Sudiku）提供。',
+  },
+  {
     question: '训练计划应如何入门？',
     answer:
       '若感觉失控明显，可从「7 日重置」停损；想系统推进可选「21 日专注重建」或「四周综合」。短而规律优于偶发猛练，且不要用加练惩罚自己。',
@@ -111,6 +116,11 @@ const en: FaqItem[] = [
       'This site is a light Schulte build with local progress; millisecond timing, modes, and print kits live on Schulte Table Pro.',
   },
   {
+    question: 'Why link Sudoku to sudokux.pro?',
+    answer:
+      'This site is a lite Sudoku practice with local scores; technique ratings, coach hints, Killer Sudoku, and the encyclopedia live on SudokuX (Sudiku).',
+  },
+  {
     question: 'How should I start a plan?',
     answer:
       'If things feel out of control, try the 7-day reset; for structure, 21-day focus or 4-week blend. Short and regular beats occasional intensity.',
@@ -157,6 +167,10 @@ const ja: FaqItem[] = [
     answer: '軽量版は当サイト。高精度・多モードは Pro へ。',
   },
   {
+    question: 'なぜ sudokux.pro へリンク？',
+    answer: '軽量数独は当サイト。コーチとテクニック評価は SudokuX（Sudiku）。',
+  },
+  {
     question: 'プランの始め方は？',
     answer: '7日リセットから。21日・4週間は継続を優先。',
   },
@@ -190,6 +204,10 @@ const ko: FaqItem[] = [
   {
     question: '왜 schultetable.pro 링크?',
     answer: '가벼운 슐테는 여기, 전문 기능은 Pro.',
+  },
+  {
+    question: '왜 sudokux.pro 링크?',
+    answer: '가벼운 스도쿠는 여기, 코치·기법 등급은 SudokuX(Sudiku).',
   },
   {
     question: '플랜 시작법?',
@@ -229,6 +247,10 @@ const es: FaqItem[] = [
     answer: 'Aquí hay versión ligera; Pro tiene tiempo al ms y más modos.',
   },
   {
+    question: '¿Por qué enlazar Sudoku a sudokux.pro?',
+    answer: 'Aquí hay Sudoku ligero; coach y técnicas avanzadas están en SudokuX (Sudiku).',
+  },
+  {
     question: '¿Cómo empezar un plan?',
     answer: 'Reinicio de 7 días si hay descontrol; 21 días o 4 semanas para estructura.',
   },
@@ -262,6 +284,10 @@ const ru: FaqItem[] = [
   {
     question: 'Зачем ссылка на schultetable.pro?',
     answer: 'Здесь лёгкая версия; полный функционал — на Pro.',
+  },
+  {
+    question: 'Зачем ссылка на sudokux.pro?',
+    answer: 'Здесь лёгкое судоку; коуч и рейтинг техник — на SudokuX (Sudiku).',
   },
   {
     question: 'С чего начать план?',

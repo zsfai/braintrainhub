@@ -1,0 +1,56 @@
+---
+import '../../styles/tools.css';
+import { getToolMessages } from '../../i18n/tool-messages';
+import { t, type Locale } from '../../i18n';
+import { sudokuProUrl as getSudokuProUrl } from '../../lib/sudoku-pro';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'zh' } = Astro.props;
+const ui = t(locale);
+const m = getToolMessages(locale);
+const proUrl = getSudokuProUrl(locale);
+---
+
+<div class="tool-pro-callout">
+  <p class="tool-pro-callout__title">{m.sudoku.proTitle}</p>
+  <p class="tool-pro-callout__desc">{m.sudoku.proDesc}</p>
+  <a class="btn btn--primary" href={proUrl} target="_blank" rel="noopener noreferrer">
+    {m.sudoku.proLink}
+  </a>
+</div>
+
+<div id="sudoku-app" class="tool-shell">
+  <div class="tool-toolbar">
+    <div class="btn-row">
+      <label>
+        {m.sudoku.difficulty}
+        <select class="tool-select" data-diff>
+          <option value="easy" selected>{m.sudoku.easy}</option>
+          <option value="medium">{m.sudoku.medium}</option>
+          <option value="hard">{m.sudoku.hard}</option>
+        </select>
+      </label>
+      <button type="button" class="btn btn--primary" data-start>{m.sudoku.startSpace}</button>
+      <button type="button" class="btn" data-clear>{m.sudoku.clear}</button>
+    </div>
+    <div class="tool-stats">
+      <span>{m.sudoku.time} <strong data-timer>0:00</strong></span>
+      <span>{m.sudoku.errors} <strong data-errors>0</strong></span>
+      <span>{ui.bestScore} <strong data-best>—</strong></span>
+      <span>{ui.lastScore} <strong data-last>—</strong></span>
+    </div>
+  </div>
+  <div class="sudoku-board" data-grid aria-label={m.sudoku.gridAria}></div>
+  <div class="sudoku-pad" data-pad aria-label={m.sudoku.padAria}></div>
+  <p class="tool-feedback" data-feedback></p>
+  <div class="tool-sessions" data-sessions hidden></div>
+</div>
+
+<script>
+  import { initSudoku } from '../../scripts/sudoku/index.ts';
+  const app = document.getElementById('sudoku-app');
+  if (app) initSudoku(app);
+</script>

@@ -6,6 +6,7 @@ import NBackTool from '../tools/NBackTool.astro';
 import DualNBackTool from '../tools/DualNBackTool.astro';
 import StroopTool from '../tools/StroopTool.astro';
 import FocusTimerTool from '../tools/FocusTimerTool.astro';
+import SudokuTool from '../tools/SudokuTool.astro';
 import { getToolPage, toolCanonical, type ToolSlug } from '../../lib/tool-pages';
 import type { Locale } from '../../i18n';
 
@@ -41,4 +42,5 @@ const toolPath = toolCanonical(slug);
   {slug === 'dual-nback' && <DualNBackTool locale={locale} />}
   {slug === 'stroop' && <StroopTool locale={locale} />}
   {slug === 'focus-timer' && <FocusTimerTool locale={locale} />}
+  {slug === 'sudoku' && <SudokuTool locale={locale} />}
 </ToolPageShell>

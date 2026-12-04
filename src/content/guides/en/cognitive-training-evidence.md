@@ -9,11 +9,13 @@ level: intermediate
 related:
   - nback-guide
   - schulte-guide
+  - sudoku-guide
   - focus-timer-deep-work
-updated: "2026-03-21"
+updated: "2026-12-04"
 relatedTools:
   - n-back
   - schulte
+  - sudoku
   - stroop
   - focus-timer
 ---
@@ -71,6 +73,7 @@ Not every “useful” outcome must show up as an IQ score. Posner’s attention
 | Actually sitting down to start | [Attention anchors](/en/methods/attention-anchors/), focus sessions | Medium: startup structure |
 | Feeling working-memory limits | [N-Back](/en/tools/n-back/) | Primary: targeted |
 | Ordered visual search | [Schulte](/en/tools/schulte/) | Primary: targeted |
+| Logic / constraint warm-up | [Sudoku](/en/tools/sudoku/) | Primary: targeted (lite); advanced on SudokuX |
 | “Get smarter” | Redefine the goal | Training alone is not enough |
 
 After heavy scrolling, prioritize [7 steps to rebuild focus after short video](/en/guides/short-video-focus-reset/); for deep-work sessions, see [focus sessions and deep work](/en/guides/focus-timer-deep-work/).
@@ -113,6 +116,7 @@ Most people find **environment and sessions** contribute most to “can I start?
 
 - Operating N-Back: [N-Back complete guide](/en/guides/nback-guide/)
 - Operating Schulte: [Schulte guide](/en/guides/schulte-guide/)
+- Operating Sudoku: [Sudoku guide](/en/guides/sudoku-guide/)
 - Rebuild right after scrolling: [short-video 7 steps](/en/guides/short-video-focus-reset/)
 - Deep-work structure: [focus sessions and deep work](/en/guides/focus-timer-deep-work/)
 - This page owns only: **evidence map and expectation calibration**

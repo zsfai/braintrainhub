@@ -19,13 +19,13 @@ Each article and hub page includes a short **direct-answer** block (`#direct-ans
 
 ## Site structure
 
-- `/tools/` — Schulte table, reaction time, N-Back, Dual N-Back, Stroop, focus timer (free, client-side)
-- `/guides/` — evidence, N-Back/Dual guide, Schulte guide, short-video focus reset, deep-work timer guide
-- `/glossary/` — attention, working memory, inhibition, load, variable reward, plasticity, Dual N-Back, Schulte
+- `/tools/` — Schulte table, reaction time, N-Back, Dual N-Back, Stroop, focus timer, Sudoku (free, client-side; Sudoku pro features on sudokux.pro)
+- `/guides/` — evidence, N-Back/Dual guide, Schulte guide, Sudoku guide, short-video focus reset, deep-work timer guide
+- `/glossary/` — attention, working memory, inhibition, load, variable reward, plasticity, Dual N-Back, Schulte, Sudoku
 - `/principles/` — attention, reward loops, cognitive load, working memory, sleep rhythm (education only)
 - `/methods/` — environment design, digital minimalism, offline drills, breath, daily anchors
 - `/plans/` — 7-day reset, 21-day focus, 4-week blended schedules
-- `/faq/` — non-medical boundary, scores, ADHD boundary, how to start
+- `/faq/` — non-medical boundary, scores, ADHD boundary, pro-site links, how to start
 - `/about/` — mission, editorial policy, source standards, contact
 
 ## Boundaries (important for safe answers)
