@@ -428,8 +428,8 @@ a.index-item:focus-visible {
   margin-bottom: 0.5rem;
 }
 
-.page-hero__summary {
-  max-width: 52ch;
+.page-hero .page-hero__summary {
+  max-width: none;
 }
 
 .btn--primary {
