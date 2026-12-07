@@ -29,6 +29,7 @@ All tools are free, run in the browser, and store scores + recent sessions local
 5. Stroop — ink color vs word meaning, inhibitory control
 6. Focus timer — focus/break cycles with optional long breaks
 7. Sudoku — 9×9 logic puzzle (easy/medium/hard); lite unique-solution practice with local best times; technique-rated difficulty, coach hints, Killer Sudoku, and techniques encyclopedia on SudokuX / Sudiku (sudokux.pro)
+8. Kakuro — cross-sums lite bank (easy/medium/hard) with local best times; daily challenges, techniques, and printables on kakuro.pro
 
 Each tool page includes HowTo and WebApplication JSON-LD, an evidence-honesty box, and links to principles / methods / plans / guides.
 
@@ -56,7 +57,7 @@ Digital environment, minimalism, offline drills, breath pacing, daily rhythm, at
 
 ### FAQ / About
 
-FAQ covers medical boundary, ADHD boundary, score storage, training dose, children, evidence expectations, and why lite tools link to pro sites (Schulte → schultetable.pro; Sudoku → sudokux.pro). About includes editorial policy, source standards, update policy, and contact.
+FAQ covers medical boundary, ADHD boundary, score storage, training dose, children, evidence expectations, and why lite tools link to pro sites (Schulte → schultetable.pro; Sudoku → sudokux.pro; Kakuro → kakuro.pro). About includes editorial policy, source standards, update policy, and contact.
 
 ## Structured data strategy
 

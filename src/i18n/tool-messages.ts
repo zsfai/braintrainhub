@@ -43,6 +43,28 @@ export type ToolMessages = {
     complete: (time: string, err: number) => string;
     again: string;
   };
+  kakuro: {
+    proTitle: string;
+    proDesc: string;
+    proLink: string;
+    difficulty: string;
+    easy: string;
+    medium: string;
+    hard: string;
+    startSpace: string;
+    clear: string;
+    time: string;
+    errors: string;
+    gridAria: string;
+    padAria: string;
+    idle: string;
+    prep: string;
+    inProgress: string;
+    wrong: string;
+    progress: (left: number) => string;
+    complete: (time: string, err: number) => string;
+    again: string;
+  };
   reaction: {
     startBlock: string;
     bestMedian: string;
@@ -164,6 +186,28 @@ const messages: Record<Locale, ToolMessages> = {
       wrong: '该格数字不正确',
       progress: (left) => `还剩 ${left} 格`,
       complete: (time, err) => `完成！用时 ${time}，错误 ${err} 次。技巧教练与进阶模式见上方 SudokuX。`,
+      again: '再来一局',
+    },
+    kakuro: {
+      proTitle: '需要专业级 Kakuro？',
+      proDesc: '本站为轻量练习版。每日挑战、技巧百科、可打印与多尺寸盘面请前往 kakuro.pro。',
+      proLink: 'Kakuro Pro · kakuro.pro',
+      difficulty: '难度',
+      easy: '简单',
+      medium: '中等',
+      hard: '困难',
+      startSpace: '新局（Space）',
+      clear: '清除',
+      time: '用时',
+      errors: '错误',
+      gridAria: 'Kakuro 棋盘',
+      padAria: '数字输入',
+      idle: '选择难度后开始。白格填 1–9：同行/列 run 不重复，且等于线索和。',
+      prep: '每个横/竖 run 的数字之和等于线索，且 run 内数字不重复。',
+      inProgress: '进行中…',
+      wrong: '该格数字不正确',
+      progress: (left) => `还剩 ${left} 格`,
+      complete: (time, err) => `完成！用时 ${time}，错误 ${err} 次。进阶玩法见上方 kakuro.pro。`,
       again: '再来一局',
     },
     reaction: {
@@ -293,6 +337,28 @@ const messages: Record<Locale, ToolMessages> = {
       complete: (time, err) => `Done in ${time}, ${err} error(s). Coach mode and advanced play: SudokuX above.`,
       again: 'Another puzzle',
     },
+    kakuro: {
+      proTitle: 'Need pro-level Kakuro?',
+      proDesc: 'This site is a lite build. Daily challenges, techniques, printables, and larger grids live on kakuro.pro.',
+      proLink: 'Kakuro Pro · kakuro.pro',
+      difficulty: 'Difficulty',
+      easy: 'Easy',
+      medium: 'Medium',
+      hard: 'Hard',
+      startSpace: 'New game (Space)',
+      clear: 'Clear',
+      time: 'Time',
+      errors: 'Errors',
+      gridAria: 'Kakuro board',
+      padAria: 'Number pad',
+      idle: 'Pick a difficulty and start. Fill white cells 1–9: unique digits per run that sum to the clue.',
+      prep: 'Each across/down run must sum to its clue with no repeated digits.',
+      inProgress: 'Running…',
+      wrong: 'That digit is incorrect',
+      progress: (left) => `${left} cells left`,
+      complete: (time, err) => `Done in ${time}, ${err} error(s). Advanced play: kakuro.pro above.`,
+      again: 'Another puzzle',
+    },
     reaction: {
       startBlock: 'Start block (6 trials)',
       bestMedian: 'Best median',
@@ -420,6 +486,28 @@ const messages: Record<Locale, ToolMessages> = {
       complete: (time, err) => `Listo: ${time}, ${err} error(es). Pro: SudokuX arriba.`,
       again: 'Otra partida',
     },
+    kakuro: {
+      proTitle: '¿Kakuro profesional?',
+      proDesc: 'Versión ligera aquí. Retos diarios, técnicas e impresión en kakuro.pro.',
+      proLink: 'Kakuro Pro · kakuro.pro',
+      difficulty: 'Dificultad',
+      easy: 'Fácil',
+      medium: 'Medio',
+      hard: 'Difícil',
+      startSpace: 'Nueva (Espacio)',
+      clear: 'Borrar',
+      time: 'Tiempo',
+      errors: 'Errores',
+      gridAria: 'Tablero Kakuro',
+      padAria: 'Teclado numérico',
+      idle: 'Elige dificultad. Rellena celdas blancas 1–9 sin repetir en cada run y sumando la pista.',
+      prep: 'Cada run horizontal/vertical suma la pista sin dígitos repetidos.',
+      inProgress: 'En curso…',
+      wrong: 'Dígito incorrecto',
+      progress: (left) => `Quedan ${left} celdas`,
+      complete: (time, err) => `Listo: ${time}, ${err} error(es). Avanzado: kakuro.pro arriba.`,
+      again: 'Otro puzzle',
+    },
     reaction: {
       startBlock: 'Iniciar bloque (6 ensayos)',
       bestMedian: 'Mejor mediana',
@@ -545,6 +633,28 @@ const messages: Record<Locale, ToolMessages> = {
       wrong: 'その数字は不正解',
       progress: (left) => `残り ${left}`,
       complete: (time, err) => `完了 ${time}、ミス ${err}。Pro は上の SudokuX。`,
+      again: 'もう一局',
+    },
+    kakuro: {
+      proTitle: '本格カックロが必要？',
+      proDesc: 'ここは軽量版。デイリー・技巧・印刷は kakuro.pro。',
+      proLink: 'Kakuro Pro · kakuro.pro',
+      difficulty: '難易度',
+      easy: '易しい',
+      medium: '普通',
+      hard: '難しい',
+      startSpace: '新規（Space）',
+      clear: '消去',
+      time: '時間',
+      errors: 'ミス',
+      gridAria: 'カックロ盤',
+      padAria: '数字パッド',
+      idle: '難易度を選んで開始。白マスに 1–9。ラン内は重複なしで合計一致。',
+      prep: '横・縦の各ランの合計がヒントと一致し、数字は重複しない。',
+      inProgress: '進行中…',
+      wrong: 'その数字は不正解',
+      progress: (left) => `残り ${left} マス`,
+      complete: (time, err) => `完了 ${time}、ミス ${err}。上級は上の kakuro.pro。`,
       again: 'もう一局',
     },
     reaction: {
@@ -674,6 +784,28 @@ const messages: Record<Locale, ToolMessages> = {
       complete: (time, err) => `완료 ${time}, 오류 ${err}. Pro는 위 SudokuX.`,
       again: '다시',
     },
+    kakuro: {
+      proTitle: '전문 Kakuro가 필요하신가요?',
+      proDesc: '여기는 라이트 버전. 일일·기법·인쇄는 kakuro.pro.',
+      proLink: 'Kakuro Pro · kakuro.pro',
+      difficulty: '난이도',
+      easy: '쉬움',
+      medium: '보통',
+      hard: '어려움',
+      startSpace: '새 판 (Space)',
+      clear: '지우기',
+      time: '시간',
+      errors: '오류',
+      gridAria: 'Kakuro 보드',
+      padAria: '숫자 패드',
+      idle: '난이도를 고르고 시작. 흰 칸에 1–9, run 내 중복 없이 합이 단서와 같아야 함.',
+      prep: '가로/세로 run의 합이 단서와 같고 숫자는 중복되지 않음.',
+      inProgress: '진행 중…',
+      wrong: '잘못된 숫자',
+      progress: (left) => `${left}칸 남음`,
+      complete: (time, err) => `완료 ${time}, 오류 ${err}. 고급은 위 kakuro.pro.`,
+      again: '다른 판',
+    },
     reaction: {
       startBlock: '시작 (6회)',
       bestMedian: '최고 중앙값',
@@ -800,6 +932,28 @@ const messages: Record<Locale, ToolMessages> = {
       progress: (left) => `Осталось ${left}`,
       complete: (time, err) => `Готово: ${time}, ошибок ${err}. Pro — SudokuX выше.`,
       again: 'Ещё партия',
+    },
+    kakuro: {
+      proTitle: 'Нужен профессиональный Kakuro?',
+      proDesc: 'Здесь облегчённая версия. Ежедневные, техники и печать — на kakuro.pro.',
+      proLink: 'Kakuro Pro · kakuro.pro',
+      difficulty: 'Сложность',
+      easy: 'Лёгкий',
+      medium: 'Средний',
+      hard: 'Сложный',
+      startSpace: 'Новая (Space)',
+      clear: 'Очистить',
+      time: 'Время',
+      errors: 'Ошибки',
+      gridAria: 'Поле Kakuro',
+      padAria: 'Цифровая панель',
+      idle: 'Выберите сложность. Белые клетки 1–9: в run без повторов, сумма = подсказка.',
+      prep: 'Каждый горизонтальный/вертикальный run суммируется в подсказку без повторов.',
+      inProgress: 'Идёт…',
+      wrong: 'Неверная цифра',
+      progress: (left) => `Осталось ${left}`,
+      complete: (time, err) => `Готово: ${time}, ошибок ${err}. Продвинутое: kakuro.pro выше.`,
+      again: 'Ещё одна',
     },
     reaction: {
       startBlock: 'Старт (6 попыток)',

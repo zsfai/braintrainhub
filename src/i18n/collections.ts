@@ -199,17 +199,17 @@ const data: Record<ContentKind | 'tools', Record<Locale, CollectionCopy>> = {
   tools: {
     zh: {
       title: '训练工具',
-      description: '舒尔特方格、反应时、N-Back、Dual N-Back、斯特鲁普、专注会话计时与数独——在线认知训练工具合集。',
+      description: '舒尔特方格、反应时、N-Back、Dual N-Back、斯特鲁普、专注会话计时、数独与 Kakuro——在线认知训练工具合集。',
       lead: '',
       toolsDirectAnswer:
-        'BrainTrainLab 提供免费在线认知训练工具（含 Dual N-Back 与数独），成绩保存在本机；适用于注意力、工作记忆、抑制控制、逻辑推理与专注节律练习，非医疗用途。',
+        'BrainTrainLab 提供免费在线认知训练工具（含 Dual N-Back、数独与 Kakuro），成绩保存在本机；适用于注意力、工作记忆、抑制控制、逻辑推理与专注节律练习，非医疗用途。',
     },
     en: {
       title: 'Training tools',
-      description: 'Schulte, reaction time, N-Back, Dual N-Back, Stroop, focus timer, and Sudoku—in-browser drills.',
+      description: 'Schulte, reaction time, N-Back, Dual N-Back, Stroop, focus timer, Sudoku, and Kakuro—in-browser drills.',
       lead: '',
       toolsDirectAnswer:
-        'Free in-browser cognitive drills including Dual N-Back and Sudoku; scores stay local. For attention, working memory, inhibition, logic, and rhythm—not medical use.',
+        'Free in-browser cognitive drills including Dual N-Back, Sudoku, and Kakuro; scores stay local. For attention, working memory, inhibition, logic, and rhythm—not medical use.',
     },
     es: {
       title: 'Herramientas',

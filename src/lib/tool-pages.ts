@@ -26,7 +26,8 @@ export type ToolSlug =
   | 'stroop'
   | 'focus-timer'
   | 'dual-nback'
-  | 'sudoku';
+  | 'sudoku'
+  | 'kakuro';
 
 const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = {
   schulte: {
@@ -715,6 +716,106 @@ const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = 
       evidenceLabel: 'Гайд судоку',
     },
   },
+  kakuro: {
+    zh: {
+      title: 'Kakuro',
+      description:
+        '在线轻量 Kakuro（十字和）：按线索和与不重复规则填数，练习加法约束与工作记忆。本地成绩；每日挑战、技巧百科与可打印见专业站 kakuro.pro。',
+      focus: '逻辑推理',
+      summary:
+        'Kakuro 在黑白格盘上按横/竖 run 的线索和填入 1–9，run 内数字不重复。本站提供简单/中等/困难小题库与本地最佳用时；完整技巧阶梯与每日挑战请用 kakuro.pro。',
+      tips: [
+        '点击白格后用 1–9 或数字盘填入；Delete 清除',
+        '方向键在白格间移动；Space 开新一局',
+        '先填唯一组合，再交叉核对',
+        '专业技巧、每日盘与可打印见 kakuro.pro',
+      ],
+      toolAppName: 'Kakuro 训练',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: '工作记忆基础',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: '离线纸笔练习',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7 日重置',
+    },
+    en: {
+      title: 'Kakuro',
+      description:
+        'Lite online Kakuro (cross sums): fill white cells so each run matches its clue without repeats. Local scores; daily, techniques, and printables on kakuro.pro.',
+      focus: 'Logic',
+      summary:
+        'Kakuro trains sum constraints and working memory. This site is a small practice bank with easy/medium/hard and local best times; full technique content lives on kakuro.pro.',
+      tips: [
+        'Select a white cell, then use 1–9 or the pad; Delete clears',
+        'Arrow keys move between white cells; Space starts a new puzzle',
+        'Start with unique combinations, then cross-check runs',
+        'Techniques, daily boards, and printables on kakuro.pro',
+      ],
+      toolAppName: 'Kakuro training',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Working memory basics',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'Offline drills',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7-day reset',
+    },
+    es: {
+      title: 'Kakuro',
+      description: 'Kakuro ligero online; versión Pro en kakuro.pro.',
+      focus: 'Lógica',
+      summary: 'Rellena runs según pistas sin repetir. Pro en kakuro.pro.',
+      tips: ['Clic + 1–9; Delete borra', 'Flechas / Espacio nueva partida', 'Pro: kakuro.pro'],
+      toolAppName: 'Kakuro',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Memoria de trabajo',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'Práctica offline',
+      planHref: '/plans/7-day-reset/',
+      planLabel: 'Reinicio 7 días',
+    },
+    ja: {
+      title: 'カックロ',
+      description: '軽量カックロ。Pro は kakuro.pro。',
+      focus: '論理',
+      summary: 'ヒント合計と重複なしで白マスを埋める。本格は kakuro.pro。',
+      tips: ['白マス選択後 1–9', '矢印で移動、Space で新規', 'Pro: kakuro.pro'],
+      toolAppName: 'カックロ',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'WM',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'オフライン練習',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7日',
+    },
+    ko: {
+      title: '카쿠로',
+      description: '가벼운 카쿠로. Pro는 kakuro.pro.',
+      focus: '논리',
+      summary: '단서 합과 중복 없이 흰 칸을 채움. 고급은 kakuro.pro.',
+      tips: ['흰 칸 선택 후 1–9', '화살표 이동, Space 새 판', 'Pro: kakuro.pro'],
+      toolAppName: '카쿠로',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: '작업기억',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: '오프라인 연습',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7일',
+    },
+    ru: {
+      title: 'Kakuro',
+      description: 'Лёгкий Kakuro онлайн; Pro — kakuro.pro.',
+      focus: 'Логика',
+      summary: 'Заполните runs по подсказкам без повторов. Pro — kakuro.pro.',
+      tips: ['Клик + 1–9; Delete очищает', 'Стрелки и Пробел — новая партия', 'Pro: kakuro.pro'],
+      toolAppName: 'Kakuro',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Рабочая память',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'Офлайн-практика',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7 дней',
+    },
+  },
 };
 
 function lp(locale: Locale, path: string) {
@@ -741,6 +842,7 @@ export const TOOL_SLUGS: ToolSlug[] = [
   'stroop',
   'focus-timer',
   'sudoku',
+  'kakuro',
 ];
 
 export function toolCanonical(slug: ToolSlug): string {

@@ -67,6 +67,14 @@ const zh: ToolMeta[] = [
     path: '/tools/sudoku/',
     order: 7,
   },
+  {
+    slug: 'kakuro',
+    title: 'Kakuro',
+    description: '在线轻量 Kakuro：按线索和填数，训练加法约束与工作记忆；专业版见 kakuro.pro。',
+    focus: '逻辑推理',
+    path: '/tools/kakuro/',
+    order: 8,
+  },
 ];
 
 const es: ToolMeta[] = [
@@ -125,6 +133,14 @@ const es: ToolMeta[] = [
     focus: 'Lógica',
     path: '/tools/sudoku/',
     order: 7,
+  },
+  {
+    slug: 'kakuro',
+    title: 'Kakuro',
+    description: 'Kakuro ligero; Pro en kakuro.pro.',
+    focus: 'Lógica',
+    path: '/tools/kakuro/',
+    order: 8,
   },
 ];
 
@@ -185,6 +201,14 @@ const en: ToolMeta[] = [
     path: '/tools/sudoku/',
     order: 7,
   },
+  {
+    slug: 'kakuro',
+    title: 'Kakuro',
+    description: 'Lite Kakuro online: sum runs without repeats; Pro on kakuro.pro.',
+    focus: 'Logic',
+    path: '/tools/kakuro/',
+    order: 8,
+  },
 ];
 
 const ja: ToolMeta[] = [
@@ -243,6 +267,14 @@ const ja: ToolMeta[] = [
     focus: '論理',
     path: '/tools/sudoku/',
     order: 7,
+  },
+  {
+    slug: 'kakuro',
+    title: 'カックロ',
+    description: '軽量カックロ。Pro は kakuro.pro。',
+    focus: '論理',
+    path: '/tools/kakuro/',
+    order: 8,
   },
 ];
 
@@ -303,6 +335,14 @@ const ko: ToolMeta[] = [
     path: '/tools/sudoku/',
     order: 7,
   },
+  {
+    slug: 'kakuro',
+    title: '카쿠로',
+    description: '가벼운 카쿠로. Pro는 kakuro.pro.',
+    focus: '논리',
+    path: '/tools/kakuro/',
+    order: 8,
+  },
 ];
 
 const ru: ToolMeta[] = [
@@ -361,6 +401,14 @@ const ru: ToolMeta[] = [
     focus: 'Логика',
     path: '/tools/sudoku/',
     order: 7,
+  },
+  {
+    slug: 'kakuro',
+    title: 'Kakuro',
+    description: 'Лёгкий Kakuro; Pro — kakuro.pro.',
+    focus: 'Логика',
+    path: '/tools/kakuro/',
+    order: 8,
   },
 ];
 

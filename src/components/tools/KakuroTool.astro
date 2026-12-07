@@ -1,0 +1,56 @@
+---
+import '../../styles/tools.css';
+import { getToolMessages } from '../../i18n/tool-messages';
+import { t, type Locale } from '../../i18n';
+import { kakuroProUrl } from '../../lib/kakuro-pro';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'zh' } = Astro.props;
+const ui = t(locale);
+const m = getToolMessages(locale);
+const proUrl = kakuroProUrl(locale);
+---
+
+<div class="tool-pro-callout">
+  <p class="tool-pro-callout__title">{m.kakuro.proTitle}</p>
+  <p class="tool-pro-callout__desc">{m.kakuro.proDesc}</p>
+  <a class="btn btn--primary" href={proUrl} target="_blank" rel="noopener noreferrer">
+    {m.kakuro.proLink}
+  </a>
+</div>
+
+<div id="kakuro-app" class="tool-shell">
+  <div class="tool-toolbar">
+    <div class="btn-row">
+      <label>
+        {m.kakuro.difficulty}
+        <select class="tool-select" data-diff>
+          <option value="easy" selected>{m.kakuro.easy}</option>
+          <option value="medium">{m.kakuro.medium}</option>
+          <option value="hard">{m.kakuro.hard}</option>
+        </select>
+      </label>
+      <button type="button" class="btn btn--primary" data-start>{m.kakuro.startSpace}</button>
+      <button type="button" class="btn" data-clear>{m.kakuro.clear}</button>
+    </div>
+    <div class="tool-stats">
+      <span>{m.kakuro.time} <strong data-timer>0:00</strong></span>
+      <span>{m.kakuro.errors} <strong data-errors>0</strong></span>
+      <span>{ui.bestScore} <strong data-best>—</strong></span>
+      <span>{ui.lastScore} <strong data-last>—</strong></span>
+    </div>
+  </div>
+  <div class="kakuro-board" data-grid aria-label={m.kakuro.gridAria}></div>
+  <div class="kakuro-pad" data-pad aria-label={m.kakuro.padAria}></div>
+  <p class="tool-feedback" data-feedback></p>
+  <div class="tool-sessions" data-sessions hidden></div>
+</div>
+
+<script>
+  import { initKakuro } from '../../scripts/kakuro/index.ts';
+  const app = document.getElementById('kakuro-app');
+  if (app) initKakuro(app);
+</script>
