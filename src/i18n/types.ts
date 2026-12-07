@@ -48,6 +48,7 @@ export type UiDict = {
   kindTools: string;
   kindGuides: string;
   kindGlossary: string;
+  kindBlog: string;
   toolHowTo: string;
   toolPrinciple: string;
   toolMethod: string;

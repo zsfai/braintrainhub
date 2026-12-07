@@ -15,6 +15,15 @@ const { kind, entries, lead, locale = 'zh' } = Astro.props;
 const ui = t(locale);
 const label = kindLabel(kind, locale);
 const base = kindPath(kind, locale);
+const isBlog = kind === 'blog';
+
+function readingMeta(entry: AnyEntry) {
+  if (!isBlog || !('readingMinutes' in entry.data) || !entry.data.readingMinutes) return '';
+  const n = entry.data.readingMinutes;
+  if (locale === 'zh') return `约 ${n} 分钟阅读`;
+  if (locale === 'ja') return `約 ${n} 分`;
+  return `${n} min read`;
+}
 ---
 
 <div class="page-container">
@@ -39,8 +48,13 @@ const base = kindPath(kind, locale);
           style={`transition-delay: ${index * 60}ms`}
         >
           <div class="index-item__meta">
-            <span class="badge">{levelLabel(entry.data.level, locale)}</span>
+            {
+              !isBlog && 'level' in entry.data && (
+                <span class="badge">{levelLabel(entry.data.level, locale)}</span>
+              )
+            }
             <span>{entry.data.category}</span>
+            {readingMeta(entry) && <span>{readingMeta(entry)}</span>}
           </div>
           <h2 class="index-item__title">{entry.data.title}</h2>
           <p class="index-item__desc">{entry.data.description}</p>

@@ -6,6 +6,7 @@ export const ru: UiDict = {
   nav: [
     { href: '/tools/', label: 'Инструменты' },
     { href: '/guides/', label: 'Гайды' },
+    { href: '/blog/', label: 'Блог' },
     { href: '/principles/', label: 'Принципы' },
     { href: '/methods/', label: 'Методы' },
     { href: '/plans/', label: 'Планы' },
@@ -47,6 +48,7 @@ export const ru: UiDict = {
   kindTools: 'Инструменты',
   kindGuides: 'Гайды',
   kindGlossary: 'Глоссарий',
+  kindBlog: 'Блог',
   toolEvidence: 'Доказательства и ожидания',
   evidenceHonestyTitle: 'Честно об доказательствах',
   evidenceHonestyBody:

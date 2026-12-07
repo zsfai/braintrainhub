@@ -6,6 +6,7 @@ export const en: UiDict = {
   nav: [
     { href: '/tools/', label: 'Tools' },
     { href: '/guides/', label: 'Guides' },
+    { href: '/blog/', label: 'Blog' },
     { href: '/principles/', label: 'Principles' },
     { href: '/methods/', label: 'Methods' },
     { href: '/plans/', label: 'Plans' },
@@ -47,6 +48,7 @@ export const en: UiDict = {
   kindTools: 'Tools',
   kindGuides: 'Guides',
   kindGlossary: 'Glossary',
+  kindBlog: 'Blog',
   toolHowTo: 'How to use this tool',
   toolPrinciple: 'Principle',
   toolMethod: 'Method',

@@ -6,6 +6,7 @@ export const ko: UiDict = {
   nav: [
     { href: '/tools/', label: '도구' },
     { href: '/guides/', label: '가이드' },
+    { href: '/blog/', label: '블로그' },
     { href: '/principles/', label: '원리' },
     { href: '/methods/', label: '방법' },
     { href: '/plans/', label: '플랜' },
@@ -47,6 +48,7 @@ export const ko: UiDict = {
   kindTools: '도구',
   kindGuides: '가이드',
   kindGlossary: '용어집',
+  kindBlog: '블로그',
   toolEvidence: '근거와 기대',
   evidenceHonestyTitle: '근거에 대한 정직한 설명',
   evidenceHonestyBody:

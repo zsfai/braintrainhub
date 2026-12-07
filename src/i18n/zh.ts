@@ -6,6 +6,7 @@ export const zh: UiDict = {
   nav: [
     { href: '/tools/', label: '训练工具' },
     { href: '/guides/', label: '指南' },
+    { href: '/blog/', label: '博客' },
     { href: '/principles/', label: '原理科普' },
     { href: '/methods/', label: '方法手段' },
     { href: '/plans/', label: '训练计划' },
@@ -47,6 +48,7 @@ export const zh: UiDict = {
   kindTools: '训练工具',
   kindGuides: '专业指南',
   kindGlossary: '术语表',
+  kindBlog: '博客',
   toolHowTo: '怎么用这个工具',
   toolPrinciple: '原理',
   toolMethod: '方法',

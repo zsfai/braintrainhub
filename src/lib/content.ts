@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import type { Locale } from '../i18n/types';
 import { t } from '../i18n';
 
-export type ContentKind = 'principles' | 'methods' | 'plans' | 'guides' | 'glossary';
+export type ContentKind = 'principles' | 'methods' | 'plans' | 'guides' | 'glossary' | 'blog';
 
 const LOCALIZED_PREFIXES = new Set(['en', 'es', 'ja', 'ko', 'ru']);
 
@@ -46,6 +46,7 @@ export function kindLabel(kind: ContentKind, locale: Locale = 'zh') {
   if (kind === 'methods') return ui.kindMethods;
   if (kind === 'plans') return ui.kindPlans;
   if (kind === 'guides') return ui.kindGuides;
+  if (kind === 'blog') return ui.kindBlog;
   return ui.kindGlossary;
 }
 
@@ -60,7 +61,8 @@ export type AnyEntry =
   | CollectionEntry<'methods'>
   | CollectionEntry<'plans'>
   | CollectionEntry<'guides'>
-  | CollectionEntry<'glossary'>;
+  | CollectionEntry<'glossary'>
+  | CollectionEntry<'blog'>;
 
 export async function resolveRelated(kind: ContentKind, related: string[], locale: Locale = 'zh') {
   if (!related.length) return [] as AnyEntry[];
@@ -82,7 +84,7 @@ export async function resolveRelatedRefs(
       const [rawKind, slug] = ref.split(':');
       if (!rawKind || !slug) continue;
       const targetKind = rawKind as ContentKind;
-      if (!['principles', 'methods', 'plans', 'guides', 'glossary'].includes(targetKind)) continue;
+      if (!['principles', 'methods', 'plans', 'guides', 'glossary', 'blog'].includes(targetKind)) continue;
       const entry = await getBySlug(targetKind, slug, locale);
       if (!entry) continue;
       out.push({

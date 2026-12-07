@@ -15,11 +15,21 @@ import { localePath, t, type Locale } from '../i18n';
 interface Props {
   kind: ContentKind;
   entry: AnyEntry;
-  related: AnyEntry[];
+  related?: AnyEntry[];
+  relatedLinks?: { title: string; href: string }[];
   locale?: Locale;
 }
 
-const { kind, entry, related, locale = 'zh' } = Astro.props;
+const { kind, entry, related = [], relatedLinks = [], locale = 'zh' } = Astro.props;
+const isBlog = kind === 'blog';
+const readingMinutes = isBlog && 'readingMinutes' in entry.data ? entry.data.readingMinutes : undefined;
+const readingLabel =
+  readingMinutes &&
+  (locale === 'zh'
+    ? `约 ${readingMinutes} 分钟阅读`
+    : locale === 'ja'
+      ? `約 ${readingMinutes} 分`
+      : `${readingMinutes} min read`);
 const ui = t(locale);
 const base = kindPath(kind, locale);
 const slug = entrySlug(entry.id);
@@ -31,21 +41,26 @@ const crumbs = [
 const tools = (entry.data.relatedTools ?? [])
   .map((s) => getTool(s, locale))
   .filter((tool): tool is NonNullable<typeof tool> => Boolean(tool));
-const sources = entry.data.sources ?? [];
+const sources = 'sources' in entry.data && entry.data.sources ? entry.data.sources : [];
 ---
 
 <article class="page-container page-container--narrow">
   <Breadcrumb items={crumbs} locale={locale} />
   <header class="page-hero">
     <div class="index-item__meta" style="margin-bottom: 0.75rem;">
-      <span class="badge">{levelLabel(entry.data.level, locale)}</span>
+      {
+        !isBlog && 'level' in entry.data && (
+          <span class="badge">{levelLabel(entry.data.level, locale)}</span>
+        )
+      }
       <span>{entry.data.category}</span>
+      {readingLabel && <span>{readingLabel}</span>}
       {entry.data.updated && (
         <span>
           {ui.updatedOn} {entry.data.updated}
         </span>
       )}
-      {entry.data.reviewedBy && <span>{entry.data.reviewedBy}</span>}
+      {'reviewedBy' in entry.data && entry.data.reviewedBy && <span>{entry.data.reviewedBy}</span>}
     </div>
     <h1>{entry.data.h1}</h1>
   </header>
@@ -83,6 +98,19 @@ const sources = entry.data.sources ?? [];
   }
 
   {
+    relatedLinks.length > 0 && (
+      <section class="tool-intro">
+        <h2>{ui.related}</h2>
+        <div class="related-list">
+          {relatedLinks.map((item) => (
+            <a href={localePath(locale, item.href)}>{item.title}</a>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  {
     related.length > 0 && (
       <section class="tool-intro">
         <h2>{ui.related}</h2>
@@ -95,8 +123,12 @@ const sources = entry.data.sources ?? [];
     )
   }
 
-  <aside class="evidence-box" aria-label={ui.evidenceHonestyTitle}>
-    <h2>{ui.evidenceHonestyTitle}</h2>
-    <p>{ui.evidenceHonestyBody}</p>
-  </aside>
+  {
+    !isBlog && (
+      <aside class="evidence-box" aria-label={ui.evidenceHonestyTitle}>
+        <h2>{ui.evidenceHonestyTitle}</h2>
+        <p>{ui.evidenceHonestyBody}</p>
+      </aside>
+    )
+  }
 </article>

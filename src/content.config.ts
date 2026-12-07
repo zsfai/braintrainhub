@@ -57,6 +57,26 @@ const guides = defineCollection({
   schema: z.object(shared),
 });
 
+const blog = defineCollection({
+  loader: glob({
+    pattern: '**/*.md',
+    base: './src/content/blog',
+    generateId: ({ entry }) => entry.replace(/\.md$/, ''),
+  }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    h1: z.string(),
+    directAnswer: z.string(),
+    order: z.number(),
+    category: z.string(),
+    readingMinutes: z.number().optional(),
+    related: z.array(z.string()).default([]),
+    relatedTools: z.array(z.string()).default([]),
+    updated: z.string().optional(),
+  }),
+});
+
 const glossary = defineCollection({
   loader: glob({
     pattern: '**/*.md',
@@ -66,4 +86,4 @@ const glossary = defineCollection({
   schema: z.object(shared),
 });
 
-export const collections = { principles, methods, plans, guides, glossary };
+export const collections = { principles, methods, plans, guides, glossary, blog };

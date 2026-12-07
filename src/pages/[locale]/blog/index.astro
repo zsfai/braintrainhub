@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ContentIndex from '../../../components/ContentIndex.astro';
+import { getSorted } from '../../../lib/content';
+import { collectionCopy } from '../../../i18n/collections';
+import { collectionPageSchema } from '../../../lib/seo-schemas';
+import { absUrl, entryUrl } from '../../../lib/page-url';
+import { t } from '../../../i18n';
+import { PREFIXED_LOCALES } from '../../../i18n/routing';
+
+export function getStaticPaths() {
+  return PREFIXED_LOCALES.map((locale) => ({ params: { locale }, props: { locale } }));
+}
+
+const { locale } = Astro.props;
+let entries = await getSorted('blog', locale);
+if (!entries.length) entries = await getSorted('blog', 'en');
+if (!entries.length) entries = await getSorted('blog', 'zh');
+const copy = collectionCopy('blog', locale);
+const ui = t(locale);
+const schema = collectionPageSchema({
+  url: absUrl('/blog/', locale),
+  name: copy.title,
+  description: copy.description,
+  items: entries.map((e) => ({ name: e.data.title, url: entryUrl('blog', e, locale) })),
+  locale,
+});
+---
+
+<BaseLayout
+  locale={locale}
+  title={copy.title}
+  description={copy.description}
+  canonical="/blog/"
+  speakable
+  schema={schema}
+  breadcrumbs={[
+    { name: ui.breadcrumbHome, path: '/' },
+    { name: copy.title, path: '/blog/' },
+  ]}
+>
+  <ContentIndex kind="blog" entries={entries} lead={copy.lead} locale={locale} />
+</BaseLayout>

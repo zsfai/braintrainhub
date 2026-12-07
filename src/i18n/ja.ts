@@ -6,6 +6,7 @@ export const ja: UiDict = {
   nav: [
     { href: '/tools/', label: 'ツール' },
     { href: '/guides/', label: 'ガイド' },
+    { href: '/blog/', label: 'ブログ' },
     { href: '/principles/', label: '原理' },
     { href: '/methods/', label: '方法' },
     { href: '/plans/', label: 'プラン' },
@@ -47,6 +48,7 @@ export const ja: UiDict = {
   kindTools: 'ツール',
   kindGuides: 'ガイド',
   kindGlossary: '用語集',
+  kindBlog: 'ブログ',
   toolEvidence: '証拠と期待',
   evidenceHonestyTitle: '証拠についての誠実な説明',
   evidenceHonestyBody:

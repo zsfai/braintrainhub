@@ -100,6 +100,38 @@ const data: Record<ContentKind | 'tools', Record<Locale, CollectionCopy>> = {
       lead: 'Выберите план под текущее состояние. Регулярность важнее.',
     },
   },
+  blog: {
+    zh: {
+      title: '博客',
+      description: '专注力与认知训练的随笔、习惯记录与玩家视角——补充原理与指南，不构成医疗建议。',
+      lead: '偏经验与习惯的短文章，链回本站工具与指南；证据边界仍以原理科普与专业指南为准。',
+    },
+    en: {
+      title: 'Blog',
+      description: 'Essays on focus habits and cognitive drills—player perspective, not medical advice.',
+      lead: 'Short, experience-led posts that link back to tools and guides.',
+    },
+    es: {
+      title: 'Blog',
+      description: 'Ensayos sobre hábitos de foco y entrenamiento cognitivo.',
+      lead: 'Textos cortos de experiencia con enlaces a herramientas y guías.',
+    },
+    ja: {
+      title: 'ブログ',
+      description: '集中の習慣と認知ドリルに関する随筆。',
+      lead: '体験ベースの短い記事。ツールとガイドへつなぐ。',
+    },
+    ko: {
+      title: '블로그',
+      description: '집중 습관과 인지 훈련에 관한 짧은 글.',
+      lead: '경험 중심의 글. 도구와 가이드로 연결.',
+    },
+    ru: {
+      title: 'Блог',
+      description: 'Заметки о привычках фокуса и когнитивных упражнениях.',
+      lead: 'Короткие тексты от игрока со ссылками на инструменты и гайды.',
+    },
+  },
   guides: {
     zh: {
       title: '专业指南',
