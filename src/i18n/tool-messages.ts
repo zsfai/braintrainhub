@@ -65,6 +65,34 @@ export type ToolMessages = {
     complete: (time: string, err: number) => string;
     again: string;
   };
+  nerdle: {
+    proTitle: string;
+    proDesc: string;
+    proLink: string;
+    difficulty: string;
+    easy: string;
+    medium: string;
+    hard: string;
+    startSpace: string;
+    clear: string;
+    enter: string;
+    time: string;
+    tries: string;
+    gridAria: string;
+    padAria: string;
+    legendCorrect: string;
+    legendPresent: string;
+    legendAbsent: string;
+    idle: string;
+    prep: string;
+    inProgress: string;
+    invalidLength: string;
+    invalidEquation: string;
+    progress: (left: number) => string;
+    complete: (time: string, tries: number) => string;
+    lost: (answer: string) => string;
+    again: string;
+  };
   reaction: {
     startBlock: string;
     bestMedian: string;
@@ -208,6 +236,34 @@ const messages: Record<Locale, ToolMessages> = {
       wrong: '该格数字不正确',
       progress: (left) => `还剩 ${left} 格`,
       complete: (time, err) => `完成！用时 ${time}，错误 ${err} 次。进阶玩法见上方 kakuro.pro。`,
+      again: '再来一局',
+    },
+    nerdle: {
+      proTitle: '需要完整版 Nerdle？',
+      proDesc: '本站为轻量练习版。每日题、无限练习、Mini/Micro/Maxi 多种盘面与多语言攻略请前往 nerdle.pro。',
+      proLink: 'Nerdle Pro · nerdle.pro',
+      difficulty: '难度',
+      easy: '简单',
+      medium: '中等',
+      hard: '困难',
+      startSpace: '新局（Space）',
+      clear: '退格',
+      enter: '提交（Enter）',
+      time: '用时',
+      tries: '次数',
+      gridAria: 'Nerdle 棋盘',
+      padAria: '数字与运算符输入',
+      legendCorrect: '位置正确',
+      legendPresent: '存在但位置不对',
+      legendAbsent: '不在算式中',
+      idle: '选择难度后开始。6 次内猜出 8 个字符的算式。',
+      prep: '每次输入一个成立的 8 字符算式（含一个 =，先乘除后加减），按 Enter 提交。',
+      inProgress: '进行中…',
+      invalidLength: '需要填满 8 个字符',
+      invalidEquation: '算式不成立，请检查',
+      progress: (left) => `还剩 ${left} 次机会`,
+      complete: (time, tries) => `猜中！用时 ${time}，共 ${tries} 次。更多模式见上方 nerdle.pro。`,
+      lost: (answer) => `机会用完，答案是 ${answer}。再来一局吧。`,
       again: '再来一局',
     },
     reaction: {
@@ -359,6 +415,34 @@ const messages: Record<Locale, ToolMessages> = {
       complete: (time, err) => `Done in ${time}, ${err} error(s). Advanced play: kakuro.pro above.`,
       again: 'Another puzzle',
     },
+    nerdle: {
+      proTitle: 'Want the full Nerdle?',
+      proDesc: 'This site is a lite build. Daily puzzles, unlimited practice, Mini/Micro/Maxi boards, and multilingual guides live on nerdle.pro.',
+      proLink: 'Nerdle Pro · nerdle.pro',
+      difficulty: 'Difficulty',
+      easy: 'Easy',
+      medium: 'Medium',
+      hard: 'Hard',
+      startSpace: 'New game (Space)',
+      clear: 'Backspace',
+      enter: 'Enter',
+      time: 'Time',
+      tries: 'Tries',
+      gridAria: 'Nerdle board',
+      padAria: 'Digits and operators',
+      legendCorrect: 'Right spot',
+      legendPresent: 'Wrong spot',
+      legendAbsent: 'Not in equation',
+      idle: 'Pick a difficulty and start. Guess the 8-character equation in 6 tries.',
+      prep: 'Each guess must be a valid 8-character equation with one = (× ÷ before + −). Press Enter to submit.',
+      inProgress: 'Running…',
+      invalidLength: 'Fill all 8 characters',
+      invalidEquation: 'That equation does not compute',
+      progress: (left) => `${left} tries left`,
+      complete: (time, tries) => `Solved in ${time} with ${tries} tries. More modes: nerdle.pro above.`,
+      lost: (answer) => `Out of tries. The answer was ${answer}.`,
+      again: 'Another puzzle',
+    },
     reaction: {
       startBlock: 'Start block (6 trials)',
       bestMedian: 'Best median',
@@ -506,6 +590,34 @@ const messages: Record<Locale, ToolMessages> = {
       wrong: 'Dígito incorrecto',
       progress: (left) => `Quedan ${left} celdas`,
       complete: (time, err) => `Listo: ${time}, ${err} error(es). Avanzado: kakuro.pro arriba.`,
+      again: 'Otro puzzle',
+    },
+    nerdle: {
+      proTitle: '¿Quieres el Nerdle completo?',
+      proDesc: 'Versión ligera aquí. Reto diario, práctica ilimitada, tableros Mini/Micro/Maxi y guías en varios idiomas en nerdle.pro.',
+      proLink: 'Nerdle Pro · nerdle.pro',
+      difficulty: 'Dificultad',
+      easy: 'Fácil',
+      medium: 'Medio',
+      hard: 'Difícil',
+      startSpace: 'Nueva (Espacio)',
+      clear: 'Retroceso',
+      enter: 'Enviar (Enter)',
+      time: 'Tiempo',
+      tries: 'Intentos',
+      gridAria: 'Tablero Nerdle',
+      padAria: 'Dígitos y operadores',
+      legendCorrect: 'Posición correcta',
+      legendPresent: 'Posición incorrecta',
+      legendAbsent: 'No está en la ecuación',
+      idle: 'Elige dificultad y empieza. Adivina la ecuación de 8 caracteres en 6 intentos.',
+      prep: 'Cada intento debe ser una ecuación válida de 8 caracteres con un = (× ÷ antes que + −). Pulsa Enter.',
+      inProgress: 'En curso…',
+      invalidLength: 'Completa los 8 caracteres',
+      invalidEquation: 'La ecuación no es correcta',
+      progress: (left) => `Quedan ${left} intentos`,
+      complete: (time, tries) => `¡Resuelto en ${time} con ${tries} intentos! Más modos: nerdle.pro arriba.`,
+      lost: (answer) => `Sin intentos. La respuesta era ${answer}.`,
       again: 'Otro puzzle',
     },
     reaction: {
@@ -657,6 +769,34 @@ const messages: Record<Locale, ToolMessages> = {
       complete: (time, err) => `完了 ${time}、ミス ${err}。上級は上の kakuro.pro。`,
       again: 'もう一局',
     },
+    nerdle: {
+      proTitle: '完全版 Nerdle をプレイ？',
+      proDesc: 'ここは軽量版。デイリー、無制限練習、Mini/Micro/Maxi 盤、多言語ガイドは nerdle.pro。',
+      proLink: 'Nerdle Pro · nerdle.pro',
+      difficulty: '難易度',
+      easy: '易しい',
+      medium: '普通',
+      hard: '難しい',
+      startSpace: '新規（Space）',
+      clear: '1 文字消す',
+      enter: '送信（Enter）',
+      time: '時間',
+      tries: '回数',
+      gridAria: 'Nerdle 盤',
+      padAria: '数字と演算子',
+      legendCorrect: '位置も正しい',
+      legendPresent: '位置が違う',
+      legendAbsent: '式に含まれない',
+      idle: '難易度を選んで開始。8 文字の式を 6 回以内に当てよう。',
+      prep: '毎回、= を 1 つ含む成立する 8 文字の式を入力（× ÷ は + − より先）。Enter で送信。',
+      inProgress: '進行中…',
+      invalidLength: '8 文字すべて入力してください',
+      invalidEquation: '式が成立していません',
+      progress: (left) => `残り ${left} 回`,
+      complete: (time, tries) => `正解！${time}・${tries} 回。他のモードは上の nerdle.pro。`,
+      lost: (answer) => `回数切れ。答えは ${answer}。`,
+      again: 'もう一局',
+    },
     reaction: {
       startBlock: '開始（6 試行）',
       bestMedian: 'ベスト中央値',
@@ -806,6 +946,34 @@ const messages: Record<Locale, ToolMessages> = {
       complete: (time, err) => `완료 ${time}, 오류 ${err}. 고급은 위 kakuro.pro.`,
       again: '다른 판',
     },
+    nerdle: {
+      proTitle: '완전판 Nerdle을 원하시나요?',
+      proDesc: '여기는 라이트 버전입니다. 일일 퍼즐, 무제한 연습, Mini/Micro/Maxi 보드, 다국어 가이드는 nerdle.pro에서.',
+      proLink: 'Nerdle Pro · nerdle.pro',
+      difficulty: '난이도',
+      easy: '쉬움',
+      medium: '보통',
+      hard: '어려움',
+      startSpace: '새 판 (Space)',
+      clear: '지우기',
+      enter: '제출 (Enter)',
+      time: '시간',
+      tries: '시도',
+      gridAria: 'Nerdle 보드',
+      padAria: '숫자와 연산자',
+      legendCorrect: '위치까지 정답',
+      legendPresent: '위치가 다름',
+      legendAbsent: '식에 없음',
+      idle: '난이도를 고르고 시작하세요. 8글자 수식을 6번 안에 맞히세요.',
+      prep: '매번 =가 하나인 성립하는 8글자 수식을 입력하세요(× ÷가 + −보다 먼저). Enter로 제출.',
+      inProgress: '진행 중…',
+      invalidLength: '8글자를 모두 채우세요',
+      invalidEquation: '수식이 성립하지 않습니다',
+      progress: (left) => `${left}번 남음`,
+      complete: (time, tries) => `정답! ${time}, ${tries}번 시도. 다른 모드는 위 nerdle.pro.`,
+      lost: (answer) => `기회를 모두 썼습니다. 정답은 ${answer}.`,
+      again: '다른 판',
+    },
     reaction: {
       startBlock: '시작 (6회)',
       bestMedian: '최고 중앙값',
@@ -953,6 +1121,34 @@ const messages: Record<Locale, ToolMessages> = {
       wrong: 'Неверная цифра',
       progress: (left) => `Осталось ${left}`,
       complete: (time, err) => `Готово: ${time}, ошибок ${err}. Продвинутое: kakuro.pro выше.`,
+      again: 'Ещё одна',
+    },
+    nerdle: {
+      proTitle: 'Нужна полная версия Nerdle?',
+      proDesc: 'Здесь облегчённая версия. Ежедневные задачи, безлимитная практика, поля Mini/Micro/Maxi и гайды на разных языках — на nerdle.pro.',
+      proLink: 'Nerdle Pro · nerdle.pro',
+      difficulty: 'Сложность',
+      easy: 'Лёгкий',
+      medium: 'Средний',
+      hard: 'Сложный',
+      startSpace: 'Новая (Space)',
+      clear: 'Стереть',
+      enter: 'Отправить (Enter)',
+      time: 'Время',
+      tries: 'Попытки',
+      gridAria: 'Поле Nerdle',
+      padAria: 'Цифры и операторы',
+      legendCorrect: 'На своём месте',
+      legendPresent: 'Не на своём месте',
+      legendAbsent: 'Нет в выражении',
+      idle: 'Выберите сложность. Угадайте выражение из 8 символов за 6 попыток.',
+      prep: 'Каждая попытка — верное выражение из 8 символов с одним = (× ÷ раньше + −). Enter — отправить.',
+      inProgress: 'Идёт…',
+      invalidLength: 'Заполните все 8 символов',
+      invalidEquation: 'Выражение неверно',
+      progress: (left) => `Осталось попыток: ${left}`,
+      complete: (time, tries) => `Решено за ${time}, попыток: ${tries}. Другие режимы — nerdle.pro выше.`,
+      lost: (answer) => `Попытки закончились. Ответ: ${answer}.`,
       again: 'Ещё одна',
     },
     reaction: {

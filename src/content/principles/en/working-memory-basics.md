@@ -14,6 +14,7 @@ relatedTools:
   - n-back
   - stroop
   - sudoku
+  - nerdle
 ---
 
 Think of working memory as a small desk: you hold materials there and process them at the same time. Capacity is limited; when interference piles up, materials get knocked off. Models developed by Alan Baddeley and colleagues separate “holding and operating over the next few seconds to tens of seconds” from vague “memory,” making working memory a core concept in cognitive-training debates.
@@ -52,6 +53,7 @@ Treat it as **targeted practice**, not an “IQ supplement.” Full operations a
 - Recognizing “load too high → guessing/quitting” patterns and lowering N instead of forcing through
 - Pairing with inhibitory control: when the desk is occupied by irrelevant impulse, [Stroop](/en/tools/stroop/) helps practice “seeing the pull without following it”
 - Pairing with self-paced logic: use [Sudoku](/en/tools/sudoku/) as constraint-reasoning warm-up (see [Sudoku guide](/en/guides/sudoku-guide/)); keep N-Back as the forced-updating spine
+- Pairing with mental math: [Nerdle](/en/tools/nerdle/) asks you to hold several color clues at once—a short numeric-reasoning warm-up (see [Nerdle guide](/en/guides/nerdle-guide/))
 
 ### Cannot guarantee
 

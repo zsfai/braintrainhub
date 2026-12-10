@@ -75,6 +75,14 @@ const zh: ToolMeta[] = [
     path: '/tools/kakuro/',
     order: 8,
   },
+  {
+    slug: 'nerdle',
+    title: 'Nerdle 算式猜谜',
+    description: '在线轻量 Nerdle：6 次内猜出 8 字符算式，训练心算与工作记忆；完整版见 nerdle.pro。',
+    focus: '数字推理',
+    path: '/tools/nerdle/',
+    order: 9,
+  },
 ];
 
 const es: ToolMeta[] = [
@@ -141,6 +149,14 @@ const es: ToolMeta[] = [
     focus: 'Lógica',
     path: '/tools/kakuro/',
     order: 8,
+  },
+  {
+    slug: 'nerdle',
+    title: 'Nerdle',
+    description: 'Nerdle ligero: adivina la ecuación de 8 caracteres en 6 intentos; completo en nerdle.pro.',
+    focus: 'Razonamiento numérico',
+    path: '/tools/nerdle/',
+    order: 9,
   },
 ];
 
@@ -209,6 +225,14 @@ const en: ToolMeta[] = [
     path: '/tools/kakuro/',
     order: 8,
   },
+  {
+    slug: 'nerdle',
+    title: 'Nerdle',
+    description: 'Lite Nerdle online: guess the 8-character equation in 6 tries; full game on nerdle.pro.',
+    focus: 'Numeric reasoning',
+    path: '/tools/nerdle/',
+    order: 9,
+  },
 ];
 
 const ja: ToolMeta[] = [
@@ -275,6 +299,14 @@ const ja: ToolMeta[] = [
     focus: '論理',
     path: '/tools/kakuro/',
     order: 8,
+  },
+  {
+    slug: 'nerdle',
+    title: 'Nerdle（数式当て）',
+    description: '軽量 Nerdle：8 文字の数式を 6 回以内に当てる。完全版は nerdle.pro。',
+    focus: '数的推論',
+    path: '/tools/nerdle/',
+    order: 9,
   },
 ];
 
@@ -343,6 +375,14 @@ const ko: ToolMeta[] = [
     path: '/tools/kakuro/',
     order: 8,
   },
+  {
+    slug: 'nerdle',
+    title: 'Nerdle (수식 맞히기)',
+    description: '가벼운 Nerdle: 8글자 수식을 6번 안에 맞히기. 완전판은 nerdle.pro.',
+    focus: '수리 추론',
+    path: '/tools/nerdle/',
+    order: 9,
+  },
 ];
 
 const ru: ToolMeta[] = [
@@ -409,6 +449,14 @@ const ru: ToolMeta[] = [
     focus: 'Логика',
     path: '/tools/kakuro/',
     order: 8,
+  },
+  {
+    slug: 'nerdle',
+    title: 'Nerdle',
+    description: 'Лёгкий Nerdle: угадайте выражение из 8 символов за 6 попыток; полная версия — nerdle.pro.',
+    focus: 'Числовое мышление',
+    path: '/tools/nerdle/',
+    order: 9,
   },
 ];
 

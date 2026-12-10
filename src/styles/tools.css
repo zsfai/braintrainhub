@@ -260,6 +260,124 @@
   background: var(--accent-soft);
 }
 
+.nerdle-board {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 4px;
+  width: min(100%, 400px);
+  margin: 1rem auto;
+  user-select: none;
+}
+
+.nerdle-cell {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--ink);
+  font-size: clamp(1rem, 3.6vw, 1.35rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.nerdle-cell.is-current {
+  border-color: var(--ink-soft);
+}
+
+.nerdle-cell.is-filled {
+  border-color: var(--ink);
+}
+
+.nerdle-cell.is-correct,
+.nerdle-pad__btn.is-correct,
+.nerdle-legend__swatch.is-correct {
+  background: #398874;
+  border-color: #398874;
+  color: #fff;
+}
+
+.nerdle-cell.is-present,
+.nerdle-pad__btn.is-present,
+.nerdle-legend__swatch.is-present {
+  background: #820458;
+  border-color: #820458;
+  color: #fff;
+}
+
+.nerdle-cell.is-absent,
+.nerdle-pad__btn.is-absent,
+.nerdle-legend__swatch.is-absent {
+  background: #6b7280;
+  border-color: #6b7280;
+  color: #fff;
+}
+
+.nerdle-pad {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 0.35rem;
+  width: min(100%, 420px);
+  margin: 0.75rem auto 0;
+}
+
+.nerdle-pad__btn {
+  display: grid;
+  place-items: center;
+  min-height: 2.4rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--ink);
+  font-size: clamp(0.95rem, 3vw, 1.15rem);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.12s var(--ease-out);
+}
+
+.nerdle-pad__btn:hover {
+  background: var(--accent-soft);
+}
+
+.nerdle-pad__btn.is-correct:hover,
+.nerdle-pad__btn.is-present:hover,
+.nerdle-pad__btn.is-absent:hover {
+  filter: brightness(1.1);
+}
+
+.nerdle-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.nerdle-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 1rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.nerdle-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nerdle-legend__swatch {
+  display: inline-block;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 2px;
+}
+
 .reaction-stage {
   position: relative;
   min-height: 280px;

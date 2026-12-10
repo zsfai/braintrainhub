@@ -35,8 +35,8 @@ const base = kindPath(kind, locale);
 const slug = entrySlug(entry.id);
 const crumbs = [
   { name: ui.breadcrumbHome, path: '/' },
-  { name: kindLabel(kind, locale), path: base },
-  { name: entry.data.h1, path: `${base}${slug}/` },
+  { name: kindLabel(kind, locale), path: `/${kind}/` },
+  { name: entry.data.h1, path: `/${kind}/${slug}/` },
 ];
 const tools = (entry.data.relatedTools ?? [])
   .map((s) => getTool(s, locale))

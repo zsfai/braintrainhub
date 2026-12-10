@@ -1,0 +1,64 @@
+---
+import '../../styles/tools.css';
+import { getToolMessages } from '../../i18n/tool-messages';
+import { t, type Locale } from '../../i18n';
+import { nerdleProUrl } from '../../lib/nerdle-pro';
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = 'zh' } = Astro.props;
+const ui = t(locale);
+const m = getToolMessages(locale);
+const proUrl = nerdleProUrl(locale);
+---
+
+<div class="tool-pro-callout">
+  <p class="tool-pro-callout__title">{m.nerdle.proTitle}</p>
+  <p class="tool-pro-callout__desc">{m.nerdle.proDesc}</p>
+  <a class="btn btn--primary" href={proUrl} target="_blank" rel="noopener noreferrer">
+    {m.nerdle.proLink}
+  </a>
+</div>
+
+<div id="nerdle-app" class="tool-shell">
+  <div class="tool-toolbar">
+    <div class="btn-row">
+      <label>
+        {m.nerdle.difficulty}
+        <select class="tool-select" data-diff>
+          <option value="easy" selected>{m.nerdle.easy}</option>
+          <option value="medium">{m.nerdle.medium}</option>
+          <option value="hard">{m.nerdle.hard}</option>
+        </select>
+      </label>
+      <button type="button" class="btn btn--primary" data-start>{m.nerdle.startSpace}</button>
+    </div>
+    <div class="tool-stats">
+      <span>{m.nerdle.time} <strong data-timer>0:00</strong></span>
+      <span>{m.nerdle.tries} <strong data-tries>0/6</strong></span>
+      <span>{ui.bestScore} <strong data-best>—</strong></span>
+      <span>{ui.lastScore} <strong data-last>—</strong></span>
+    </div>
+  </div>
+  <div class="nerdle-board" data-grid aria-label={m.nerdle.gridAria}></div>
+  <div class="nerdle-pad" data-pad aria-label={m.nerdle.padAria}></div>
+  <div class="nerdle-actions">
+    <button type="button" class="btn" data-clear>{m.nerdle.clear}</button>
+    <button type="button" class="btn btn--primary" data-enter>{m.nerdle.enter}</button>
+  </div>
+  <ul class="nerdle-legend">
+    <li><span class="nerdle-legend__swatch is-correct"></span>{m.nerdle.legendCorrect}</li>
+    <li><span class="nerdle-legend__swatch is-present"></span>{m.nerdle.legendPresent}</li>
+    <li><span class="nerdle-legend__swatch is-absent"></span>{m.nerdle.legendAbsent}</li>
+  </ul>
+  <p class="tool-feedback" data-feedback></p>
+  <div class="tool-sessions" data-sessions hidden></div>
+</div>
+
+<script>
+  import { initNerdle } from '../../scripts/nerdle/index.ts';
+  const app = document.getElementById('nerdle-app');
+  if (app) initNerdle(app);
+</script>

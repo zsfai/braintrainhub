@@ -10,12 +10,14 @@ related:
   - nback-guide
   - schulte-guide
   - sudoku-guide
+  - nerdle-guide
   - focus-timer-deep-work
 updated: "2026-12-04"
 relatedTools:
   - n-back
   - schulte
   - sudoku
+  - nerdle
   - stroop
   - focus-timer
 ---
@@ -74,6 +76,7 @@ Not every “useful” outcome must show up as an IQ score. Posner’s attention
 | Feeling working-memory limits | [N-Back](/en/tools/n-back/) | Primary: targeted |
 | Ordered visual search | [Schulte](/en/tools/schulte/) | Primary: targeted |
 | Logic / constraint warm-up | [Sudoku](/en/tools/sudoku/) | Primary: targeted (lite); advanced on SudokuX |
+| Mental-math / numeric reasoning warm-up | [Nerdle](/en/tools/nerdle/) | Primary: targeted (lite); daily puzzles on nerdle.pro |
 | “Get smarter” | Redefine the goal | Training alone is not enough |
 
 After heavy scrolling, prioritize [7 steps to rebuild focus after short video](/en/guides/short-video-focus-reset/); for deep-work sessions, see [focus sessions and deep work](/en/guides/focus-timer-deep-work/).
@@ -117,6 +120,7 @@ Most people find **environment and sessions** contribute most to “can I start?
 - Operating N-Back: [N-Back complete guide](/en/guides/nback-guide/)
 - Operating Schulte: [Schulte guide](/en/guides/schulte-guide/)
 - Operating Sudoku: [Sudoku guide](/en/guides/sudoku-guide/)
+- Operating Nerdle: [Nerdle guide](/en/guides/nerdle-guide/)
 - Rebuild right after scrolling: [short-video 7 steps](/en/guides/short-video-focus-reset/)
 - Deep-work structure: [focus sessions and deep work](/en/guides/focus-timer-deep-work/)
 - This page owns only: **evidence map and expectation calibration**

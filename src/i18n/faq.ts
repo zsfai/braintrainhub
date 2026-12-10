@@ -53,6 +53,11 @@ const zh: FaqItem[] = [
       '本站提供轻量数独练习与本地成绩；技巧评级难度、教练提示、杀手数独与技巧百科等专业功能由 SudokuX（Sudiku）提供。',
   },
   {
+    question: 'Nerdle 是什么？为什么要链到 nerdle.pro？',
+    answer:
+      'Nerdle 是「数字版 Wordle」：6 次内猜出 8 个字符的隐藏算式，绿色表示位置正确、紫色表示存在但位置不对、灰色表示不在算式中，主要练习心算与工作记忆。本站提供轻量练习题库与本地成绩；每日题、无限练习、Mini/Micro/Maxi 盘面与多语言攻略由 nerdle.pro 提供。',
+  },
+  {
     question: '训练计划应如何入门？',
     answer:
       '若感觉失控明显，可从「7 日重置」停损；想系统推进可选「21 日专注重建」或「四周综合」。短而规律优于偶发猛练，且不要用加练惩罚自己。',
@@ -121,6 +126,11 @@ const en: FaqItem[] = [
       'This site is a lite Sudoku practice with local scores; technique ratings, coach hints, Killer Sudoku, and the encyclopedia live on SudokuX (Sudiku).',
   },
   {
+    question: 'What is Nerdle, and why link to nerdle.pro?',
+    answer:
+      'Nerdle is Wordle for numbers: guess a hidden 8-character equation in 6 tries. Green means right spot, purple means wrong spot, gray means not in the equation; it mainly exercises mental arithmetic and working memory. This site offers a lite practice bank with local scores; daily puzzles, unlimited practice, Mini/Micro/Maxi boards, and multilingual guides live on nerdle.pro.',
+  },
+  {
     question: 'How should I start a plan?',
     answer:
       'If things feel out of control, try the 7-day reset; for structure, 21-day focus or 4-week blend. Short and regular beats occasional intensity.',
@@ -171,6 +181,11 @@ const ja: FaqItem[] = [
     answer: '軽量数独は当サイト。コーチとテクニック評価は SudokuX（Sudiku）。',
   },
   {
+    question: 'Nerdle とは？なぜ nerdle.pro へリンク？',
+    answer:
+      'Nerdle は数字版 Wordle。8 文字の隠れた数式を 6 回以内に当てます（緑＝位置も正しい、紫＝位置が違う、灰＝含まれない）。暗算とワーキングメモリの練習です。当サイトは軽量練習とローカル記録、デイリー・無制限練習・Mini/Micro/Maxi 盤は nerdle.pro。',
+  },
+  {
     question: 'プランの始め方は？',
     answer: '7日リセットから。21日・4週間は継続を優先。',
   },
@@ -208,6 +223,11 @@ const ko: FaqItem[] = [
   {
     question: '왜 sudokux.pro 링크?',
     answer: '가벼운 스도쿠는 여기, 코치·기법 등급은 SudokuX(Sudiku).',
+  },
+  {
+    question: 'Nerdle이란? 왜 nerdle.pro 링크?',
+    answer:
+      'Nerdle은 숫자판 Wordle입니다. 숨겨진 8글자 수식을 6번 안에 맞히며(초록=위치까지 정답, 보라=위치가 다름, 회색=없음) 암산과 작업기억을 연습합니다. 여기는 가벼운 연습과 로컬 기록, 일일 퍼즐·무제한 연습·Mini/Micro/Maxi 보드는 nerdle.pro.',
   },
   {
     question: '플랜 시작법?',
@@ -251,6 +271,11 @@ const es: FaqItem[] = [
     answer: 'Aquí hay Sudoku ligero; coach y técnicas avanzadas están en SudokuX (Sudiku).',
   },
   {
+    question: '¿Qué es Nerdle y por qué enlazar a nerdle.pro?',
+    answer:
+      'Nerdle es el Wordle de los números: adivina una ecuación oculta de 8 caracteres en 6 intentos (verde = posición correcta, morado = posición incorrecta, gris = no está). Entrena cálculo mental y memoria de trabajo. Aquí hay práctica ligera con puntuaciones locales; reto diario, práctica ilimitada y tableros Mini/Micro/Maxi en nerdle.pro.',
+  },
+  {
     question: '¿Cómo empezar un plan?',
     answer: 'Reinicio de 7 días si hay descontrol; 21 días o 4 semanas para estructura.',
   },
@@ -288,6 +313,11 @@ const ru: FaqItem[] = [
   {
     question: 'Зачем ссылка на sudokux.pro?',
     answer: 'Здесь лёгкое судоку; коуч и рейтинг техник — на SudokuX (Sudiku).',
+  },
+  {
+    question: 'Что такое Nerdle и зачем ссылка на nerdle.pro?',
+    answer:
+      'Nerdle — это Wordle для чисел: угадайте скрытое выражение из 8 символов за 6 попыток (зелёный — на месте, фиолетовый — не на месте, серый — нет в выражении). Тренирует устный счёт и рабочую память. Здесь лёгкая практика с локальными результатами; ежедневные задачи, безлимитная практика и поля Mini/Micro/Maxi — на nerdle.pro.',
   },
   {
     question: 'С чего начать план?',

@@ -9,6 +9,7 @@ level: beginner
 related:
   - working-memory
   - cognitive-load
+  - nerdle
 updated: "2026-12-04"
 relatedTools:
   - sudoku

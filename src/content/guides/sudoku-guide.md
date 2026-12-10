@@ -10,6 +10,7 @@ related:
   - cognitive-training-evidence
   - nback-guide
   - schulte-guide
+  - nerdle-guide
 updated: "2026-12-04"
 relatedTools:
   - sudoku

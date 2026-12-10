@@ -27,7 +27,8 @@ export type ToolSlug =
   | 'focus-timer'
   | 'dual-nback'
   | 'sudoku'
-  | 'kakuro';
+  | 'kakuro'
+  | 'nerdle';
 
 const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = {
   schulte: {
@@ -816,6 +817,146 @@ const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = 
       planLabel: '7 дней',
     },
   },
+  nerdle: {
+    zh: {
+      title: 'Nerdle 算式猜谜',
+      description:
+        '在线轻量 Nerdle：6 次内猜出 8 个字符的隐藏算式，绿/紫/灰提示引导推理，练习心算与工作记忆。本地成绩；每日题、无限练习与多种盘面见专业站 nerdle.pro。',
+      focus: '数字推理',
+      summary:
+        'Nerdle 是「数字版 Wordle」：每次输入一个成立的 8 字符算式（含一个 =，先乘除后加减），根据颜色反馈缩小范围。它练的是心算、假设检验与把多条线索同时放在脑中的工作记忆。本站提供简单/中等/困难小题库与本地最佳用时；每日挑战与 Mini/Maxi 等模式请用 nerdle.pro。',
+      tips: [
+        '键盘直接输入数字和 + - * / =，Enter 提交，Backspace 退格',
+        '绿色=位置正确，紫色=存在但位置不对，灰色=不在算式中',
+        '第一猜尽量覆盖多种数字与运算符，再根据颜色收敛',
+        'Space 开新一局；每日题与更多盘面见 nerdle.pro',
+      ],
+      toolAppName: 'Nerdle 算式训练',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: '工作记忆基础',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: '离线纸笔练习',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7 日重置',
+      evidenceHref: '/guides/nerdle-guide/',
+      evidenceLabel: 'Nerdle 指南',
+    },
+    en: {
+      title: 'Nerdle',
+      description:
+        'Lite online Nerdle: guess the hidden 8-character equation in 6 tries using green/purple/gray clues. Trains mental arithmetic and working memory. Local scores; daily puzzles and more boards on nerdle.pro.',
+      focus: 'Numeric reasoning',
+      summary:
+        'Nerdle is Wordle for numbers: every guess must be a valid 8-character equation with one equals sign (× ÷ before + −), and color clues narrow the answer. It exercises mental math, hypothesis testing, and holding several constraints in working memory. This site offers a small easy/medium/hard bank with local best times; daily challenges and Mini/Maxi modes live on nerdle.pro.',
+      tips: [
+        'Type digits and + - * / = on your keyboard; Enter submits, Backspace deletes',
+        'Green = right spot, purple = wrong spot, gray = not in the equation',
+        'Open with a guess that covers many digits and operators, then narrow down',
+        'Space starts a new puzzle; daily puzzles and more boards on nerdle.pro',
+      ],
+      toolAppName: 'Nerdle training',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Working memory basics',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'Offline drills',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7-day reset',
+      evidenceHref: '/guides/nerdle-guide/',
+      evidenceLabel: 'Nerdle guide',
+    },
+    es: {
+      title: 'Nerdle',
+      description:
+        'Nerdle ligero online: adivina la ecuación oculta de 8 caracteres en 6 intentos con pistas verde/morado/gris. Entrena cálculo mental y memoria de trabajo; reto diario y más tableros en nerdle.pro.',
+      focus: 'Razonamiento numérico',
+      summary:
+        'Nerdle es el Wordle de los números: cada intento debe ser una ecuación válida de 8 caracteres con un signo igual (× ÷ antes que + −) y los colores acotan la respuesta. Aquí hay un banco fácil/medio/difícil con mejores tiempos locales; el reto diario y los modos Mini/Maxi están en nerdle.pro.',
+      tips: [
+        'Escribe dígitos y + - * / = con el teclado; Enter envía, Retroceso borra',
+        'Verde = posición correcta, morado = posición incorrecta, gris = no está',
+        'Empieza con una ecuación que cubra muchos dígitos y operadores',
+        'Espacio inicia otra partida; más modos en nerdle.pro',
+      ],
+      toolAppName: 'Nerdle',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Memoria de trabajo',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'Práctica offline',
+      planHref: '/plans/7-day-reset/',
+      planLabel: 'Reinicio 7 días',
+      evidenceHref: '/guides/nerdle-guide/',
+      evidenceLabel: 'Guía Nerdle',
+    },
+    ja: {
+      title: 'Nerdle（数式当て）',
+      description:
+        '軽量オンライン Nerdle：8 文字の隠れた数式を 6 回以内に当てる。緑・紫・灰のヒントで推理し、暗算とワーキングメモリを鍛える。デイリーや他の盤は nerdle.pro。',
+      focus: '数的推論',
+      summary:
+        'Nerdle は数字版 Wordle。毎回 = を 1 つ含む成立する 8 文字の式（× ÷ は + − より先）を入力し、色のヒントで答えを絞り込みます。本サイトは易しい/普通/難しいの小さな問題集とローカルのベストタイム。デイリーや Mini/Maxi は nerdle.pro へ。',
+      tips: [
+        'キーボードで数字と + - * / = を入力、Enter で送信、Backspace で削除',
+        '緑＝位置も正しい、紫＝位置が違う、灰＝式に含まれない',
+        '最初は多くの数字と演算子を含む式で情報を集める',
+        'Space で新規。デイリーや他の盤は nerdle.pro',
+      ],
+      toolAppName: 'Nerdle トレーニング',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'ワーキングメモリの基礎',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'オフライン練習',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7日リセット',
+      evidenceHref: '/guides/nerdle-guide/',
+      evidenceLabel: 'Nerdle ガイド',
+    },
+    ko: {
+      title: 'Nerdle (수식 맞히기)',
+      description:
+        '가벼운 온라인 Nerdle: 숨겨진 8글자 수식을 6번 안에 맞히세요. 초록/보라/회색 힌트로 추론하며 암산과 작업기억을 훈련합니다. 일일 퍼즐과 다른 보드는 nerdle.pro.',
+      focus: '수리 추론',
+      summary:
+        'Nerdle은 숫자판 Wordle입니다. 매번 =가 하나인 성립하는 8글자 수식(× ÷가 + −보다 먼저)을 입력하고 색 힌트로 답을 좁힙니다. 이 사이트는 쉬움/보통/어려움 소규모 문제와 로컬 최고 기록을 제공하며, 일일 도전과 Mini/Maxi 모드는 nerdle.pro에 있습니다.',
+      tips: [
+        '키보드로 숫자와 + - * / = 입력, Enter 제출, Backspace 삭제',
+        '초록=위치까지 정답, 보라=위치가 다름, 회색=식에 없음',
+        '첫 시도는 다양한 숫자와 연산자를 넣어 정보를 모으세요',
+        'Space로 새 판; 일일 퍼즐과 더 많은 보드는 nerdle.pro',
+      ],
+      toolAppName: 'Nerdle 훈련',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: '작업기억 기초',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: '오프라인 연습',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7일 리셋',
+      evidenceHref: '/guides/nerdle-guide/',
+      evidenceLabel: 'Nerdle 가이드',
+    },
+    ru: {
+      title: 'Nerdle',
+      description:
+        'Лёгкий Nerdle онлайн: угадайте скрытое выражение из 8 символов за 6 попыток по зелёным, фиолетовым и серым подсказкам. Тренирует устный счёт и рабочую память; ежедневные задачи — на nerdle.pro.',
+      focus: 'Числовое мышление',
+      summary:
+        'Nerdle — это Wordle для чисел: каждая попытка должна быть верным выражением из 8 символов с одним знаком = (× ÷ раньше + −), а цвета сужают ответ. Здесь небольшой набор задач (лёгкие/средние/сложные) и локальные рекорды; ежедневные задачи и режимы Mini/Maxi — на nerdle.pro.',
+      tips: [
+        'Вводите цифры и + - * / = с клавиатуры; Enter — отправить, Backspace — стереть',
+        'Зелёный — на своём месте, фиолетовый — не на месте, серый — нет в выражении',
+        'Начните с выражения, где много разных цифр и операторов',
+        'Пробел — новая партия; больше режимов на nerdle.pro',
+      ],
+      toolAppName: 'Nerdle',
+      principleHref: '/principles/working-memory-basics/',
+      principleLabel: 'Рабочая память',
+      methodHref: '/methods/offline-drills/',
+      methodLabel: 'Офлайн-практика',
+      planHref: '/plans/7-day-reset/',
+      planLabel: '7 дней',
+      evidenceHref: '/guides/nerdle-guide/',
+      evidenceLabel: 'Гайд Nerdle',
+    },
+  },
 };
 
 function lp(locale: Locale, path: string) {
@@ -843,6 +984,7 @@ export const TOOL_SLUGS: ToolSlug[] = [
   'focus-timer',
   'sudoku',
   'kakuro',
+  'nerdle',
 ];
 
 export function toolCanonical(slug: ToolSlug): string {

@@ -74,7 +74,7 @@ export const ko: UiDict = {
     heroLead:
       '뺏긴 주의력은 연습과 리듬으로 조금씩 돌아올 수 있습니다. 교육 목적만.',
     sectionTrain: '도구부터',
-    sectionTrainLead: '주의·반응·작업기억·억제·Dual N-Back·스도쿠·집중 세션.',
+    sectionTrainLead: '주의·반응·작업기억·억제·Dual N-Back·스도쿠·카쿠로·Nerdle·집중 세션.',
     sectionPrinciples: '원리 먼저',
     sectionPrinciplesLead: '주의 시스템, 보상 루프, 인지 부하를 이해하고 선택하세요.',
     sectionPlans: '플랜 따라가기',
@@ -92,7 +92,7 @@ export const ko: UiDict = {
     weDont: '제공하지 않음',
     principles: '콘텐츠 원칙',
     weDoItems: [
-      '브라우저 인지 드릴(주의, WM, 억제, 스도쿠, 리듬)',
+      '브라우저 인지 드릴(주의, WM, 억제, 스도쿠, 카쿠로, Nerdle, 리듬)',
       '행동·인지 과학 해설',
       '환경·습관·일정 방법',
       '위 내용을 잇는 훈련 플랜',
@@ -116,7 +116,7 @@ export const ko: UiDict = {
   },
   toolsIndex: {
     title: '훈련 도구',
-    metaDescription: '슐테, 반응시, N-Back, 스트룹, 집중 타이머, 스도쿠.',
+    metaDescription: '슐테, 반응시, N-Back, Dual N-Back, 스트룹, 집중 타이머, 스도쿠, 카쿠로, Nerdle(수식 맞히기).',
     lead: '오늘 끝낼 수 있는 세션을 고르세요. 점수는 브라우저에 저장됩니다.',
   },
   notFound: {
