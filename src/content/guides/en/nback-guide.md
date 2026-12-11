@@ -1,6 +1,6 @@
 ---
 title: "N-Back / Dual N-Back Complete Guide"
-description: "From mechanism and practice protocol to load management and evidence boundaries: what single- and dual-channel N-Back train, what they don’t, and how to combine them with this site’s tools and plans."
+description: "N-Back and dual N-Back explained: mechanism, practice protocol, load management, evidence limits, what they train or don’t, and how to pair with plans."
 h1: "N-Back / Dual N-Back Complete Guide"
 directAnswer: "N-Back asks you to keep comparing whether the current stimulus matches the one from N steps earlier—mainly training working-memory updating and monitoring. Dual N-Back tracks two channels at once and raises load. Score gains are common; equating those gains with IQ or academic leaps is under-supported. Prioritize accuracy, and bind real tasks after training."
 order: 2

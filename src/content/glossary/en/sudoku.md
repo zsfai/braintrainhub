@@ -1,6 +1,6 @@
 ---
 title: "Sudoku"
-description: "Definition of Sudoku, which cognitive components it mainly trains, lite practice tips and evidence boundaries; how this site’s tool and SudokuX divide labor."
+description: "Sudoku defined: the cognitive components it mainly trains, lite practice tips, evidence limits, and how this site’s tool and SudokuX divide labor."
 h1: "Sudoku"
 directAnswer: "Sudoku is a logic puzzle on a 9×9 grid: place digits 1–9 so each row, column, and 3×3 box contains each digit once—mainly training constraint reasoning and working-memory maintenance. It can improve strategy and stability on that task; it does not guarantee general-IQ far transfer. Lite practice is on this site; coach mode lives on SudokuX."
 order: 9

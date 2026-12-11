@@ -65,6 +65,7 @@ export const en: UiDict = {
   editorialPolicy: 'Editorial policy',
   sourcesLabel: 'Source standards',
   contactLabel: 'Contact',
+  readingTime: (n) => `${n} min read`,
   home: {
     title: 'BrainTrainLab | Focus & Cognitive Training Tools',
     metaDescription:

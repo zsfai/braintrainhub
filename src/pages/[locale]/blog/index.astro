@@ -13,9 +13,7 @@ export function getStaticPaths() {
 }
 
 const { locale } = Astro.props;
-let entries = await getSorted('blog', locale);
-if (!entries.length) entries = await getSorted('blog', 'en');
-if (!entries.length) entries = await getSorted('blog', 'zh');
+const entries = await getSorted('blog', locale);
 const copy = collectionCopy('blog', locale);
 const ui = t(locale);
 const schema = collectionPageSchema({

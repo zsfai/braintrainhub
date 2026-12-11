@@ -1,6 +1,6 @@
 ---
-title: "Cognitive Load: Why More Information Means Slower Work"
-description: "Use Sweller’s cognitive load theory to separate intrinsic, extraneous, and germane load; how short video raises extraneous load; and how load reduction, training, and real tasks fit together."
+title: "Cognitive Load: Why More Input Slows Work"
+description: "Sweller’s cognitive load theory: intrinsic, extraneous, and germane load; how short video adds extraneous load; and how to pair less load with training."
 h1: "Cognitive Load: More Information, Slower Pace"
 directAnswer: "Working memory capacity is limited. Short video packs lots of unrelated change into a short window, raising extraneous load and leaving less room for goal-relevant processing. Load reduction means: cut irrelevant stimulation, slice tasks smaller, and use external records to stop mental stacking. Training can help you feel limits, but cannot cancel a persistently high-interference environment."
 order: 3

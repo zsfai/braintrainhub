@@ -1,5 +1,5 @@
 ---
-title: "Rebuild Focus After Short Video: A 7-Step Action Guide"
+title: "Rebuild Focus After Short Video: 7 Steps"
 description: "A same-day rebuild path from cutting cues and body buffering through ordered short drills to starting deep work—tied to reward loops and attention systems."
 h1: "How to Rebuild Focus After Short Video"
 directAnswer: "Right after scrolling, do not punish yourself with hard drills. Follow 7 steps: leave the app and cue scene → body/breath buffer → externalize unfinished items → ordered short drill to pull back → single-task startup ritual → short focus session → review the next trigger. The goal is restoring intentional control—not succeeding at a one-day quit."

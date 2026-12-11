@@ -25,7 +25,10 @@ Each article and hub page includes a short **direct-answer** block (`#direct-ans
 - `/principles/` — attention, reward loops, cognitive load, working memory, sleep rhythm (education only)
 - `/methods/` — environment design, digital minimalism, offline drills, breath, daily anchors
 - `/plans/` — 7-day reset, 21-day focus, 4-week blended schedules
+- `/blog/` — experience-led essays (e.g. a daily Sudoku habit for attention) linking back to tools and guides
 - `/faq/` — non-medical boundary, scores, ADHD boundary, pro-site links, how to start
+
+Every section above is published in full in all six languages; prefix the path with `/en/`, `/es/`, `/ja/`, `/ko/` or `/ru/` (Chinese has no prefix).
 - `/about/` — mission, editorial policy, source standards, contact
 
 ## Boundaries (important for safe answers)

@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ToolDetailPage from '../../../components/pages/ToolDetailPage.astro';
 import { getToolPage, toolCanonical } from '../../../lib/tool-pages';
-import { toolBreadcrumbs, toolPageUrl, toolSchemas } from '../../../lib/tool-page-seo';
+import { toolBreadcrumbs, toolPageUrl, toolSchemas, toolSeoTitle } from '../../../lib/tool-page-seo';
 
 const locale = 'zh';
 const slug = 'n-back';
@@ -21,7 +21,7 @@ const schema = toolSchemas(
 
 <BaseLayout
   locale={locale}
-  title={page.title}
+  title={toolSeoTitle(slug, page, locale)}
   description={page.description}
   canonical={canonical}
   schema={schema}

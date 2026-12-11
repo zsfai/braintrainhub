@@ -1,6 +1,6 @@
 ---
-title: "Schulte Table: What It Trains, Evidence, and How to Practice"
-description: "Explains that Schulte tables mainly train visual search and ordered orienting, how to avoid chaotic scanning habits, where evidence boundaries sit, and how online and offline practice fit together."
+title: "Schulte Table Guide: Training and Evidence"
+description: "Schulte tables mainly train visual search and ordered orienting: avoid chaotic scanning, know the evidence limits, and combine online and paper practice."
 h1: "Schulte Table Guide"
 directAnswer: "A Schulte table has you find numbers or characters in order inside a matrix, practicing ordered visual search and attentional orienting while inhibiting glance-everywhere habits. It can improve speed and strategy stability on that task; equating score gains with general IQ or learning leaps is under-supported. Prefer short sessions, strategy over panic speed, and bind real search/reading tasks afterward."
 order: 3

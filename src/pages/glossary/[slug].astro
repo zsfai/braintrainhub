@@ -4,6 +4,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ContentArticle from '../../components/ContentArticle.astro';
 import { getSorted, resolveRelated, entrySlug } from '../../lib/content';
 import { t } from '../../i18n';
+import { definedTermSchema } from '../../lib/seo-schemas';
+import { absUrl } from '../../lib/page-url';
 
 export async function getStaticPaths() {
   const entries = await getSorted('glossary', 'zh');
@@ -20,6 +22,15 @@ const related = await resolveRelated('glossary', entry.data.related, locale);
 const ui = t(locale);
 const slug = entrySlug(entry.id);
 const canonical = `/glossary/${slug}/`;
+const schema = definedTermSchema({
+  slug,
+  name: entry.data.h1,
+  description: entry.data.directAnswer,
+  url: absUrl(canonical, locale),
+  termSetUrl: absUrl('/glossary/', locale),
+  termSetName: ui.kindGlossary,
+  locale,
+});
 ---
 
 <BaseLayout
@@ -39,6 +50,7 @@ const canonical = `/glossary/${slug}/`;
     { name: entry.data.h1, path: canonical },
   ]}
   speakable
+  schema={schema}
 >
   <ContentArticle kind="glossary" entry={entry} related={related} locale={locale}>
     <Content />

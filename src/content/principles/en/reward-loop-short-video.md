@@ -1,6 +1,6 @@
 ---
-title: "The Scroll Loop: Variable Reward and Habit Circuits"
-description: "Explain why short video hooks easily via habit loops and variable-ratio reinforcement; interruptible cue–behavior–reward nodes; and how training and environment fit (not addiction treatment)."
+title: "The Scroll Loop: Variable Reward and Habits"
+description: "Why short video hooks you: habit loops and variable-ratio reinforcement, interruptible cue–behavior–reward points, and how training and environment help."
 h1: "The Scroll Loop: Variable Reward"
 directAnswer: "Short video often runs a cue–behavior–variable reward loop: you cannot know if the next clip will be great; that uncertainty reinforces continued scrolling. Once you see the loop, environment design and alternative rewards can interrupt automation instead of pure willpower. Cognitive training cannot “delete the loop,” but it can structure pause and deep-work startup."
 order: 2

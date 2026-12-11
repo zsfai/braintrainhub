@@ -1,6 +1,6 @@
 ---
-title: "Does Cognitive Training Work? Evidence and Realistic Expectations"
-description: "Summarizes key evidence from Owen 2010, Jaeggi dual N-Back, and Melby-Lervåg meta-analyses; separates near from far transfer; and shows how to use this site’s tools and plans practically."
+title: "Does Cognitive Training Work? The Evidence"
+description: "Key evidence from Owen 2010, Jaeggi’s dual N-Back, and Melby-Lervåg meta-analyses: near vs. far transfer, and how to use this site’s tools and plans well."
 h1: "Does Cognitive Training Work?"
 directAnswer: "Cognitive training usually improves performance on the tasks you practiced (near transfer is relatively reliable). Far transfer to untrained general intelligence, school grades, or broad life skills is overall weak and contested. A useful approach is to treat training as component practice and a startup structure, then bind it to real work and environment redesign—not to expect “games that make you smarter.”"
 order: 1

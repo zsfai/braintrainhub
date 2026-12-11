@@ -3,7 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ContentIndex from '../../../components/ContentIndex.astro';
 import { getSorted } from '../../../lib/content';
 import { collectionCopy } from '../../../i18n/collections';
-import { collectionPageSchema } from '../../../lib/seo-schemas';
+import { collectionPageSchema, definedTermSetSchema } from '../../../lib/seo-schemas';
 import { absUrl, entryUrl } from '../../../lib/page-url';
 import { t } from '../../../i18n';
 import { PREFIXED_LOCALES } from '../../../i18n/routing';
@@ -13,18 +13,26 @@ export function getStaticPaths() {
 }
 
 const { locale } = Astro.props;
-let entries = await getSorted('glossary', locale);
-if (!entries.length) entries = await getSorted('glossary', 'en');
-if (!entries.length) entries = await getSorted('glossary', 'zh');
+const entries = await getSorted('glossary', locale);
 const copy = collectionCopy('glossary', locale);
 const ui = t(locale);
-const schema = collectionPageSchema({
-  url: absUrl('/glossary/', locale),
-  name: copy.title,
-  description: copy.description,
-  items: entries.map((e) => ({ name: e.data.title, url: entryUrl('glossary', e, locale) })),
-  locale,
-});
+const items = entries.map((e) => ({ name: e.data.h1, url: entryUrl('glossary', e, locale) }));
+const schema = [
+  collectionPageSchema({
+    url: absUrl('/glossary/', locale),
+    name: copy.title,
+    description: copy.description,
+    items,
+    locale,
+  }),
+  definedTermSetSchema({
+    url: absUrl('/glossary/', locale),
+    name: copy.title,
+    description: copy.description,
+    terms: items,
+    locale,
+  }),
+];
 ---
 
 <BaseLayout

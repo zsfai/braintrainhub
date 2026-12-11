@@ -9,13 +9,15 @@ export const SITE_FAVICON_SVG = '/favicon.svg';
 export const THEME_COLOR = '#0F766E';
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
-export const SAME_AS = [
-  'https://github.com/braintrainlab',
-] as const;
+/** Add real profile URLs when available; empty omits misleading links in JSON-LD. */
+export const SAME_AS = [] as const;
 
 /** Optional verification / analytics from env (PUBLIC_* available at build). */
 export const GSC_VERIFICATION = import.meta.env.PUBLIC_GSC_VERIFICATION as string | undefined;
 export const BING_VERIFICATION = import.meta.env.PUBLIC_BING_VERIFICATION as string | undefined;
+export const BAIDU_VERIFICATION = import.meta.env.PUBLIC_BAIDU_VERIFICATION as string | undefined;
+export const YANDEX_VERIFICATION = import.meta.env.PUBLIC_YANDEX_VERIFICATION as string | undefined;
+export const NAVER_VERIFICATION = import.meta.env.PUBLIC_NAVER_VERIFICATION as string | undefined;
 export const GA_MEASUREMENT_ID = import.meta.env.PUBLIC_GA_MEASUREMENT_ID as string | undefined;
 export const PLAUSIBLE_DOMAIN = import.meta.env.PUBLIC_PLAUSIBLE_DOMAIN as string | undefined;
 

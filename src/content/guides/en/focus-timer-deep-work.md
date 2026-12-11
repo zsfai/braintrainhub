@@ -1,6 +1,6 @@
 ---
 title: "Focus Sessions and Deep Work"
-description: "How to use a focus timer to organize deep work: session length, startup ritual, interruption handling, order relative to cognitive drills, and evidence-based expectations."
+description: "Use a focus timer to organize deep work: session length, startup ritual, handling interruptions, order with cognitive drills, and realistic expectations."
 h1: "Focus Sessions and Deep Work"
 directAnswer: "Deep work depends on sustained goals and low-interference environments; a focus timer slices work into endable sessions, lowering startup friction and providing alternative reward nodes. The timer itself does not train IQ—it trains the structure of starting, sustaining, and ending. Cut interference first, then session, then optional short drills."
 order: 5

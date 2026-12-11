@@ -1,6 +1,6 @@
 ---
 title: "Nerdle (equation puzzle)"
-description: "Definition of Nerdle, its rules and color clues, which cognitive components it mainly trains, evidence boundaries, and how this site's lite tool and nerdle.pro divide labor."
+description: "Nerdle defined: rules and color clues, the cognitive skills it mainly trains, evidence limits, and how this site's lite tool and nerdle.pro divide labor."
 h1: "Nerdle"
 directAnswer: "Nerdle is Wordle for numbers: guess a hidden 8-character equation in 6 tries, with green (right spot), purple (wrong spot), and gray (not in the equation) clues after each guess. It mainly trains mental arithmetic, hypothesis testing, and working-memory maintenance; it does not guarantee far transfer to math grades or IQ. Lite practice is on this site; daily puzzles and more boards are on nerdle.pro."
 order: 10

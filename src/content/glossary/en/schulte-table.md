@@ -1,6 +1,6 @@
 ---
 title: "Schulte Table"
-description: "Definition of the Schulte table, which attention components it mainly trains, practice tips and evidence boundaries; how online tools and offline paper grids fit together."
+description: "Schulte table defined: the attention components it mainly trains, practice tips, evidence limits, and how online tools and paper grids fit together."
 h1: "Schulte Table"
 directAnswer: "A Schulte table has you find numbers or characters in order inside a scrambled matrix—mainly training ordered visual search and attentional orienting, helping inhibit chaotic scanning. It can improve strategy and speed on that task; it does not guarantee general IQ or academic far transfer."
 order: 8

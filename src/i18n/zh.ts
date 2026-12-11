@@ -65,6 +65,7 @@ export const zh: UiDict = {
   editorialPolicy: '编辑原则',
   sourcesLabel: '主要信息来源标准',
   contactLabel: '联系',
+  readingTime: (n) => `约 ${n} 分钟阅读`,
   home: {
     title: 'BrainTrainLab｜专注力训练与认知训练工具',
     metaDescription:

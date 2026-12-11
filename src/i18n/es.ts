@@ -57,6 +57,7 @@ export const es: UiDict = {
   editorialPolicy: 'Política editorial',
   sourcesLabel: 'Estándares de fuentes',
   contactLabel: 'Contacto',
+  readingTime: (n) => `${n} min de lectura`,
   toolHowTo: 'Cómo usar esta herramienta',
   toolPrinciple: 'Principio',
   toolMethod: 'Método',
@@ -66,22 +67,22 @@ export const es: UiDict = {
   relatedToolsTitle: 'Herramientas relacionadas',
   updatedOn: 'Actualizado',
   home: {
-    title: 'BrainTrainLab',
+    title: 'BrainTrainLab | Entrenamiento cognitivo y de concentración',
     metaDescription:
-      'Herramientas, explicaciones y planes para recuperar el foco tras el exceso de vídeos cortos.',
+      'Entrenamiento de concentración y cognición gratis en el navegador, divulgación y planes para recuperar el foco tras el exceso de vídeos cortos.',
     directAnswer:
-      'BrainTrainLab ofrece ejercicios cognitivos en el navegador, divulgación y planes de entrenamiento—no es atención médica.',
+      'BrainTrainLab ofrece ejercicios cognitivos en el navegador, divulgación científica y planes de entrenamiento para recuperar el foco y el ritmo; no es atención médica.',
     heroLead:
-      'La atención perdida en clips infinitos puede recuperarse con práctica y ritmo. Solo divulgación, sin promesas médicas.',
+      'La atención perdida en clips infinitos puede reconstruirse con práctica y ritmo. Herramientas, principios y planes: solo divulgación, sin promesas médicas.',
     sectionTrain: 'Empieza con las herramientas',
     sectionTrainLead:
       'Ejercicios en el navegador: atención, reacción, memoria de trabajo, inhibición, Dual N-Back, Sudoku, Kakuro, Nerdle y sesiones de foco.',
     sectionPrinciples: 'Entiende primero',
     sectionPrinciplesLead:
-      'Sistemas de atención, bucles de recompensa y carga cognitiva—elige con criterio.',
+      'Conoce los sistemas de atención, el circuito de recompensa y la carga cognitiva para elegir tus ejercicios con criterio.',
     sectionPlans: 'Sigue un plan',
     sectionPlansLead:
-      'Reinicio de 7 días, foco de 21 días o mezcla de 4 semanas—corto y constante gana.',
+      'Reinicio de 7 días, reconstrucción del foco en 21 días o plan integral de 4 semanas: lo breve y constante gana a la intensidad improvisada.',
     sectionFaq: 'FAQ',
     methodsLink: 'Métodos',
     aboutLink: 'Acerca de',
@@ -89,44 +90,52 @@ export const es: UiDict = {
   },
   about: {
     title: 'Acerca de BrainTrainLab',
-    metaDescription: 'Misión, límites y aviso no médico.',
+    metaDescription:
+      'Misión de BrainTrainLab, política editorial, estándares de fuentes y aviso de que el contenido es educativo y no constituye consejo médico.',
     directAnswer:
-      'Herramientas, métodos y principios para el foco y el ritmo. Qué hacemos y qué no, más abajo.',
+      'BrainTrainLab reúne herramientas, métodos y divulgación de principios para el foco y el ritmo. Más abajo verás qué ofrecemos y qué no.',
     weDo: 'Qué hacemos',
     weDont: 'Qué no hacemos',
     principles: 'Principios del contenido',
     weDoItems: [
       'Ejercicios cognitivos en el navegador (atención, memoria de trabajo, inhibición, Sudoku, Kakuro, Nerdle, ritmo)',
-      'Divulgación de ciencia del comportamiento y cognición',
+      'Divulgación de ciencia conductual y cognitiva',
       'Métodos de entorno, hábitos y horarios',
-      'Planes que conectan lo anterior',
+      'Planes de entrenamiento que conectan todo lo anterior',
     ],
     weDontItems: [
-      'Sin diagnóstico, psicoterapia ni promesas médicas',
+      'Sin diagnóstico, psicoterapia ni afirmaciones de tratamiento médico',
       'Sin recetas ni interpretación de escalas clínicas',
       'Sin hype de «curar» o «reconectar» el cerebro',
     ],
     principlesBody:
-      'Usamos términos como entrenamiento cognitivo, práctica de atención y educación. Si tienes malestar persistente, busca ayuda profesional cualificada.',
-    editorialBody: 'Priorizamos mecanismos, qué entrena y qué no, y límites de transferencia.',
-    sourcesBody: 'Preferimos papers revisados, metaanálisis y revisiones de referencia.',
-    updatePolicyBody: 'Guías y principios se actualizan con evidencia y cambios de producto.',
-    contactBody: 'Errores o enlaces rotos: hello@braintrainlab.com (sin consultas médicas).',
+      'Usamos términos como entrenamiento cognitivo, práctica de atención, reconstrucción de hábitos y divulgación. Sobre el sueño, la motivación y la atención solo hablamos de autogestión. Si tienes un malestar persistente, busca ayuda profesional cualificada.',
+    editorialBody:
+      'Priorizamos los mecanismos, qué entrena y qué no entrena cada práctica, y los límites de la transferencia cercana y lejana. Nada de marketing alarmista ni promesas de «curar el cerebro». Las revisiones importantes actualizan la fecha de la página y mantienen referencias verificables siempre que es posible.',
+    sourcesBody:
+      'Preferimos artículos revisados por pares, metaanálisis y revisiones de referencia (redes atencionales, memoria de trabajo, carga cognitiva, sueño, hábitos). La divulgación secundaria debe remitir a trabajos originales; la incertidumbre se señala como evidencia limitada o debatida.',
+    updatePolicyBody:
+      'Las guías y los principios se actualizan con las revisiones de la evidencia y los cambios del producto; las páginas de herramientas revisan sus instrucciones cuando cambian las funciones. Las FAQ y la página Acerca de registran los cambios en la política de límites.',
+    contactBody:
+      'Para erratas, enlaces rotos o problemas en la redacción de la evidencia, escribe a hello@braintrainlab.com (no atendemos consultas médicas). Corregimos tras una revisión editorial.',
   },
   faq: {
     title: 'Preguntas frecuentes',
-    metaDescription: 'Herramientas, almacenamiento local, límites y cómo empezar planes.',
-    directAnswer: 'Índice de herramientas, datos, límites e inicio—respuestas abajo.',
+    metaDescription:
+      'Preguntas frecuentes sobre las herramientas, el almacenamiento local de puntuaciones, los límites no médicos y cómo empezar un plan de entrenamiento.',
+    directAnswer:
+      'Índice rápido sobre herramientas, almacenamiento de datos, límites y primeros pasos; encontrarás las respuestas más abajo.',
   },
   toolsIndex: {
     title: 'Herramientas de entrenamiento',
     metaDescription:
-      'Schulte, tiempo de reacción, N-Back, Dual N-Back, Stroop, temporizador de foco, Sudoku, Kakuro y Nerdle.',
-    lead: 'Elige una sesión que puedas terminar hoy. Las puntuaciones quedan en tu navegador.',
+      'Tabla de Schulte, tiempo de reacción, N-Back, Dual N-Back, Stroop, temporizador de foco, sudoku, kakuro y Nerdle, gratis en el navegador.',
+    lead: 'Elige una sesión que puedas terminar hoy. Las puntuaciones se quedan en tu navegador y puedes reiniciarlas cuando quieras.',
   },
   notFound: {
     title: 'Página no encontrada',
-    description: 'La página no existe o se movió. Prueba inicio, herramientas o FAQ.',
+    description:
+      'La página que buscas no existe o se ha movido. Prueba a volver al inicio, a las herramientas de entrenamiento o a las preguntas frecuentes.',
     heading: 'Página no encontrada',
     try: 'Prueba',
     home: 'Inicio',

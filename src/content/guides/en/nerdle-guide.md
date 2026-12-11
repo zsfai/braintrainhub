@@ -1,6 +1,6 @@
 ---
-title: "Nerdle: Rules, What It Trains, Evidence Bounds, and How to Practice"
-description: "Nerdle is Wordle for numbers: guess an 8-character equation in 6 tries. Covers rules and color clues, the mental-math and working-memory skills it trains, how to use the lite online build, and when to move to nerdle.pro."
+title: "Nerdle Guide: Rules, Skills, and Practice"
+description: "Nerdle is Wordle for numbers: guess an 8-character equation in 6 tries. Rules, color clues, the mental-math skills it trains, and when to try nerdle.pro."
 h1: "Nerdle Guide"
 directAnswer: "Nerdle asks you to guess a hidden 8-character equation in 6 tries (digits and + − × ÷, exactly one =, multiplication and division before addition and subtraction). After each guess, green means right character in the right spot, purple means right character in the wrong spot, and gray means not in the equation. It mainly trains mental arithmetic, hypothesis testing, and working-memory maintenance. This site offers easy/medium/hard lite practice with local scores; daily puzzles, unlimited practice, and Mini/Micro/Maxi boards live on nerdle.pro. Near transfer (fewer, steadier guesses) is reasonable; do not expect better math grades or IQ from Nerdle alone."
 order: 7

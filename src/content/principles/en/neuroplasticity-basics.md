@@ -1,6 +1,6 @@
 ---
-title: "Neuroplasticity Basics: How Practice Changes Skill"
-description: "Non-medical language on experience-dependent plasticity, practice conditions, and transfer boundaries; avoid “rewire your brain” hype; and how to pair with this site’s training plans."
+title: "Neuroplasticity: How Practice Changes Skill"
+description: "Experience-dependent plasticity in plain, non-medical language: practice conditions, transfer limits, and why “rewire your brain” is hype."
 h1: "Neuroplasticity: Practice Changes Skill"
 directAnswer: "Neuroplasticity is the nervous system’s ability to adjust connections and function with experience. A practical view for daily training: repetition, feedback, and sleep consolidation raise fluency in specific skills; it is not “new brain in a few days” and not a medical promise. Transfer mainly occurs on shared components."
 order: 4

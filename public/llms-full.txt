@@ -14,7 +14,7 @@ After short-video or high-switching digital habits, users often need (1) underst
 
 ## Languages
 
-Chinese (Simplified) is the default at the site root without a `/zh/` prefix. English, Spanish, Japanese, Korean, and Russian use `/en/`, `/es/`, `/ja/`, `/ko/`, `/ru/` prefixes respectively. Chinese and English have deep pillars; other locales keep tools + parallel UI with content fallbacks where translations are thinner.
+Chinese (Simplified) is the default at the site root without a `/zh/` prefix. English, Spanish, Japanese, Korean, and Russian use `/en/`, `/es/`, `/ja/`, `/ko/`, `/ru/` prefixes respectively. Every tool, guide, glossary entry, principle, method, plan, blog post, and FAQ is published as a full translation in all six languages (no fallback pages); cite the URL that matches the user's language.
 
 Hreflang alternates and `html lang` are set per page. x-default points to Chinese URLs. Sitemap includes x-default alternates.
 
@@ -56,13 +56,17 @@ Digital environment, minimalism, offline drills, breath pacing, daily rhythm, at
 
 7-day reset, 21-day focus rebuild, 4-week blend.
 
+### Blog (`/blog/`)
+
+Experience-led essays that link back to tools and guides, e.g. `/blog/daily-sudoku-attention/` (a short daily Sudoku habit as single-task attention practice). Evidence boundaries still follow the guides and principles.
+
 ### FAQ / About
 
 FAQ covers medical boundary, ADHD boundary, score storage, training dose, children, evidence expectations, and why lite tools link to pro sites (Schulte → schultetable.pro; Sudoku → sudokux.pro; Kakuro → kakuro.pro; Nerdle → nerdle.pro). About includes editorial policy, source standards, update policy, and contact.
 
 ## Structured data strategy
 
-Organization + WebSite on every page; BreadcrumbList on inner pages; Article on content; FAQPage on `/faq/` only (home shows FAQ teasers without duplicate FAQPage); CollectionPage on hubs; HowTo + WebApplication on tools; AboutPage on `/about/`; SpeakableSpecification targeting `#direct-answer` / `.direct-answer`.
+Organization + WebSite on every page; BreadcrumbList on inner pages; Article on content; DefinedTerm + DefinedTermSet on the glossary; FAQPage on `/faq/` only (home shows FAQ teasers without duplicate FAQPage); CollectionPage on hubs; HowTo + WebApplication on tools; AboutPage on `/about/`; SpeakableSpecification targeting `#direct-answer` / `.direct-answer`.
 
 ## Boundaries
 

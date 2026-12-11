@@ -19,10 +19,7 @@ const isBlog = kind === 'blog';
 
 function readingMeta(entry: AnyEntry) {
   if (!isBlog || !('readingMinutes' in entry.data) || !entry.data.readingMinutes) return '';
-  const n = entry.data.readingMinutes;
-  if (locale === 'zh') return `约 ${n} 分钟阅读`;
-  if (locale === 'ja') return `約 ${n} 分`;
-  return `${n} min read`;
+  return ui.readingTime(entry.data.readingMinutes);
 }
 ---
 

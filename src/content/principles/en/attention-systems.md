@@ -1,6 +1,6 @@
 ---
-title: "Attention Is Not a Battery: Three Attention Systems"
-description: "Use Posner’s attention-network framework to understand alerting, orienting, and executive control; how short video raises switch costs; what this site’s tools train; and where transfer boundaries sit."
+title: "Three Attention Systems: Not a Battery"
+description: "Posner’s attention networks: alerting, orienting, and executive control; how short video raises switch costs; what our tools train; transfer limits."
 h1: "Attention Is Not a Battery"
 directAnswer: "Cognitive science often splits attention into alerting, orienting, and executive control (Posner attention networks). High-frequency short-video switching mainly taxes orienting and executive control: you are not “out of power,” but switch costs accumulate and long tasks restart more slowly. Training can practice these components in controlled settings, but near transfer beats far transfer—and cannot replace sleep or environment changes."
 order: 1

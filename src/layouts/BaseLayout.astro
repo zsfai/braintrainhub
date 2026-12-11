@@ -24,6 +24,9 @@ import {
   THEME_COLOR,
   GSC_VERIFICATION,
   BING_VERIFICATION,
+  BAIDU_VERIFICATION,
+  YANDEX_VERIFICATION,
+  NAVER_VERIFICATION,
   GA_MEASUREMENT_ID,
   PLAUSIBLE_DOMAIN,
   articleSchema,
@@ -160,13 +163,17 @@ const xDefaultUrl = `${SITE_URL}${localePath('zh', canonical)}`;
     <meta name="theme-color" content={THEME_COLOR} />
     {GSC_VERIFICATION && <meta name="google-site-verification" content={GSC_VERIFICATION} />}
     {BING_VERIFICATION && <meta name="msvalidate.01" content={BING_VERIFICATION} />}
+    {BAIDU_VERIFICATION && <meta name="baidu-site-verification" content={BAIDU_VERIFICATION} />}
+    {YANDEX_VERIFICATION && <meta name="yandex-verification" content={YANDEX_VERIFICATION} />}
+    {NAVER_VERIFICATION && <meta name="naver-site-verification" content={NAVER_VERIFICATION} />}
     <link rel="canonical" href={pageUrl} />
     {
-      LOCALES.map((l) => (
-        <link rel="alternate" hreflang={localeHreflang(l)} href={`${SITE_URL}${localePath(l, canonical)}`} />
-      ))
+      !noindex &&
+        LOCALES.map((l) => (
+          <link rel="alternate" hreflang={localeHreflang(l)} href={`${SITE_URL}${localePath(l, canonical)}`} />
+        ))
     }
-    <link rel="alternate" hreflang="x-default" href={xDefaultUrl} />
+    {!noindex && <link rel="alternate" hreflang="x-default" href={xDefaultUrl} />}
     <link rel="icon" href={SITE_FAVICON_SVG} type="image/svg+xml" />
     <link rel="icon" href={SITE_FAVICON} type="image/png" sizes="200x200" />
     <link rel="apple-touch-icon" href={SITE_FAVICON} />

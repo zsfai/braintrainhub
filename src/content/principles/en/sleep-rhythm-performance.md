@@ -1,6 +1,6 @@
 ---
 title: "Sleep Rhythm and Daytime Performance: A Primer"
-description: "From circadian rhythm and sleep effects on alerting and executive control: how short video eats the pre-sleep window, and how to order rhythm rebuild vs training (not medical advice)."
+description: "How circadian rhythm and sleep shape alerting and executive control, how short video eats the pre-sleep window, and how to order rhythm and training."
 h1: "Sleep Rhythm and Daytime Performance"
 directAnswer: "Sleep debt and rhythm disruption reduce alerting stability and make executive control fail more often. Short video often eats the pre-sleep window and delays sleep. Rebuilding performance usually starts with fixed wake and screen-off times—not harder cognitive drills. Train in alert windows and respect the sleep consolidation needs."
 order: 5

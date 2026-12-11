@@ -1,6 +1,6 @@
 ---
 title: "Working Memory Basics: How Small the Desk Is"
-description: "Use Baddeley-style working-memory models to explain brief holding and manipulation, capacity limits, and interference; locate what N-Back trains; and state near/far transfer evidence boundaries."
+description: "Baddeley-style working memory: brief holding and manipulation, capacity limits, interference, what N-Back trains, and near vs. far transfer limits."
 h1: "Working Memory Basics"
 directAnswer: "Working memory briefly holds and manipulates information; capacity is limited and easily disrupted. Short-video scrolling repeatedly clears this “desk.” Training aims not at unlimited expansion, but at better updating efficiency, less irrelevant occupancy, and external offload. Far-transfer evidence for dual N-Back and similar drills must be read cautiously."
 order: 6

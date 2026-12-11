@@ -1,6 +1,6 @@
 ---
-title: "Sudoku: What It Trains, Evidence Bounds, and How to Practice"
-description: "Explains that Sudoku mainly trains constraint reasoning and working-memory maintenance, how to use the lite online build, where evidence boundaries sit, and when to move to SudokuX."
+title: "Sudoku Guide: What It Trains and Evidence"
+description: "Sudoku mainly trains constraint reasoning and working-memory upkeep: how to use the lite online build, evidence limits, and when to move to SudokuX."
 h1: "Sudoku Guide"
 directAnswer: "Sudoku asks you to place digits 1–9 so each row, column, and 3×3 box has each digit once—mainly practicing constraint reasoning and working-memory maintenance. This site offers easy/medium/hard lite practice with local scores; technique ratings, coach hints, and Killer Sudoku live on SudokuX (sudokux.pro). Near transfer (steadier board reasoning) is reasonable; do not expect IQ gains from Sudoku alone."
 order: 6

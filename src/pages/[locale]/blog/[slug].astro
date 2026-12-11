@@ -9,16 +9,10 @@ import { PREFIXED_LOCALES } from '../../../i18n/routing';
 export async function getStaticPaths() {
   const paths = [];
   for (const locale of PREFIXED_LOCALES) {
-    const entries = await getSorted('blog', locale);
-    const fallback = entries.length ? entries : (await getSorted('blog', 'en')).length
-      ? await getSorted('blog', 'en')
-      : await getSorted('blog', 'zh');
-    for (const entry of fallback) {
-      const slug = entrySlug(entry.id);
-      const localized = (await getBySlug('blog', slug, locale)) ?? entry;
+    for (const entry of await getSorted('blog', locale)) {
       paths.push({
-        params: { locale, slug },
-        props: { locale, entry: localized },
+        params: { locale, slug: entrySlug(entry.id) },
+        props: { locale, entry },
       });
     }
   }

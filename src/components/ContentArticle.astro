@@ -10,7 +10,7 @@ import {
   type AnyEntry,
 } from '../lib/content';
 import { getTool } from '../lib/tools-i18n';
-import { localePath, t, type Locale } from '../i18n';
+import { t, type Locale } from '../i18n';
 
 interface Props {
   kind: ContentKind;
@@ -23,14 +23,8 @@ interface Props {
 const { kind, entry, related = [], relatedLinks = [], locale = 'zh' } = Astro.props;
 const isBlog = kind === 'blog';
 const readingMinutes = isBlog && 'readingMinutes' in entry.data ? entry.data.readingMinutes : undefined;
-const readingLabel =
-  readingMinutes &&
-  (locale === 'zh'
-    ? `约 ${readingMinutes} 分钟阅读`
-    : locale === 'ja'
-      ? `約 ${readingMinutes} 分`
-      : `${readingMinutes} min read`);
 const ui = t(locale);
+const readingLabel = readingMinutes ? ui.readingTime(readingMinutes) : '';
 const base = kindPath(kind, locale);
 const slug = entrySlug(entry.id);
 const crumbs = [
@@ -103,7 +97,7 @@ const sources = 'sources' in entry.data && entry.data.sources ? entry.data.sourc
         <h2>{ui.related}</h2>
         <div class="related-list">
           {relatedLinks.map((item) => (
-            <a href={localePath(locale, item.href)}>{item.title}</a>
+            <a href={item.href}>{item.title}</a>
           ))}
         </div>
       </section>

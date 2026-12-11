@@ -1,6 +1,6 @@
 ---
 title: "Neuroplasticity"
-description: "A science-facing definition: how experience changes fluency in specific skills; avoid “rewire your brain” hype; emphasize repetition, feedback, and sleep consolidation."
+description: "Science-based definition: how experience builds fluency in skills, why “rewire your brain” is hype, and the role of repetition, feedback, and sleep."
 h1: "Neuroplasticity"
 directAnswer: "Neuroplasticity is the nervous system’s ability to adjust function and connections with experience. For trainers, a practical reading is: repetition, feedback, and sleep consolidation raise fluency in specific skills. It is not a medical promise of “new brain in a few days”; transfer mainly occurs on shared components."
 order: 6

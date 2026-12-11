@@ -1,5 +1,5 @@
 ---
-title: "One Sudoku a Day to Reclaim Scattered Attention | BrainTrainLab Blog"
+title: "A Daily Sudoku to Reclaim Scattered Focus"
 description: "A plain-language player story: how a short daily Sudoku habit helped steady focus."
 h1: "One Sudoku a Day to Reclaim Scattered Attention"
 directAnswer: "Fifteen minutes on one Sudoku puzzle is single-task practice—scanning units and candidates so attention is easier to pull back after distractions."

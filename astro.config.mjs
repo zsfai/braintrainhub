@@ -1,8 +1,39 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { join } from 'node:path';
 
 const SITE = 'https://braintrainlab.com';
+const PREFIXED = ['en', 'es', 'ja', 'ko', 'ru'];
+
+/** URL → ISO date from content frontmatter `updated`, for sitemap lastmod. */
+function contentLastmod() {
+  const map = new Map();
+  const root = './src/content';
+  for (const kind of readdirSync(root)) {
+    const dir = join(root, kind);
+    if (!statSync(dir).isDirectory()) continue;
+    const walk = (d, locale) => {
+      for (const name of readdirSync(d)) {
+        const p = join(d, name);
+        if (statSync(p).isDirectory()) {
+          if (PREFIXED.includes(name)) walk(p, name);
+          continue;
+        }
+        if (!name.endsWith('.md')) continue;
+        const m = readFileSync(p, 'utf8').match(/^updated:\s*["']?(\d{4}-\d{2}-\d{2})/m);
+        if (!m) continue;
+        const prefix = locale ? `/${locale}` : '';
+        map.set(`${SITE}${prefix}/${kind}/${name.replace(/\.md$/, '')}/`, m[1]);
+      }
+    };
+    walk(dir, null);
+  }
+  return map;
+}
+
+const LASTMOD = contentLastmod();
 
 /**
  * Map a localized URL to its zh (x-default) counterpart.
@@ -38,6 +69,8 @@ export default defineConfig({
         }
 
         let next = { ...item, links };
+        const lastmod = LASTMOD.get(item.url);
+        if (lastmod) next.lastmod = lastmod;
 
         if (item.url === `${SITE}/`) {
           next = { ...next, priority: 1.0, changefreq: 'daily' };
