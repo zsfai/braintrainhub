@@ -14,6 +14,12 @@ relatedTools:
   - schulte
   - stroop
   - reaction
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Fan, J., McCandliss, B. D., Sommer, T., Raz, A., & Posner, M. I. (2002). Testing the efficiency and independence of attentional networks. Journal of Cognitive Neuroscience, 14(3), 340–347. https://doi.org/10.1162/089892902317361886"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
 ---
 
 많은 사람이 주의를 다 쓰면 바닥나는 배터리처럼 생각합니다. 더 정확한 그림은 **여러 하위 시스템이 협업하는 구조**입니다. 숏폼을 본 뒤 ‘다시 돌아오지 못하는’ 느낌은 전체가 방전되어서가 아니라, 특정 종류의 통제 비용이 반복해서 올라갔기 때문인 경우가 많습니다. 이 점을 이해해야 무작정 ‘더 연습’하는 대신 알맞은 연습을 고를 수 있습니다.

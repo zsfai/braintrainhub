@@ -1,5 +1,5 @@
 ---
-title: "Breath Pacing: Use Rhythm to Return to the Present"
+title: "Breath Pacing: Rhythm to Refocus"
 description: "Short breath counts and longer exhales create a pause before impulsive scrolling: mechanism, when to use it, focus-timer pairing, and non-medical limits."
 h1: "Breath Pacing"
 directAnswer: "Before you open short video, a pause of four slow breaths or “inhale 4, exhale 6” often interrupts the automatic loop. This is a self-regulation technique, not breath therapy or a medical intervention. What it buys you is a few seconds for executive control to step in."
@@ -12,6 +12,11 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Zaccaro, A., et al. (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience, 12, 353. https://doi.org/10.3389/fnhum.2018.00353"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 Impulsive scrolling usually happens in one or two unconscious seconds. The value of breath practice is that it **inserts a pause**, giving executive control a chance to step in (see [Attention Systems](/en/principles/attention-systems/)). There is nothing mystical about it, and you do not need to “empty your mind”; the only goal is to tear an opening in the automatic cue → behavior chain.

@@ -1,5 +1,5 @@
 ---
-title: "Фокус после коротких видео: план действий из 7 шагов"
+title: "Фокус после коротких видео: 7 шагов"
 description: "Восстановление в тот же день: от разрыва с триггерами и телесного буфера через короткие упражнения к старту глубокой работы с учётом петель вознаграждения."
 h1: "Как восстановить фокус после коротких видео"
 directAnswer: "Сразу после листания ленты не наказывайте себя тяжёлыми упражнениями. Пройдите 7 шагов: уйти из приложения и от сцены-триггера → телесный или дыхательный буфер → вынести незавершённое на бумагу → короткое упорядочивающее упражнение → стартовый ритуал одной задачи → короткая фокус-сессия → разбор следующего триггера. Цель — вернуть намеренный контроль, а не добиться «завязки» за один день."
@@ -15,6 +15,13 @@ relatedTools:
   - focus-timer
   - schulte
   - reaction
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
 ---
 
 Сразу после того как вы закрыли короткие видео, обычно ощущается одно и то же: время пропало, нервы натянуты, хочется пролистать ещё разок, и мучает вина, что «надо работать». Дальше легко совершить одну из двух ошибок — **наказать себя тяжёлой тренировкой** или **включить ещё один ролик как мнимый буфер**. Надёжнее разложить ситуацию по механизмам. Вы находитесь в состоянии остаточной высокой посторонней нагрузки + послевкусия переменного вознаграждения + установки на задачу, которая ещё не переключилась обратно на долгие цели (см. [петля вознаграждения](/ru/principles/reward-loop-short-video/), [когнитивная нагрузка](/ru/principles/cognitive-load/), [системы внимания](/ru/principles/attention-systems/)).

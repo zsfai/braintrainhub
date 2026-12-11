@@ -20,6 +20,16 @@ relatedTools:
   - nerdle
   - stroop
   - focus-timer
+sources:
+  - "2013：对工作记忆训练是否有效的元分析，整体对远迁移持保留态度。https://doi.org/10.1037/a0028228"
+  - "2016：进一步论证工作记忆训练对智力及其他远迁移测量的改善证据不足。https://doi.org/10.1177/1745691616635612"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. PNAS, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Baddeley, A. (2012). Working memory: Theories, models, and controversies. Annual Review of Psychology, 63, 1–29. https://doi.org/10.1146/annurev-psych-120710-100422"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
 ---
 
 「每天玩脑力游戏就能变聪明」是市场话术；「完全没用，纯浪费时间」也过于笼统。更接近文献的说法是：**训练有效，但有效的范围往往比广告窄**。本指南用公开、可核查的关键研究，帮你建立合理预期，并说明如何在 BrainTrainLab 里把训练用在刀刃上。

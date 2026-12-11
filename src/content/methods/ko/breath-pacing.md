@@ -12,6 +12,11 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Zaccaro, A., et al. (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience, 12, 353. https://doi.org/10.3389/fnhum.2018.00353"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 충동적인 스크롤은 보통 의식 없는 한두 초 안에 일어납니다. 호흡 연습의 가치는 **멈춤을 끼워 넣어** 실행 통제가 개입할 기회를 주는 데 있습니다([주의 시스템](/ko/principles/attention-systems/) 참고). 신비주의가 아니며 ‘마음을 비우는’ 것도 목표가 아닙니다. 유일한 목표는 단서→행동 자동 사슬에 틈을 내는 것입니다.

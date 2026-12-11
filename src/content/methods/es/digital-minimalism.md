@@ -1,5 +1,5 @@
 ---
-title: "Minimalismo digital: menos canales, no más culpa"
+title: "Minimalismo digital: menos canales"
 description: "Gestión de canales y revisión de intención para reducir el ruido: distingue apps de herramienta y de flujo, y enlázalo con el entorno y los planes."
 h1: "Minimalismo digital"
 directAnswer: "El minimalismo digital no consiste en dejar internet, sino en reducir los canales de poco valor y aclarar la intención de uso. Conserva las herramientas para crear y comunicarte, y encoge los flujos infinitos de contenido. Revisa una vez por semana «qué apps están eligiendo por mí». El minimalismo gestiona canales e intenciones; no sustituye el sueño ni la ayuda profesional."
@@ -13,6 +13,10 @@ updated: "2026-11-08"
 relatedTools:
   - focus-timer
   - schulte
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive Load Theory. Springer. https://doi.org/10.1007/978-1-4419-8126-4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 El objetivo del minimalismo es **el ancho de banda**, no el ascetismo. Lo que necesitas es menos reproducción automática y más uso intencional. La culpa por sí sola no aligera ninguna carga; lo que de verdad despeja el escritorio de la memoria de trabajo es reducir los canales de poco valor y aclarar para qué abres cada cosa (ver [carga cognitiva](/es/principles/cognitive-load/)).

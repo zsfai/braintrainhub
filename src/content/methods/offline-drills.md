@@ -14,6 +14,11 @@ relatedTools:
   - schulte
   - reaction
   - sudoku
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
 ---
 
 线上工具方便记录成绩，但有时屏幕会继续诱发滑动。离线练习提供**物理切断**：当你把手机留在另一房间，可变奖赏的近端提示立刻变弱（见 [奖赏回路](/principles/reward-loop-short-video/)）。它不是反对技术，而是在高风险窗口改用无算法通道。

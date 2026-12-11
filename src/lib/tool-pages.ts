@@ -174,7 +174,7 @@ const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = 
   reaction: {
     zh: {
       title: '简单反应时',
-      description: '在线简单反应时测试：信号变绿后尽快点击，观察警觉与反应稳定性。',
+      description: '免费在线简单反应时测试：信号变绿后尽快点击，记录毫秒级反应时间，观察警觉水平与反应稳定性，无需注册。',
       focus: '警觉反应',
       summary: '每组 6 次有效试次，统计中位/均值/标准差。太早点击不计入。',
       tips: ['变绿后尽快点击；Space 等同点击', '看中位反应时是否稳定，而非单次侥幸', '成绩保存在本机浏览器'],
@@ -394,7 +394,7 @@ const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = 
   stroop: {
     zh: {
       title: '斯特鲁普',
-      description: '在线斯特鲁普练习：字义与颜色冲突时选择墨水颜色，训练抑制控制。',
+      description: '免费在线斯特鲁普（Stroop）练习：字义与颜色冲突时选择墨水颜色，训练抑制控制与选择性注意，记录正确率与反应时。',
       focus: '抑制控制',
       summary: '选择墨水颜色，忽略字义；结束后可看冲突效应（科普向）。',
       tips: ['数字键 1–4 对应四色', '含一致/冲突/中性试次混合', '冲突效应 = 不一致 RT − 一致 RT，仅供参考'],
@@ -502,7 +502,7 @@ const configs: Record<ToolSlug, Record<Locale, Omit<ToolPageConfig, 'slug'>>> = 
   'focus-timer': {
     zh: {
       title: '专注会话计时',
-      description: '可调节专注/休息节奏的会话计时器，帮助重建深度工作与数字断联练习。',
+      description: '免费在线专注计时器：可调节专注与休息节奏的番茄式会话计时，帮助重建深度工作习惯，配合数字断联与认知训练使用。',
       focus: '节律重建',
       summary: '可调专注/休息/长休息；标签标题显示倒计时；后台自动暂停。',
       tips: ['阶段切换有短提示音（可关闭）', '每 4 段专注可开启长休息', '完成后请立刻进入一件真实深工'],

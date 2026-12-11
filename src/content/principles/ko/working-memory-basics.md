@@ -15,6 +15,12 @@ relatedTools:
   - stroop
   - sudoku
   - nerdle
+sources:
+  - "Baddeley, A. (2012). Working memory: Theories, models, and controversies. Annual Review of Psychology, 63, 1–29. https://doi.org/10.1146/annurev-psych-120710-100422"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. PNAS, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 작업기억을 작은 책상이라고 생각해 보세요. 자료를 올려놓으면서 동시에 처리해야 합니다. 용량은 한정되어 있어서 방해가 많아지면 자료가 엎어집니다. Alan Baddeley 등이 발전시킨 작업기억 모델은 ‘지금 이 순간 몇 초에서 몇십 초 동안의 유지와 조작’을 막연한 ‘기억력’에서 분리해 냈고, 이는 인지 훈련 논의의 핵심 개념 가운데 하나가 되었습니다.

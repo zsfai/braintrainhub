@@ -1,5 +1,5 @@
 ---
-title: "Recuperar el foco tras los vídeos cortos: guía en 7 pasos"
+title: "Recuperar el foco tras vídeos cortos"
 description: "Ruta para el mismo día: cortar señales, amortiguar con el cuerpo, ejercicios breves ordenados y arrancar el trabajo profundo tras los vídeos cortos."
 h1: "Cómo recuperar el foco después de los vídeos cortos"
 directAnswer: "Justo después de hacer scroll, no se castigue con ejercicios duros. Siga 7 pasos: salir de la app y de la escena que da la señal → amortiguador corporal/respiratorio → externalizar lo pendiente → ejercicio breve y ordenado para recuperarse → ritual de arranque de tarea única → sesión de foco corta → revisar el próximo desencadenante. El objetivo es recuperar el control intencional, no lograr dejarlo todo en un día."
@@ -15,6 +15,13 @@ relatedTools:
   - focus-timer
   - schulte
   - reaction
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
 ---
 
 Justo después de cerrar los vídeos cortos, la sensación habitual es: tiempo perdido, nervios a flor de piel, ganas de deslizar una vez más y culpa porque «debería trabajar». Hay dos errores fáciles a continuación: **el entrenamiento duro como castigo** o **un clip más como falso amortiguador**. Es más estable dividir el problema por mecanismos. Usted se encuentra con una carga extrínseca residual alta + el resplandor de la recompensa variable + un conjunto de tareas que aún no ha vuelto a los objetivos largos (vea el [bucle de recompensa](/es/principles/reward-loop-short-video/), la [carga cognitiva](/es/principles/cognitive-load/) y los [sistemas atencionales](/es/principles/attention-systems/)).

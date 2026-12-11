@@ -1,5 +1,5 @@
 ---
-title: "Работает ли когнитивный тренинг? Данные и реалистичные ожидания"
+title: "Работает ли когнитивный тренинг?"
 description: "Ключевые данные Owen 2010, Jaeggi (двойной N-Back) и метаанализов Melby-Lervåg: ближний и дальний перенос и практичное применение инструментов сайта."
 h1: "Работает ли когнитивный тренинг?"
 directAnswer: "Когнитивный тренинг обычно улучшает результаты в тех задачах, которые вы тренировали (ближний перенос относительно надёжен). Дальний перенос на нетренированный общий интеллект, школьные оценки или широкие жизненные навыки в целом слаб и спорен. Полезный подход — относиться к тренировке как к отработке отдельных компонентов и стартовой структуре, привязывать её к реальной работе и перестройке среды, а не ждать «игр, от которых умнеют»."
@@ -20,6 +20,16 @@ relatedTools:
   - nerdle
   - stroop
   - focus-timer
+sources:
+  - "2013: метаанализ того, «работает» ли тренировка рабочей памяти; в целом осторожная позиция по дальнему переносу. https://doi.org/10.1037/a0028228"
+  - "2016: дальнейшая аргументация того, что данных об улучшении интеллекта и других показателей дальнего переноса недостаточно. https://doi.org/10.1177/1745691616635612"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. PNAS, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Baddeley, A. (2012). Working memory: Theories, models, and controversies. Annual Review of Psychology, 63, 1–29. https://doi.org/10.1146/annurev-psych-120710-100422"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
 ---
 
 «Играйте в игры для мозга каждый день — и станете умнее» — это маркетинг. «Совершенно бесполезно, пустая трата времени» — тоже слишком грубо. Ближе к научной литературе такая формулировка: **тренировка работает, но спектр того, что она меняет, обычно уже, чем обещает реклама**. В этом руководстве мы опираемся на общедоступные и проверяемые ключевые исследования, чтобы вы могли выстроить реалистичные ожидания — и применять практику в BrainTrainLab там, где она действительно помогает.

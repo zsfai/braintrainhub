@@ -15,6 +15,13 @@ relatedTools:
   - focus-timer
   - schulte
   - reaction
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
 ---
 
 刚合上短视频，常见感受是：时间没了、心里发毛、想再滑一点、又觉得该工作。这时最容易犯两个错——**立刻惩罚性加练**，或**再刷一条假装缓冲**。更稳的做法是按机制拆开：你正处于高外在负荷残留 + 可变奖赏余波 + 任务集尚未切回长目标的状态（见 [奖赏回路](/principles/reward-loop-short-video/)、[认知负荷](/principles/cognitive-load/)、[注意力系统](/principles/attention-systems/)）。

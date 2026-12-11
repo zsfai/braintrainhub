@@ -1,5 +1,5 @@
 ---
-title: "La atención no es una batería: tres sistemas de atención"
+title: "La atención no es una batería: 3 sistemas"
 description: "Alerta, orientación y control ejecutivo según Posner: por qué los vídeos cortos encarecen el cambio de tarea y qué entrena cada herramienta."
 h1: "La atención no es una batería"
 directAnswer: "La ciencia cognitiva suele dividir la atención en alerta, orientación y control ejecutivo (redes atencionales de Posner). El cambio constante de los vídeos cortos desgasta sobre todo la orientación y el control ejecutivo: no te has «quedado sin batería», sino que los costes de cambio se acumulan y las tareas largas tardan más en arrancar. El entrenamiento permite practicar estos componentes en condiciones controladas, pero la transferencia cercana supera a la lejana y no sustituye el sueño ni los ajustes del entorno."
@@ -14,6 +14,12 @@ relatedTools:
   - schulte
   - stroop
   - reaction
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Fan, J., McCandliss, B. D., Sommer, T., Raz, A., & Posner, M. I. (2002). Testing the efficiency and independence of attentional networks. Journal of Cognitive Neuroscience, 14(3), 340–347. https://doi.org/10.1162/089892902317361886"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
 ---
 
 Mucha gente imagina la atención como una batería que se agota. Una imagen más acertada es la de **varios subsistemas que cooperan**. La sensación de «no poder volver» después de pasar un rato con vídeos cortos no suele deberse a un agotamiento total, sino a que ciertos costes de control se han disparado una y otra vez. Entender esto te ayuda a elegir la práctica adecuada en lugar de «entrenar más» a ciegas.

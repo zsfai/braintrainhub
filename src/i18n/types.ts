@@ -65,6 +65,7 @@ export type UiDict = {
   sourcesLabel: string;
   contactLabel: string;
   readingTime: (minutes: number) => string;
+  glossaryTermTitle: (term: string) => string;
   home: {
     heroLead: string;
     sectionTrain: string;

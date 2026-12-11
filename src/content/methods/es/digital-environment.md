@@ -1,5 +1,5 @@
 ---
-title: "Diseño del entorno digital: el foco por defecto"
+title: "Entorno digital: el foco por defecto"
 description: "Rediseña escritorio, notificaciones y ubicación física para abrir menos vídeos cortos, y enlázalo con el temporizador de foco y los planes."
 h1: "Diseño del entorno digital"
 directAnswer: "La fuerza de voluntad es inestable; el entorno, relativamente estable. Alejar los accesos más tentadores y acercar los de entrenamiento y trabajo reduce de forma notable la probabilidad de «ponerte a hacer scroll sin darte cuenta». Cambia primero las opciones por defecto y después plantéate entrenamientos más difíciles. El entorno modifica la estructura de señales; no se le atribuyen efectos médicos."
@@ -12,6 +12,10 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 La concentración rara vez pierde por «no conocer el método»; pierde más a menudo frente a **las distracciones que están al alcance de la mano**. El objetivo del diseño del entorno es que distraerse cueste un paso más y lo importante, un paso menos. Actúa directamente sobre el eslabón de la «señal» del circuito de hábito (ver [la divulgación sobre el circuito de recompensa](/es/principles/reward-loop-short-video/)) y suele salir más a cuenta que limitarse a entrenar más con juegos cognitivos.

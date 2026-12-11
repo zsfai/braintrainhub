@@ -1,5 +1,5 @@
 ---
-title: "Nerdle: reglas, qué entrena, evidencia y cómo practicar"
+title: "Nerdle: reglas, evidencia y práctica"
 description: "Nerdle es el Wordle de los números: adivine una ecuación de 8 caracteres en 6 intentos. Reglas, colores, qué entrena y cuándo pasar a nerdle.pro."
 h1: "Guía de Nerdle"
 directAnswer: "Nerdle le pide adivinar una ecuación oculta de 8 caracteres en 6 intentos (dígitos y + − × ÷, exactamente un =, multiplicación y división antes que suma y resta). Tras cada intento, el verde indica carácter correcto en la posición correcta, el morado indica carácter correcto en la posición equivocada y el gris indica que no está en la ecuación. Entrena sobre todo el cálculo mental, la comprobación de hipótesis y el mantenimiento en la memoria de trabajo. Este sitio ofrece práctica ligera en fácil/medio/difícil con puntuaciones locales; los retos diarios, la práctica ilimitada y los tableros Mini/Micro/Maxi están en nerdle.pro. La transferencia cercana (menos intentos y más estables) es razonable; no espere mejores notas de matemáticas ni más CI solo con Nerdle."

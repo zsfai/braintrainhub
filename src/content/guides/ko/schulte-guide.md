@@ -13,6 +13,12 @@ related:
 updated: "2026-03-21"
 relatedTools:
   - schulte
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Fan, J., McCandliss, B. D., Sommer, T., Raz, A., & Posner, M. I. (2002). Testing the efficiency and independence of attentional networks. Journal of Cognitive Neuroscience, 14(3), 340–347. https://doi.org/10.1162/089892902317361886"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
 ---
 
 [슐테 표](/ko/tools/schulte/)는 이 사이트에서 가장 쉽게 시작할 수 있는 주의 도구 중 하나입니다. 진입 장벽이 낮고 피드백이 빨라서, ‘눈이 좋아짐 = 뇌 업그레이드’로 오해받기도 쉽습니다. 이 가이드는 메커니즘, 연습법, 근거의 한계를 분명히 하고, 숏폼 이후의 회복과 딥워크에 어떻게 연결하는지 알려 드립니다. 더 완전한 고전 슐테 표는 [schultetable.pro](https://schultetable.pro/)도 참고하세요.

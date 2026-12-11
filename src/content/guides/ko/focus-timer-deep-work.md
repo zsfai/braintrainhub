@@ -13,6 +13,13 @@ related:
 updated: "2026-03-21"
 relatedTools:
   - focus-timer
+sources:
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
 ---
 
 [집중 세션 타이밍](/ko/tools/focus-timer/)은 이 사이트에서 ‘작은 인지 도구’와 ‘실제 산출’ 사이의 허브입니다. 없으면 슐테와 N-Back은 점수 게임에 머물고, 이것만 있고 환경 개편이 없으면 불안한 카운트다운이 됩니다. 이 가이드는 세션 설계, 훈련과의 순서, 합리적 진척을 다룹니다.

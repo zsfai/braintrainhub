@@ -58,6 +58,7 @@ export const ja: UiDict = {
   sourcesLabel: '情報源の基準',
   contactLabel: '連絡',
   readingTime: (n) => `約 ${n} 分で読めます`,
+  glossaryTermTitle: (term) => `${term}とは`,
   toolHowTo: 'このツールの使い方',
   toolPrinciple: '原理',
   toolMethod: '方法',

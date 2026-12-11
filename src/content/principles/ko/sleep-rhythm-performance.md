@@ -13,6 +13,12 @@ updated: "2026-11-08"
 relatedTools:
   - reaction
   - focus-timer
+sources:
+  - "Walker, M. P. (2009). The role of sleep in cognition and emotion. Annals of the New York Academy of Sciences, 1156, 168–197. https://doi.org/10.1111/j.1749-6632.2009.04416.x"
+  - "Rasch, B., & Born, J. (2013). About sleep’s role in memory. Physiological Reviews, 93(2), 681–766. https://doi.org/10.1152/physrev.00032.2012"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wittmann, M., Dinich, J., Merrow, M., & Roenneberg, T. (2006). Social jetlag: Misalignment of biological and social time. Chronobiology International, 23(1–2), 497–509. https://doi.org/10.1080/07420520500545979"
 ---
 
 낮 시간의 ‘반응이 느리고, 쉽게 짜증 나고, 가만히 앉아 있지 못하는’ 상태는 때때로 순전히 의지력 문제로 오해됩니다. 교양 과학 문헌과 일상 경험 모두 **수면 시간과 리듬의 안정성**이 각성과 자기 통제에 쓸 수 있는 여유 폭에 크게 영향을 준다고 가리킵니다. Posner 주의 네트워크의 언어로 말하면, 각성 층이 불안정할 때 지향은 더 쉽게 사로잡히고 실행 통제도 더 쉽게 실패합니다([주의 시스템](/ko/principles/attention-systems/) 참고).

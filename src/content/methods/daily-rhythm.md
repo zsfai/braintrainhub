@@ -13,6 +13,11 @@ updated: "2026-03-21"
 relatedTools:
   - focus-timer
   - reaction
+sources:
+  - "Wittmann, M., Dinich, J., Merrow, M., & Roenneberg, T. (2006). Social jetlag: Misalignment of biological and social time. Chronobiology International, 23(1–2), 497–509. https://doi.org/10.1080/07420520500545979"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 碎片化刷刷摧毁的不只是时间，还有**时间感**。一天被无数微时段撕碎后，启动任何长任务都更贵。锚点法用少数固定事件把一天重新拉直：你不是靠更强意志力填满每一分钟，而是让关键节点可预期。

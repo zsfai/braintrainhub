@@ -58,6 +58,7 @@ export const ru: UiDict = {
   sourcesLabel: 'Стандарты источников',
   contactLabel: 'Контакты',
   readingTime: (n) => `${n} мин чтения`,
+  glossaryTermTitle: (term) => `${term}: определение`,
   toolHowTo: 'Как пользоваться',
   toolPrinciple: 'Принцип',
   toolMethod: 'Метод',

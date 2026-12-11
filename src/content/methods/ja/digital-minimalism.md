@@ -13,6 +13,10 @@ updated: "2026-11-08"
 relatedTools:
   - focus-timer
   - schulte
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive Load Theory. Springer. https://doi.org/10.1007/978-1-4419-8126-4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 ミニマリズムの目標は**帯域**であって、苦行ではありません。必要なのは、自動再生を減らし、目的のある使い方を増やすことです。罪悪感そのものは負荷を減らしてくれません。価値の低いチャンネルを減らし、開く目的をはっきりさせてこそ、作業記憶のための机が本当に空くのです（[認知負荷](/ja/principles/cognitive-load/) を参照）。

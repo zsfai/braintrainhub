@@ -12,6 +12,10 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 集中が負けるのは、「やり方を知らない」からであることはまれで、たいていは**手の届くところにある妨害**のせいです。環境設計の目標は、気が散ることには一手間を増やし、本来やるべきことからは一手間を減らすことです。これは習慣ループの「手がかり」の部分に直接働きかけるため（[報酬回路の解説](/ja/principles/reward-loop-short-video/) を参照）、単に認知ゲームの練習を増やすよりも割に合うことが多いのです。

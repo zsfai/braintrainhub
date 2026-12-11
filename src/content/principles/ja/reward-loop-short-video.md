@@ -12,6 +12,10 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 ショート動画がやめられなくなるのは、不思議なことではありません。行動科学でよく使われる**習慣ループ**は、手がかり（cue）→ いつもの行動（routine）→ 報酬（reward）とまとめられます。ショート動画は報酬を**変動比率**にしています。次の一本は平凡かもしれないし、ものすごく面白いかもしれない――この不確実さそのものが、繰り返す確率を高めるのです。これは単なる「自制心の弱さ」というより、学習の法則に近いものです。

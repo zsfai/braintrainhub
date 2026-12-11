@@ -9,6 +9,7 @@
     "dev": "astro dev",
     "check:i18n": "node scripts/check-i18n-parity.mjs",
     "build": "npm run check:i18n && astro build",
+    "audit:seo": "node scripts/audit-seo-dist.mjs",
     "preview": "astro preview",
     "astro": "astro"
   },

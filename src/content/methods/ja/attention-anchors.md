@@ -13,6 +13,11 @@ updated: "2026-11-08"
 relatedTools:
   - focus-timer
   - stroop
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 深い作業に入るときに最もコストがかかるのは、**最初の 2 分間**です。ショート動画は、まさにこの 2 分を盗むのが得意です。可変報酬が「まず一本だけ」を低コストに見せかけますが、実際には始めるための時間枠をまるごと食いつぶしてしまうことがよくあります（[報酬回路](/ja/principles/reward-loop-short-video/) を参照）。注意のアンカーは、決まった短い手順を使って、始めることを「気分しだい」から「手順しだい」に変えます。

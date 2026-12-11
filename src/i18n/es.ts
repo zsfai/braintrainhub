@@ -58,6 +58,7 @@ export const es: UiDict = {
   sourcesLabel: 'Estándares de fuentes',
   contactLabel: 'Contacto',
   readingTime: (n) => `${n} min de lectura`,
+  glossaryTermTitle: (term) => `${term}: definición`,
   toolHowTo: 'Cómo usar esta herramienta',
   toolPrinciple: 'Principio',
   toolMethod: 'Método',

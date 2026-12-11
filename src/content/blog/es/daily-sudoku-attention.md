@@ -1,5 +1,5 @@
 ---
-title: "Un Sudoku al día para recuperar la atención dispersa"
+title: "Un Sudoku al día para recuperar la atención"
 description: "La historia sencilla de un jugador: cómo un breve hábito diario de Sudoku le ayudó a estabilizar la concentración y volver antes a lo importante."
 h1: "Un Sudoku al día para recuperar la atención dispersa"
 directAnswer: "Quince minutos con un solo Sudoku son práctica de tarea única: recorrer unidades y candidatos hace que sea más fácil recuperar la atención tras las distracciones."

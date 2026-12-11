@@ -1,5 +1,5 @@
 ---
-title: "Когнитивная нагрузка: почему больше информации — медленнее"
+title: "Когнитивная нагрузка и скорость мышления"
 description: "Внутренняя, внешняя и релевантная нагрузка по теории Свеллера; как короткие видео повышают внешнюю нагрузку и как её снижать."
 h1: "Когнитивная нагрузка: больше информации — медленнее"
 directAnswer: "Ёмкость рабочей памяти ограничена. Короткие видео втискивают множество нерелевантных изменений в короткое временное окно, повышая внешнюю нагрузку, и для обработки, связанной с целью, остаётся меньше места. Стратегия разгрузки: меньше нерелевантных стимулов, дробление задач на небольшие части, внешние записи вместо «стопки» в голове. Тренировка помогает почувствовать свой предел, но не компенсирует постоянно насыщенную помехами среду."
@@ -13,6 +13,13 @@ updated: "2026-11-08"
 relatedTools:
   - n-back
   - schulte
+sources:
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive Load Theory. Springer. https://doi.org/10.1007/978-1-4419-8126-4"
+  - "Baddeley, A. (2012). Working memory: Theories, models, and controversies. Annual Review of Psychology, 63, 1–29. https://doi.org/10.1146/annurev-psych-120710-100422"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. Proceedings of the National Academy of Sciences, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 Рабочая память похожа на очень маленький письменный стол: чем больше материалов разложено одновременно, тем меньше из них реально удаётся обработать. **Теория когнитивной нагрузки (Cognitive Load Theory)**, развитая Джоном Свеллером и коллегами, обычно делит нагрузку на три вида — это помогает объяснить, «почему чем больше информации, тем медленнее мы учимся и тем хуже работаем».

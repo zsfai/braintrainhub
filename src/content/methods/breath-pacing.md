@@ -12,6 +12,11 @@ related:
 updated: "2026-03-21"
 relatedTools:
   - focus-timer
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Zaccaro, A., et al. (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience, 12, 353. https://doi.org/10.3389/fnhum.2018.00353"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 冲动滑动往往发生在无意识的一两秒。呼吸练习的价值是**插入暂停**，让执行控制有机会上场（见 [注意力系统](/principles/attention-systems/)）。它不神秘，也不需要「清空思想」；目标只是把自动化的提示—行为链条撕开一个口子。

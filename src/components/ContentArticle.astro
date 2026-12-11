@@ -35,7 +35,6 @@ const crumbs = [
 const tools = (entry.data.relatedTools ?? [])
   .map((s) => getTool(s, locale))
   .filter((tool): tool is NonNullable<typeof tool> => Boolean(tool));
-const sources = 'sources' in entry.data && entry.data.sources ? entry.data.sources : [];
 ---
 
 <article class="page-container page-container--narrow">
@@ -62,19 +61,6 @@ const sources = 'sources' in entry.data && entry.data.sources ? entry.data.sourc
   <div class="content-prose">
     <slot />
   </div>
-
-  {
-    sources.length > 0 && (
-      <section class="sources-list">
-        <h2>{ui.sourcesLabel}</h2>
-        <ul>
-          {sources.map((s) => (
-            <li>{s}</li>
-          ))}
-        </ul>
-      </section>
-    )
-  }
 
   {
     tools.length > 0 && (

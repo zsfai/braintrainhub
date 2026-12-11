@@ -13,6 +13,12 @@ updated: "2026-11-08"
 relatedTools:
   - reaction
   - focus-timer
+sources:
+  - "Walker, M. P. (2009). The role of sleep in cognition and emotion. Annals of the New York Academy of Sciences, 1156, 168–197. https://doi.org/10.1111/j.1749-6632.2009.04416.x"
+  - "Rasch, B., & Born, J. (2013). About sleep’s role in memory. Physiological Reviews, 93(2), 681–766. https://doi.org/10.1152/physrev.00032.2012"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wittmann, M., Dinich, J., Merrow, M., & Roenneberg, T. (2006). Social jetlag: Misalignment of biological and social time. Chronobiology International, 23(1–2), 497–509. https://doi.org/10.1080/07420520500545979"
 ---
 
 日中の「反応が遅い、イライラしやすい、じっとしていられない」は、単なる意志の力の問題と誤解されることがあります。科学的な文献も日常の経験も、**睡眠時間とリズムの安定性**が、覚醒と自己コントロールに使える帯域に大きく影響することを示しています。ポズナーの注意ネットワークの言葉でいえば、覚醒の層が不安定になると、定位は奪われやすくなり、実行制御も失敗しやすくなります（[注意システム](/ja/principles/attention-systems/) を参照）。

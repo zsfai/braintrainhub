@@ -14,6 +14,11 @@ relatedTools:
   - schulte
   - reaction
   - sudoku
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
 ---
 
 온라인 도구는 점수 기록이 쉽지만, 화면이 스크롤을 또 유혹하기도 합니다. 오프라인 연습은 **물리적 차단**을 제공합니다. 휴대폰을 다른 방에 두면 가변 보상의 근접 단서가 바로 약해집니다([보상 회로](/ko/principles/reward-loop-short-video/) 참고). 기술 반대가 아니라 고위험 시간대에 알고리즘 없는 채널로 바꾸는 것입니다.

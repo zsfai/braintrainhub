@@ -7,7 +7,7 @@ const data: Record<ContentKind | 'tools', Record<Locale, CollectionCopy>> = {
   principles: {
     zh: {
       title: '原理科普',
-      description: '用专业科普语言理解注意力、奖赏回路、认知负荷、工作记忆与节律——不做医疗承诺。',
+      description: '用专业科普语言理解注意力系统、短视频奖赏回路、认知负荷、工作记忆、神经可塑性与睡眠节律，并说明证据边界——不做医疗承诺。',
       lead: '理解机制，才能选对练习。以下文章只做认知与行为科普，帮助你建立正确心智模型。',
     },
     en: {
@@ -39,7 +39,7 @@ const data: Record<ContentKind | 'tools', Record<Locale, CollectionCopy>> = {
   methods: {
     zh: {
       title: '方法手段',
-      description: '环境设计、数字极简、离线练习、呼吸节奏与日程锚点——可立即执行的专注重建方法。',
+      description: '数字环境设计、数字极简、离线练习、呼吸节奏、注意力锚点与日程节律——今天就能执行的专注重建方法，并与在线训练工具和计划衔接。',
       lead: '方法强调可执行与可重复。先改环境与节奏，再叠加认知训练，阻力会小很多。',
     },
     en: {
@@ -71,7 +71,7 @@ const data: Record<ContentKind | 'tools', Record<Locale, CollectionCopy>> = {
   plans: {
     zh: {
       title: '训练计划',
-      description: '7 日重置、21 日专注重建与四周综合计划，把工具、方法与原理串成可执行路径。',
+      description: '7 日重置、21 日专注重建与四周综合计划：把在线训练工具、日常方法与科普原理串成每天可执行、可复盘的专注恢复路径。',
       lead: '选一个符合当前状态的计划开始。短而规律，胜过偶发猛练。',
     },
     en: {
@@ -103,7 +103,7 @@ const data: Record<ContentKind | 'tools', Record<Locale, CollectionCopy>> = {
   blog: {
     zh: {
       title: '博客',
-      description: '专注力与认知训练的随笔、习惯记录与玩家视角——补充原理与指南，不构成医疗建议。',
+      description: '专注力与认知训练的随笔、习惯记录与玩家视角：数独、N-Back 等日常练习的真实体验，补充原理与指南，不构成医疗建议。',
       lead: '偏经验与习惯的短文章，链回本站工具与指南；证据边界仍以原理科普与专业指南为准。',
     },
     en: {
@@ -112,7 +112,7 @@ const data: Record<ContentKind | 'tools', Record<Locale, CollectionCopy>> = {
       lead: 'Short, experience-led posts that link back to tools and guides.',
     },
     es: {
-      title: 'Blog',
+      title: 'Blog de concentración',
       description: 'Ensayos sobre concentración y entrenamiento cognitivo, hábitos y la mirada del jugador, como complemento a principios y guías. No es consejo médico.',
       lead: 'Textos breves centrados en la experiencia y los hábitos, con enlaces a las herramientas y guías del sitio; los límites de la evidencia los marcan los principios y las guías.',
     },

@@ -1,5 +1,5 @@
 ---
-title: "Упражнения на темп дыхания: вернуться в настоящий момент"
+title: "Темп дыхания: вернуться в настоящее"
 description: "Короткий счёт дыхания и удлинённый выдох создают паузу перед импульсивным скроллом: механизм, подходящие моменты, связь с таймером."
 h1: "Упражнения на темп дыхания"
 directAnswer: "Если перед тем, как открыть короткие видео, сделать паузу — 4 медленных дыхательных цикла или «вдох на 4, выдох на 6», — это часто разрывает автоматическую петлю. Это техника саморегуляции, а не дыхательная терапия и не медицинское вмешательство. Она выигрывает несколько секунд, чтобы в дело успел вступить исполнительный контроль."
@@ -12,6 +12,11 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Zaccaro, A., et al. (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience, 12, 353. https://doi.org/10.3389/fnhum.2018.00353"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 Импульсивный скролл обычно происходит за одну-две неосознанные секунды. Ценность дыхательного упражнения в том, что оно **вставляет паузу** и даёт исполнительному контролю шанс вступить в игру (см. [системы внимания](/ru/principles/attention-systems/)). В нём нет ничего мистического, и не нужно «очищать сознание от мыслей»; цель лишь в том, чтобы проделать брешь в автоматической цепочке «сигнал — действие».

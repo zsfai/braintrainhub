@@ -5,17 +5,27 @@ import { localePath, t } from '../i18n';
 import { SITE_URL } from '../utils/site';
 import type { ToolPageConfig, ToolSlug } from './tool-pages';
 
+/** BaseLayout appends ` · BrainTrainLab` (16 chars); keep the full <title> within 60. */
+const TOOL_TITLE_BUDGET = 44;
+
+const FREE_ONLINE: Record<Locale, string> = {
+  zh: '免费在线练习',
+  en: 'Free Online',
+  es: 'gratis online',
+  ja: '無料オンライン',
+  ko: '무료 온라인',
+  ru: 'онлайн бесплатно',
+};
+
 /** Browser tab / SERP title; page H1 stays `page.title`. */
-export function toolSeoTitle(slug: ToolSlug, page: ToolPageConfig, locale: Locale): string {
-  const suffix: Record<Locale, (p: ToolPageConfig) => string> = {
-    zh: (p) => `${p.title} · 免费在线${p.focus}练习`,
-    en: (p) => `${p.title} · Free Online ${p.focus} Training`,
-    es: (p) => `${p.title} · entrenamiento ${p.focus} gratis en línea`,
-    ja: (p) => `${p.title} · 無料オンライン${p.focus}トレーニング`,
-    ko: (p) => `${p.title} · 무료 온라인 ${p.focus} 훈련`,
-    ru: (p) => `${p.title} · бесплатная онлайн-тренировка (${p.focus})`,
-  };
-  return suffix[locale](page);
+export function toolSeoTitle(_slug: ToolSlug, page: ToolPageConfig, locale: Locale): string {
+  const candidates = [
+    `${page.title} · ${page.focus} · ${FREE_ONLINE[locale]}`,
+    `${page.title} · ${page.focus}`,
+    `${page.title} · ${FREE_ONLINE[locale]}`,
+    page.title,
+  ];
+  return candidates.find((c) => c.length <= TOOL_TITLE_BUDGET) ?? page.title;
 }
 
 function stepName(tip: string): string {

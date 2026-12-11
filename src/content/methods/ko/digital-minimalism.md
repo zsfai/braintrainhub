@@ -13,6 +13,10 @@ updated: "2026-11-08"
 relatedTools:
   - focus-timer
   - schulte
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive Load Theory. Springer. https://doi.org/10.1007/978-1-4419-8126-4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 미니멀리즘의 목표는 **대역폭**이지 금욕이 아닙니다. 필요한 것은 자동 재생을 줄이고 의도적으로 쓰는 것입니다. 죄책감만으로는 부하가 줄지 않고, 저가치 채널을 줄이고 열기 이유를 분명히 할 때만 작업기억 책상 공간이 비워집니다([인지 부하](/ko/principles/cognitive-load/) 참고).

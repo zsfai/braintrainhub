@@ -1,5 +1,5 @@
 ---
-title: "Reinicio de 7 días: frenar pérdidas y reconstruir"
+title: "Reinicio de 7 días para recuperar el foco"
 description: "Una semana para fijar el apagado de pantalla, aislar señales y entrenar a diario, si el scroll se te ha ido de las manos. Pasos, criterios y límites."
 h1: "Plan de reinicio de 7 días"
 directAnswer: "Días 1–2: cambiar el entorno y el apagado de pantalla; días 3–5: añadir 10 minutos diarios de entrenamiento con herramientas y una sesión de foco; días 6–7: revisar y fijar las anclas. El objetivo es frenar las pérdidas y crear un ciclo mínimo, no la perfección. No promete remodelar el cerebro en una semana ni tratar adicciones."
@@ -15,6 +15,12 @@ relatedTools:
   - focus-timer
   - schulte
   - reaction
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
 ---
 
 ## A quién va dirigido

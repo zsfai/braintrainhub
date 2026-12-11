@@ -12,6 +12,10 @@ related:
 updated: "2026-03-21"
 relatedTools:
   - focus-timer
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 刷短视频上头，并不神秘。行为科学里常见的 **习惯回路** 可以概括为：提示（cue）→ 惯常行为（routine）→ 奖赏（reward）。短视频把奖赏做成了**可变比率**：下一条可能平淡，也可能极有趣——不确定性本身就会提高重复概率。这更接近学习规律，而不是单纯的「自制力差」。

@@ -1,5 +1,5 @@
 ---
-title: "Memoria de trabajo: qué tan pequeño es tu escritorio"
+title: "Memoria de trabajo: tu escritorio mental"
 description: "El modelo de Baddeley explica retención breve, capacidad limitada e interferencia: qué entrena el N-Back y dónde están los límites de la transferencia."
 h1: "Fundamentos de la memoria de trabajo"
 directAnswer: "La memoria de trabajo se encarga de retener y procesar información durante un breve tiempo; su capacidad es limitada y se interrumpe con facilidad. El scroll de vídeos cortos vacía una y otra vez este «escritorio». El objetivo del entrenamiento no es ampliarlo sin límite, sino mejorar la eficiencia de actualización, reducir la ocupación irrelevante y aligerar la carga con herramientas externas. La evidencia de transferencia lejana de ejercicios como el N-Back dual debe interpretarse con prudencia."
@@ -13,6 +13,12 @@ updated: "2026-11-08"
 relatedTools:
   - n-back
   - stroop
+sources:
+  - "Baddeley, A. (2012). Working memory: Theories, models, and controversies. Annual Review of Psychology, 63, 1–29. https://doi.org/10.1146/annurev-psych-120710-100422"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. PNAS, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 Imagina la memoria de trabajo como un escritorio pequeño: tienes que colocar los materiales y procesarlos al mismo tiempo. Su capacidad es limitada y, en cuanto aumentan las interferencias, los materiales salen volando. El modelo de memoria de trabajo desarrollado por Alan Baddeley y otros investigadores separó de la vaga idea de «memoria» la retención y manipulación de información durante unos segundos o decenas de segundos, y la convirtió en uno de los conceptos centrales del debate sobre el entrenamiento cognitivo.

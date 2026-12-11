@@ -13,6 +13,12 @@ updated: "2026-03-21"
 relatedTools:
   - reaction
   - focus-timer
+sources:
+  - "Walker, M. P. (2009). The role of sleep in cognition and emotion. Annals of the New York Academy of Sciences, 1156, 168–197. https://doi.org/10.1111/j.1749-6632.2009.04416.x"
+  - "Rasch, B., & Born, J. (2013). About sleep’s role in memory. Physiological Reviews, 93(2), 681–766. https://doi.org/10.1152/physrev.00032.2012"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wittmann, M., Dinich, J., Merrow, M., & Roenneberg, T. (2006). Social jetlag: Misalignment of biological and social time. Chronobiology International, 23(1–2), 497–509. https://doi.org/10.1080/07420520500545979"
 ---
 
 日间的「反应慢、易烦躁、坐不住」，有时被误判为单纯意志力问题。科普文献与日常经验都指向：**睡眠时长与节律稳定性**会显著影响警觉与自我控制的可用带宽。在 Posner 注意网络语言里，警觉层不稳时，定向更易被捕获，执行控制也更易失败（见 [注意力系统](/principles/attention-systems/)）。

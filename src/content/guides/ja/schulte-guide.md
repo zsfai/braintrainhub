@@ -13,6 +13,12 @@ related:
 updated: "2026-03-21"
 relatedTools:
   - schulte
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Fan, J., McCandliss, B. D., Sommer, T., Raz, A., & Posner, M. I. (2002). Testing the efficiency and independence of attentional networks. Journal of Cognitive Neuroscience, 14(3), 340–347. https://doi.org/10.1162/089892902317361886"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
 ---
 
 [シュルテ表](/ja/tools/schulte/)は、当サイトの注意ツールの中で最も始めやすいものの一つです。ハードルが低くフィードバックが速い分、「目の動きが良くなる＝脳がアップグレードされる」と誤解されやすくもあります。このガイドでは、仕組み、練習方法、エビデンスの限界をはっきりさせ、ショート動画からの立て直しやディープワークへのつなげ方を示します。本格的なクラシック版の表は [schultetable.pro](https://schultetable.pro/) もご覧ください。

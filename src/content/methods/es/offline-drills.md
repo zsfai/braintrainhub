@@ -1,5 +1,5 @@
 ---
-title: "Ejercicios sin pantalla: papel, paseos y barrido visual"
+title: "Ejercicios de atención sin pantalla"
 description: "Tabla de Schulte en papel, paseos sin auriculares y barrido del entorno para cortar la recompensa de la pantalla antes de dormir o tras el scroll."
 h1: "Ejercicios sin pantalla"
 directAnswer: "Cuando la propia pantalla se convierte en la señal, pasar a una tabla de Schulte en papel, a un paseo sin auriculares o a ejercicios de barrido que observen los detalles del entorno corta la recompensa inmediata de «uno más» y, al mismo tiempo, mantiene la estructura del entrenamiento. Los ejercicios sin pantalla entrenan el corte y el orden de la orientación; no son una terapia médica de relajación."
@@ -13,6 +13,11 @@ updated: "2026-11-08"
 relatedTools:
   - schulte
   - reaction
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
 ---
 
 Las herramientas en línea facilitan registrar las puntuaciones, pero a veces la pantalla sigue invitando a deslizar. Los ejercicios sin pantalla ofrecen un **corte físico**: cuando dejas el móvil en otra habitación, la señal inmediata de la recompensa variable se debilita al instante (ver [circuito de recompensa](/es/principles/reward-loop-short-video/)). No se trata de oponerse a la tecnología, sino de cambiar a un canal sin algoritmo en las ventanas de alto riesgo.

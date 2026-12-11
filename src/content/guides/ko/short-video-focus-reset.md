@@ -15,6 +15,13 @@ relatedTools:
   - focus-timer
   - schulte
   - reaction
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
 ---
 
 숏폼을 닫은 직후 흔한 감각은 시간이 사라지고 신경이 날카롭고 한 번 더 넘기고 싶고 ‘일해야 한다’는 죄책입니다. 쉬운 실수 두 가지—**벌로 어려운 훈련**, **가짜 완충으로 한 편 더**—이 있습니다. 더 안정적인 방법은 메커니즘별로 나누는 것입니다. 당신은 잔여 고외재 부하+가변 보상 잔향+긴 목표로 돌아가지 않은 과제 세트에 있습니다([보상 회로](/ko/principles/reward-loop-short-video/), [인지 부하](/ko/principles/cognitive-load/), [주의 시스템](/ko/principles/attention-systems/)).

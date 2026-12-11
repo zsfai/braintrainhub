@@ -12,6 +12,10 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 숏폼에 빠져드는 것은 신비로운 일이 아닙니다. 행동과학에서 흔히 말하는 **습관 회로**는 단서(cue) → 일상 행동(routine) → 보상(reward)으로 요약할 수 있습니다. 숏폼은 보상을 **가변 비율**로 만들었습니다. 다음 영상은 밋밋할 수도 있고 아주 재미있을 수도 있습니다. 불확실성 자체가 반복 확률을 높입니다. 이것은 단순한 ‘자제력 부족’이라기보다 학습 법칙에 더 가깝습니다.

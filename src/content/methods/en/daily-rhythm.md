@@ -13,6 +13,11 @@ updated: "2026-11-08"
 relatedTools:
   - focus-timer
   - reaction
+sources:
+  - "Wittmann, M., Dinich, J., Merrow, M., & Roenneberg, T. (2006). Social jetlag: Misalignment of biological and social time. Chronobiology International, 23(1–2), 497–509. https://doi.org/10.1080/07420520500545979"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 Fragmented scrolling destroys not only time but also your **sense of time**. Once a day has been shredded into countless micro-slots, starting any long task becomes more expensive. The anchor method straightens the day out again with a small number of fixed events: you do not fill every minute with stronger willpower; you make the key points of the day predictable.

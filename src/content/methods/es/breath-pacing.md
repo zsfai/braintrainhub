@@ -1,5 +1,5 @@
 ---
-title: "Ritmo respiratorio: volver al presente con el ritmo"
+title: "Ritmo respiratorio para volver al presente"
 description: "Conteo breve y exhalación prolongada para crear una pausa antes del scroll impulsivo: mecanismo, momentos útiles, enlace con el temporizador y límites."
 h1: "Ritmo respiratorio"
 directAnswer: "Cuando estás a punto de abrir vídeos cortos, hacer una pausa con 4 respiraciones lentas o con «inhalar 4, exhalar 6» suele bastar para interrumpir el circuito automático. Es una técnica de autorregulación, no una terapia respiratoria ni una intervención médica. Lo que consigue son unos segundos para que entre en juego el control ejecutivo."
@@ -12,6 +12,11 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Zaccaro, A., et al. (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience, 12, 353. https://doi.org/10.3389/fnhum.2018.00353"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 El deslizamiento impulsivo suele ocurrir en uno o dos segundos inconscientes. El valor de la práctica respiratoria está en **insertar una pausa** que dé al control ejecutivo la oportunidad de intervenir (ver [sistemas de atención](/es/principles/attention-systems/)). No tiene nada de místico ni exige «dejar la mente en blanco»; el objetivo es simplemente abrir una brecha en la cadena automática señal–conducta.

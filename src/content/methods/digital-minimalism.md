@@ -13,6 +13,10 @@ updated: "2026-03-21"
 relatedTools:
   - focus-timer
   - schulte
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive Load Theory. Springer. https://doi.org/10.1007/978-1-4419-8126-4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 极简的目标是**带宽**，不是苦行。你需要的是更少自动播放，更多有意图的使用。罪疚感本身不减负；减少低价值通道、澄清打开意图，才会真正给工作记忆腾出书桌（见 [认知负荷](/principles/cognitive-load/)）。

@@ -13,6 +13,11 @@ updated: "2026-03-21"
 relatedTools:
   - focus-timer
   - stroop
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 进入深工最贵的是**前 2 分钟**。短视频恰好擅长偷走这两分钟：可变奖赏把「先看一条」包装成低成本，实际上常吃掉整个启动窗口（见 [奖赏回路](/principles/reward-loop-short-video/)）。注意力锚点用固定短序列，把启动从「靠感觉」变成「靠程序」。

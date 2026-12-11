@@ -1,5 +1,5 @@
 ---
-title: "Основы нейропластичности: как практика меняет навык"
+title: "Нейропластичность: как практика меняет навык"
 description: "Опыт-зависимая пластичность, условия эффективной практики и границы переноса — без преувеличений вроде «перепрошивки мозга»."
 h1: "Нейропластичность: практика меняет навык"
 directAnswer: "Нейропластичность — способность нервной системы перестраивать связи и функции под влиянием опыта. Для повседневной тренировки практичнее такое понимание: повторение, обратная связь и закрепление во сне повышают владение конкретным навыком; это не «новый мозг за несколько дней» и не медицинское обещание. Перенос в основном происходит в общих компонентах."
@@ -14,6 +14,13 @@ relatedTools:
   - schulte
   - n-back
   - stroop
+sources:
+  - "Draganski, B., et al. (2004). Neuroplasticity: Changes in grey matter induced by training. Nature, 427, 311–312. https://doi.org/10.1038/427311a"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. PNAS, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Rasch, B., & Born, J. (2013). About sleep’s role in memory. Physiological Reviews, 93(2), 681–766. https://doi.org/10.1152/physrev.00032.2012"
 ---
 
 «Перепрошивка мозга» часто встречается в рекламных текстах и легко порождает ожидание чуда. В научно-популярном смысле надёжнее сказать так: **опыт меняет эффективность использования конкретных нейронных контуров**. Когда вы учитесь играть на фортепиано, осваиваете язык или тренируете зрительный обзор, совершенствуется соответствующий навык, а не абстрактный «апгрейд IQ». Пластичность — это биологическая основа, благодаря которой возможно обучение, а не чек, который можно обналичить когда угодно.

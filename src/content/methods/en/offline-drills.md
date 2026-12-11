@@ -1,5 +1,5 @@
 ---
-title: "Offline Drills: Paper, Walking, and Screen-Free Scanning"
+title: "Offline Drills: Screen-Free Focus Practice"
 description: "Paper Schulte, headphone-free walks, and room scanning cut the screen's near-term reward: a buffer for bedtime and post-scroll, with transfer limits."
 h1: "Offline Drills"
 directAnswer: "When the screen itself has become the cue, switching to paper Schulte, a headphone-free walk outdoors, or a scanning exercise that notices details in your surroundings can cut the near-term reward of “just one more,” while keeping a training structure. Offline drills train cutting off and orderly orienting; they are not a medical relaxation therapy."
@@ -14,6 +14,11 @@ relatedTools:
   - schulte
   - reaction
   - sudoku
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
 ---
 
 Online tools make it easy to log scores, but sometimes the screen keeps tempting you to scroll. Offline drills provide a **physical cutoff**: when you leave your phone in another room, the near-term cues of variable reward weaken immediately (see [The Reward Loop](/en/principles/reward-loop-short-video/)). This is not opposition to technology; it is switching to an algorithm-free channel during high-risk windows.

@@ -13,6 +13,13 @@ related:
 updated: "2026-03-21"
 relatedTools:
   - n-back
+sources:
+  - "Baddeley, A. (2012). Working memory: Theories, models, and controversies. Annual Review of Psychology, 63, 1–29. https://doi.org/10.1146/annurev-psych-120710-100422"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. PNAS, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Kane, M. J., & Engle, R. W. (2002). The role of prefrontal cortex in working-memory capacity, executive attention, and general fluid intelligence. Psychonomic Bulletin & Review, 9(4), 637–671. https://doi.org/10.3758/BF03196323"
 ---
 
 [Онлайн-тренажёр N-Back](/ru/tools/n-back/) — один из ключевых инструментов сайта для рабочей памяти. Он происходит из лабораторной парадигмы когнитивной психологии и адаптирован для повторяемой самостоятельной тренировки. Это руководство поможет использовать его с толком — извлекая целевую пользу и не попадая в нарративы вроде «Dual N-Back лечит всё».

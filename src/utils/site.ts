@@ -151,7 +151,12 @@ export function articleSchema(opts: {
         }
       : {}),
     ...(opts.sources?.length
-      ? { citation: opts.sources.map((s) => ({ '@type': 'CreativeWork', name: s })) }
+      ? {
+          citation: opts.sources.map((s) => {
+            const url = s.match(/https?:\/\/\S+/)?.[0];
+            return { '@type': 'CreativeWork', name: s, ...(url ? { url } : {}) };
+          }),
+        }
       : {}),
     datePublished: published,
     dateModified: modified,

@@ -1,5 +1,5 @@
 ---
-title: "¿Sirve el entrenamiento cognitivo? Evidencia y expectativas"
+title: "¿Funciona el entrenamiento cognitivo?"
 description: "Evidencia clave de Owen 2010, el dual N-Back de Jaeggi y los metaanálisis de Melby-Lervåg; transferencia cercana frente a lejana y usos prácticos."
 h1: "¿Funciona el entrenamiento cognitivo?"
 directAnswer: "El entrenamiento cognitivo suele mejorar el rendimiento en las tareas practicadas (la transferencia cercana es relativamente fiable). La transferencia lejana a la inteligencia general, las notas escolares o las habilidades vitales amplias es, en conjunto, débil y discutida. Lo útil es tratar el entrenamiento como práctica de componentes y estructura de arranque, y vincularlo a trabajo real y a rediseñar el entorno, no esperar «juegos que te hacen más listo»."
@@ -20,6 +20,16 @@ relatedTools:
   - nerdle
   - stroop
   - focus-timer
+sources:
+  - "2013: un metaanálisis sobre si el entrenamiento de la memoria de trabajo «funciona», prudente en general respecto a la transferencia lejana. https://doi.org/10.1037/a0028228"
+  - "2016: argumentó además que la evidencia de mejoras en inteligencia y otras medidas de transferencia lejana es insuficiente. https://doi.org/10.1177/1745691616635612"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. PNAS, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Baddeley, A. (2012). Working memory: Theories, models, and controversies. Annual Review of Psychology, 63, 1–29. https://doi.org/10.1146/annurev-psych-120710-100422"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
 ---
 
 «Juegue a juegos mentales cada día y será más inteligente» es marketing. «Totalmente inútil, una pérdida de tiempo» también es demasiado tajante. Lo más cercano a la literatura es esto: **el entrenamiento funciona, pero el alcance de lo que cambia suele ser más estrecho de lo que prometen los anuncios**. Esta guía se apoya en estudios de referencia públicos y verificables para que usted fije expectativas realistas y coloque la práctica de BrainTrainLab donde de verdad ayuda.

@@ -1,5 +1,5 @@
 ---
-title: "Sudoku: qué entrena, evidencia y cómo practicar"
+title: "Sudoku: qué entrena y cómo practicar"
 description: "El Sudoku entrena el razonamiento con restricciones y la memoria de trabajo: versión ligera, límites de la evidencia y cuándo pasar a SudokuX."
 h1: "Guía de Sudoku"
 directAnswer: "El Sudoku le pide colocar los dígitos del 1 al 9 de modo que cada fila, columna y caja de 3×3 contenga cada dígito una sola vez; practica sobre todo el razonamiento con restricciones y el mantenimiento en la memoria de trabajo. Este sitio ofrece práctica ligera en fácil/medio/difícil con puntuaciones locales; las valoraciones por técnica, las pistas del entrenador y el Killer Sudoku están en SudokuX (sudokux.pro). La transferencia cercana (razonamiento más estable en el tablero) es razonable; no espere ganancias de CI solo con el Sudoku."

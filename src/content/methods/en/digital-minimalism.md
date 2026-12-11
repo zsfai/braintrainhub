@@ -1,5 +1,5 @@
 ---
-title: "Digital Minimalism: Fewer Channels, Not More Guilt"
+title: "Digital Minimalism: Fewer Channels"
 description: "Cut information noise with channel management and intent checks: separate tool apps from feed apps, then link to environment design and reset plans."
 h1: "Digital Minimalism"
 directAnswer: "Digital minimalism is not quitting the internet; it is cutting low-value channels and making your intent for use explicit. Keep tools for creating and staying in touch, and shrink infinite feeds. Once a week, review “which apps are making choices for me.” Minimalism manages channels and intent; it does not replace sleep or professional help."
@@ -13,6 +13,10 @@ updated: "2026-11-08"
 relatedTools:
   - focus-timer
   - schulte
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive Load Theory. Springer. https://doi.org/10.1007/978-1-4419-8126-4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 The goal of minimalism is **bandwidth**, not austerity. What you need is less autoplay and more intentional use. Guilt by itself lightens no load; only reducing low-value channels and clarifying why you open things will actually clear desk space for working memory (see [Cognitive Load](/en/principles/cognitive-load/)).

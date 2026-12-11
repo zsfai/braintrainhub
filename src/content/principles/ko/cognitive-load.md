@@ -13,6 +13,13 @@ updated: "2026-11-08"
 relatedTools:
   - n-back
   - schulte
+sources:
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive Load Theory. Springer. https://doi.org/10.1007/978-1-4419-8126-4"
+  - "Baddeley, A. (2012). Working memory: Theories, models, and controversies. Annual Review of Psychology, 63, 1–29. https://doi.org/10.1146/annurev-psych-120710-100422"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. Proceedings of the National Academy of Sciences, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 작업기억은 아주 작은 책상과 같습니다. 동시에 펼쳐 놓은 자료가 많을수록 실제로 처리할 수 있는 양은 줄어듭니다. John Sweller 등이 발전시킨 **인지 부하 이론(Cognitive Load Theory)**은 부하를 흔히 세 가지로 나누어 ‘왜 정보가 많을수록 오히려 더 느리게 배우고 더 못하게 되는가’를 설명합니다.

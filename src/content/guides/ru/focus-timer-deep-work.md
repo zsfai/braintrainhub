@@ -13,6 +13,13 @@ related:
 updated: "2026-03-21"
 relatedTools:
   - focus-timer
+sources:
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
 ---
 
 [Таймер фокус-сессии](/ru/tools/focus-timer/) — это связующее звено сайта между «маленькими когнитивными инструментами» и «реальным результатом». Без него таблица Шульте и N-Back застревают на уровне игры в баллы; если же есть только таймер, а среда не перестроена, он превращается в тревожный обратный отсчёт. В этом руководстве — устройство сессии, её порядок относительно тренировок и то, что считать разумным прогрессом.

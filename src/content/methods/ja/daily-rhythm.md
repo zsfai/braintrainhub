@@ -13,6 +13,11 @@ updated: "2026-11-08"
 relatedTools:
   - focus-timer
   - reaction
+sources:
+  - "Wittmann, M., Dinich, J., Merrow, M., & Roenneberg, T. (2006). Social jetlag: Misalignment of biological and social time. Chronobiology International, 23(1–2), 497–509. https://doi.org/10.1080/07420520500545979"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 細切れのスクロールが壊すのは時間だけではなく、**時間の感覚**もです。一日が無数の小さな時間帯に引き裂かれると、どんな長いタスクも始めるコストが高くなります。アンカー法は、少数の決まった出来事によって一日をもう一度まっすぐに伸ばします。より強い意志の力で一分一秒を埋めるのではなく、重要な節目を予測できるようにするのです。

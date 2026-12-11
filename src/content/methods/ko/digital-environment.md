@@ -12,6 +12,10 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 집중은 ‘방법을 몰라서’ 지는 경우보다 **손만 뻗으면 닿는 방해** 때문에 지는 경우가 훨씬 많습니다. 환경 설계의 목표는 딴짓에는 한 단계를 더하고, 해야 할 일에서는 한 단계를 덜어 내는 것입니다. 이는 습관 회로의 ‘단서’ 단계에 직접 작용하며([보상 회로 해설](/ko/principles/reward-loop-short-video/) 참고), 인지 게임을 더 하는 것보다 효율적인 경우가 많습니다.

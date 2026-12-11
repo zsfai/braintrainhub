@@ -1,5 +1,5 @@
 ---
-title: "Anclas de atención: un ritual de arranque de tarea única"
+title: "Anclas de atención: ritual de tarea única"
 description: "Un ritual de arranque de 2 minutos para reducir la fricción del trabajo profundo frente al «primero un vistazo»: mecanismo, recaídas y herramientas."
 h1: "Anclas de atención"
 directAnswer: "Un ritual de arranque convierte «empezar» en una secuencia breve y repetible: despejar el escritorio, activar el temporizador, escribir lo único que vas a hacer y empezar. Cuanto más corto es el ritual, más estable resulta y mejor resiste el cebo de «primero echo un vistazo». Las anclas entrenan el arranque; no prometen una mejora del cociente intelectual por transferencia lejana."
@@ -13,6 +13,11 @@ updated: "2026-11-08"
 relatedTools:
   - focus-timer
   - stroop
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 Lo más caro de entrar en el trabajo profundo son **los primeros 2 minutos**. Y los vídeos cortos son justamente expertos en robártelos: la recompensa variable presenta «ver uno primero» como algo de bajo coste, pero en la práctica suele devorar toda la ventana de arranque (ver [circuito de recompensa](/es/principles/reward-loop-short-video/)). Las anclas de atención usan una secuencia breve y fija para que el arranque deje de depender de «cómo me sienta» y pase a depender de un procedimiento.

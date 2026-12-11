@@ -14,6 +14,13 @@ relatedTools:
   - schulte
   - n-back
   - stroop
+sources:
+  - "Draganski, B., et al. (2004). Neuroplasticity: Changes in grey matter induced by training. Nature, 427, 311–312. https://doi.org/10.1038/427311a"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. PNAS, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Rasch, B., & Born, J. (2013). About sleep’s role in memory. Physiological Reviews, 93(2), 681–766. https://doi.org/10.1152/physrev.00032.2012"
 ---
 
 “Rewire your brain” is common in marketing and invites miracle expectations. A steadier science-facing line: **experience changes how efficiently specific circuits are used**. Piano, language, or scan practice makes those skills smoother—not a blanket “IQ upgrade.” Plasticity is the biological background that makes learning possible—not a blank check you can cash at will.

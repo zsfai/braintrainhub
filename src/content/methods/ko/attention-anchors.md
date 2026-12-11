@@ -13,6 +13,11 @@ updated: "2026-11-08"
 relatedTools:
   - focus-timer
   - stroop
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 딥워크에 들어갈 때 가장 비싼 구간은 **처음 2분**입니다. 숏폼은 바로 이 2분을 훔치는 데 능숙합니다. 가변 보상은 ‘한 개만 먼저 보기’를 저렴한 선택처럼 포장하지만, 실제로는 시작 창 전체를 삼켜 버리는 경우가 많습니다([보상 회로](/ko/principles/reward-loop-short-video/) 참고). 주의 닻은 고정된 짧은 순서로 시작을 ‘기분에 기대는 일’에서 ‘절차에 기대는 일’로 바꿉니다.

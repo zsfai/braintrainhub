@@ -14,6 +14,12 @@ relatedTools:
   - schulte
   - stroop
   - reaction
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Fan, J., McCandliss, B. D., Sommer, T., Raz, A., & Posner, M. I. (2002). Testing the efficiency and independence of attentional networks. Journal of Cognitive Neuroscience, 14(3), 340–347. https://doi.org/10.1162/089892902317361886"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
 ---
 
 注意力を「使えば減っていく電池」のように考える人は少なくありません。より実態に近いのは、**複数のサブシステムが協調して働いている**という見方です。ショート動画を見たあとに「元の作業に戻れない」と感じるのは、たいてい全体の電池が切れたからではなく、特定の種類の制御コストが繰り返し押し上げられたからです。この点を理解してこそ、やみくもに「練習量を増やす」のではなく、適切な練習を選べるようになります。

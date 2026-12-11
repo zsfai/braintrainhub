@@ -1,5 +1,5 @@
 ---
-title: "Carga cognitiva: por qué más información te frena"
+title: "Carga cognitiva: más información, más lento"
 description: "Carga intrínseca, extrínseca y pertinente según Sweller: cómo los vídeos cortos elevan la extrínseca y cómo combinar descarga, práctica y tareas reales."
 h1: "Carga cognitiva: más información, ritmo más lento"
 directAnswer: "La capacidad de la memoria de trabajo es limitada. Los vídeos cortos meten muchísimos cambios irrelevantes en ventanas muy breves, elevan la carga extrínseca y dejan menos espacio para el procesamiento relacionado con el objetivo. La estrategia para aligerar es: reducir estímulos irrelevantes, trocear las tareas y apoyarse en registros externos para no apilar cosas en la mente. El entrenamiento puede ayudarte a notar tus límites, pero no compensa un entorno de interferencia alta y constante."
@@ -13,6 +13,13 @@ updated: "2026-11-08"
 relatedTools:
   - n-back
   - schulte
+sources:
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive Load Theory. Springer. https://doi.org/10.1007/978-1-4419-8126-4"
+  - "Baddeley, A. (2012). Working memory: Theories, models, and controversies. Annual Review of Psychology, 63, 1–29. https://doi.org/10.1146/annurev-psych-120710-100422"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. Proceedings of the National Academy of Sciences, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 La memoria de trabajo es como un escritorio muy pequeño: cuantos más materiales extiendes a la vez, menos puedes procesar de verdad. La **teoría de la carga cognitiva (Cognitive Load Theory)**, desarrollada por John Sweller y otros investigadores, suele dividir la carga en tres tipos, lo que ayuda a explicar «por qué con más información se aprende más despacio y se rinde peor».

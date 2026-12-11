@@ -1,5 +1,5 @@
 ---
-title: "Nerdle (rompecabezas de ecuaciones)"
+title: "Nerdle (puzle de ecuaciones)"
 description: "Definición de Nerdle, sus reglas y pistas de color, qué componentes cognitivos entrena, límites de la evidencia y el reparto entre este sitio y nerdle.pro."
 h1: "Nerdle"
 directAnswer: "Nerdle es el Wordle de los números: adivine una ecuación oculta de 8 caracteres en 6 intentos, con pistas tras cada intento en verde (posición correcta), morado (posición equivocada) y gris (no está en la ecuación). Entrena sobre todo el cálculo mental, la comprobación de hipótesis y el mantenimiento en la memoria de trabajo; no garantiza una transferencia lejana a las notas de matemáticas ni al CI. La práctica ligera está en este sitio; los retos diarios y más tableros, en nerdle.pro."

@@ -12,6 +12,10 @@ related:
 updated: "2026-03-21"
 relatedTools:
   - focus-timer
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 专注很少输给「不懂方法」，更常输给**触手可及的干扰**。环境设计的目标：让分心多一步，让正事少一步。它直接作用于习惯回路里的「提示」环节（见 [奖赏回路科普](/principles/reward-loop-short-video/)），往往比单纯加练认知游戏更划算。

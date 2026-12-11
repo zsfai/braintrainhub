@@ -12,6 +12,11 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Zaccaro, A., et al. (2018). How breath-control can change your life: A systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience, 12, 353. https://doi.org/10.3389/fnhum.2018.00353"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 衝動的なスワイプは、たいてい無意識の一、二秒のうちに起こります。呼吸の練習の価値は、**一時停止を差し込む**ことにあり、実行制御が出番を迎えるチャンスをつくることです（[注意システム](/ja/principles/attention-systems/) を参照）。神秘的なものではなく、「頭を空っぽにする」必要もありません。目標はただ、自動化した手がかり→行動の連鎖に切れ目を入れることだけです。

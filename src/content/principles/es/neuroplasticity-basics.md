@@ -1,5 +1,5 @@
 ---
-title: "Neuroplasticidad: cómo la práctica cambia tu destreza"
+title: "Neuroplasticidad: cómo cambia la práctica"
 description: "Plasticidad dependiente de la experiencia, condiciones de práctica y límites de la transferencia, sin el bombo de «reprogramar el cerebro»."
 h1: "Neuroplasticidad: la práctica cambia la destreza"
 directAnswer: "La neuroplasticidad es la capacidad del sistema nervioso de ajustar sus conexiones y funciones con la experiencia. Para el entrenamiento cotidiano, la lectura más práctica es esta: la repetición, la retroalimentación y la consolidación durante el sueño aumentan la destreza en habilidades concretas; no se trata de «cambiar de cerebro en unos días» ni de una promesa médica. La transferencia se produce sobre todo en los componentes compartidos."
@@ -14,6 +14,13 @@ relatedTools:
   - schulte
   - n-back
   - stroop
+sources:
+  - "Draganski, B., et al. (2004). Neuroplasticity: Changes in grey matter induced by training. Nature, 427, 311–312. https://doi.org/10.1038/427311a"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. PNAS, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Rasch, B., & Born, J. (2013). About sleep’s role in memory. Physiological Reviews, 93(2), 681–766. https://doi.org/10.1152/physrev.00032.2012"
 ---
 
 «Reprogramar el cerebro» es una expresión muy habitual en los textos publicitarios y alimenta expectativas de milagro. En divulgación, una formulación más sólida es: **la experiencia cambia la eficiencia con la que se usan circuitos concretos**. Si practicas piano, aprendes un idioma o entrenas el barrido visual, lo que gana soltura son las habilidades relacionadas, no una vaga «mejora del cociente intelectual». La plasticidad es el trasfondo biológico que hace posible el aprendizaje, no un cheque que puedas cobrar a voluntad.

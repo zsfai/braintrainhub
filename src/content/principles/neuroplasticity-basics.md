@@ -14,6 +14,13 @@ relatedTools:
   - schulte
   - n-back
   - stroop
+sources:
+  - "Draganski, B., et al. (2004). Neuroplasticity: Changes in grey matter induced by training. Nature, 427, 311–312. https://doi.org/10.1038/427311a"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. PNAS, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Rasch, B., & Born, J. (2013). About sleep’s role in memory. Physiological Reviews, 93(2), 681–766. https://doi.org/10.1152/physrev.00032.2012"
 ---
 
 「重塑大脑」在营销文案里很常见，容易让人期待奇迹。科普层面更稳妥的说法是：**经验会改变特定回路的使用效率**。你练钢琴、学语言、练扫视，变熟练的是相关技能，不是笼统的「智商升级」。可塑性是学习得以发生的生物学背景，不是一张可以随意兑现的支票。

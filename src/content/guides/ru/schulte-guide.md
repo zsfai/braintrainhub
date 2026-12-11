@@ -1,5 +1,5 @@
 ---
-title: "Таблица Шульте: что тренирует, данные и как практиковать"
+title: "Таблица Шульте: данные и практика"
 description: "Таблица Шульте тренирует зрительный поиск и ориентировку. Как избежать хаотичного сканирования, где границы данных и как сочетать онлайн и офлайн."
 h1: "Руководство по таблице Шульте"
 directAnswer: "В таблице Шульте нужно по порядку находить числа или символы внутри матрицы: так отрабатываются упорядоченный зрительный поиск и ориентировка внимания при подавлении привычки «смотреть всюду сразу». Это может повысить скорость и стабильность стратегии в самой задаче; приравнивать рост баллов к скачку общего IQ или обучаемости недостаточно обоснованно. Предпочитайте короткие сессии, стратегию вместо панической скорости и сразу после тренировки переходите к реальным задачам поиска или чтения."
@@ -13,6 +13,12 @@ related:
 updated: "2026-03-21"
 relatedTools:
   - schulte
+sources:
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Fan, J., McCandliss, B. D., Sommer, T., Raz, A., & Posner, M. I. (2002). Testing the efficiency and independence of attentional networks. Journal of Cognitive Neuroscience, 14(3), 340–347. https://doi.org/10.1162/089892902317361886"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
 ---
 
 [Таблица Шульте](/ru/tools/schulte/) — один из самых простых для начала инструментов внимания на сайте. Низкий порог входа и быстрая обратная связь легко приводят к ошибочному прочтению: «зорче глаза — значит, прокачан мозг». Это руководство проясняет механизм, практику и границы доказательств — и показывает, как связать таблицу с восстановлением после коротких видео и с глубокой работой. Более полную классическую сетку см. также на [schultetable.pro](https://schultetable.pro/).

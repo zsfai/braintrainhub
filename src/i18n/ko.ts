@@ -58,6 +58,7 @@ export const ko: UiDict = {
   sourcesLabel: '출처 기준',
   contactLabel: '연락',
   readingTime: (n) => `약 ${n}분 읽기`,
+  glossaryTermTitle: (term) => `${term} 뜻과 정의`,
   toolHowTo: '도구 사용법',
   toolPrinciple: '원리',
   toolMethod: '방법',

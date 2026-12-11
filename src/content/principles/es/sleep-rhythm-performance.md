@@ -1,5 +1,5 @@
 ---
-title: "Ritmo de sueño y rendimiento diurno: divulgación"
+title: "Ritmo de sueño y rendimiento diurno"
 description: "Cómo el ritmo circadiano y el sueño afectan a la alerta y al control ejecutivo, y cómo los vídeos invaden la hora de dormir. No es consejo médico."
 h1: "Ritmo de sueño y rendimiento diurno"
 directAnswer: "La falta de sueño y el desajuste del ritmo reducen la estabilidad de la alerta y hacen que el control ejecutivo falle con más facilidad. Los vídeos cortos suelen ocupar la ventana previa al sueño y retrasan la hora de dormir. El primer paso para recuperar el rendimiento suele ser fijar la hora de levantarse y la de apagar la pantalla, no entrenar tareas cognitivas más difíciles. El entrenamiento debe situarse en las ventanas de lucidez y respetar el sueño que necesita la consolidación."
@@ -13,6 +13,12 @@ updated: "2026-11-08"
 relatedTools:
   - reaction
   - focus-timer
+sources:
+  - "Walker, M. P. (2009). The role of sleep in cognition and emotion. Annals of the New York Academy of Sciences, 1156, 168–197. https://doi.org/10.1111/j.1749-6632.2009.04416.x"
+  - "Rasch, B., & Born, J. (2013). About sleep’s role in memory. Physiological Reviews, 93(2), 681–766. https://doi.org/10.1152/physrev.00032.2012"
+  - "Lim, J., & Dinges, D. F. (2010). A meta-analysis of the impact of short-term sleep deprivation on cognitive variables. Psychological Bulletin, 136(3), 375–389. https://doi.org/10.1037/a0018883"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
+  - "Wittmann, M., Dinich, J., Merrow, M., & Roenneberg, T. (2006). Social jetlag: Misalignment of biological and social time. Chronobiology International, 23(1–2), 497–509. https://doi.org/10.1080/07420520500545979"
 ---
 
 La «lentitud de reacción, irritabilidad e inquietud» durante el día a veces se interpreta erróneamente como un simple problema de fuerza de voluntad. Tanto la literatura divulgativa como la experiencia cotidiana apuntan a que **la duración del sueño y la estabilidad del ritmo** influyen de forma notable en el ancho de banda disponible para la alerta y el autocontrol. En el lenguaje de las redes atencionales de Posner, cuando la capa de alerta es inestable, la orientación se deja capturar con más facilidad y el control ejecutivo también falla con más facilidad (ver [sistemas de atención](/es/principles/attention-systems/)).

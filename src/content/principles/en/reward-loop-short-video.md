@@ -12,6 +12,10 @@ related:
 updated: "2026-03-21"
 relatedTools:
   - focus-timer
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 Getting hooked on short video is not mysterious. A common **habit loop** in behavioral science is: cue → routine → reward. Short video makes reward **variable-ratio**: the next item may be dull or thrilling—uncertainty itself raises repeat probability. That is closer to learning regularities than simple “weak willpower.”

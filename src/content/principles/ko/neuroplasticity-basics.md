@@ -14,6 +14,13 @@ relatedTools:
   - schulte
   - n-back
   - stroop
+sources:
+  - "Draganski, B., et al. (2004). Neuroplasticity: Changes in grey matter induced by training. Nature, 427, 311–312. https://doi.org/10.1038/427311a"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Jaeggi, S. M., Buschkuehl, M., Jonides, J., & Perrig, W. J. (2008). Improving fluid intelligence with training on working memory. PNAS, 105(19), 6829–6833. https://doi.org/10.1073/pnas.0801268105"
+  - "Melby-Lervåg, M., & Hulme, C. (2013). Is working memory training effective? A meta-analytic review. Developmental Psychology, 49(2), 270–291. https://doi.org/10.1037/a0028228"
+  - "Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training does not improve performance on measures of intelligence or other measures of “far transfer”. Perspectives on Psychological Science, 11(4), 512–543. https://doi.org/10.1177/1745691616635612"
+  - "Rasch, B., & Born, J. (2013). About sleep’s role in memory. Physiological Reviews, 93(2), 681–766. https://doi.org/10.1152/physrev.00032.2012"
 ---
 
 ‘뇌 재구성’은 마케팅 문구에서 흔히 볼 수 있는 표현이라 기적을 기대하게 만들기 쉽습니다. 교양 해설 수준에서 더 안전한 표현은 **경험이 특정 회로의 사용 효율을 바꾼다**는 것입니다. 피아노를 치고, 언어를 배우고, 훑어보기를 연습하면 숙련되는 것은 관련 기술이지 막연한 ‘IQ 업그레이드’가 아닙니다. 가소성은 학습이 일어날 수 있게 하는 생물학적 배경이지, 마음대로 현금화할 수 있는 수표가 아닙니다.

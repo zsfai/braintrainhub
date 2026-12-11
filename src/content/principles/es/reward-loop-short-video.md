@@ -1,5 +1,5 @@
 ---
-title: "El bucle del scroll: recompensa variable y hábitos"
+title: "El bucle del scroll y la recompensa variable"
 description: "Por qué enganchan los vídeos cortos: circuito de hábito, refuerzo variable, puntos para cortar el ciclo y papel del entorno. No trata adicciones."
 h1: "El bucle del scroll: recompensa variable"
 directAnswer: "Los vídeos cortos suelen funcionar con un circuito «señal–conducta–recompensa variable»: no sabes si el siguiente será bueno, y esa incertidumbre refuerza que sigas deslizando. Una vez entiendes el circuito, puedes romper el ciclo automático con diseño del entorno y recompensas alternativas, en lugar de aguantar a pura fuerza de voluntad. El entrenamiento cognitivo no «quita el hábito», pero aporta estructura a la pausa y al arranque del trabajo profundo."
@@ -12,6 +12,10 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 Engancharse a los vídeos cortos no tiene nada de misterioso. El **circuito de hábito** que describe a menudo la ciencia del comportamiento puede resumirse así: señal (cue) → conducta habitual (routine) → recompensa (reward). Los vídeos cortos convierten la recompensa en una de **razón variable**: el siguiente vídeo puede ser anodino o divertidísimo, y la propia incertidumbre aumenta la probabilidad de repetir. Esto se parece más a una regularidad del aprendizaje que a una simple «falta de autocontrol».

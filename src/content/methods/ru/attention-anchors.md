@@ -13,6 +13,11 @@ updated: "2026-11-08"
 relatedTools:
   - focus-timer
   - stroop
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Owen, A. M., et al. (2010). Putting brain training to the test. Nature, 465, 775–778. https://doi.org/10.1038/nature09042"
 ---
 
 Самое дорогое при входе в глубокую работу — **первые 2 минуты**. Короткие видео как раз мастерски крадут эти две минуты: переменное вознаграждение упаковывает «сначала посмотрю один ролик» как дешёвый выбор, хотя на деле он часто съедает всё окно запуска (см. [цикл вознаграждения](/ru/principles/reward-loop-short-video/)). Якоря внимания с помощью фиксированной короткой последовательности превращают запуск из действия «по настроению» в действие «по программе».

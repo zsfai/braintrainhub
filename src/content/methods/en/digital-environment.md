@@ -1,5 +1,5 @@
 ---
-title: "Digital Environment Design: Make Focus the Default"
+title: "Digital Environment Design for Focus"
 description: "Redesign defaults across home screen, notifications, and physical layout to make short video harder to launch, then link it to focus sessions and plans."
 h1: "Digital Environment Design"
 directAnswer: "Willpower is unstable; environment is relatively stable. Moving high-temptation entry points farther away and training and work entry points closer can markedly reduce the odds of “scrolling again without noticing.” Change the defaults first, then talk about harder training. Environment design changes cue structure and makes no medical claims."
@@ -12,6 +12,10 @@ related:
 updated: "2026-11-08"
 relatedTools:
   - focus-timer
+sources:
+  - "Wood, W., & Rünger, D. (2016). Psychology of habit. Annual Review of Psychology, 67, 289–314. https://doi.org/10.1146/annurev-psych-122414-033417"
+  - "Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257–285. https://doi.org/10.1207/s15516709cog1202_4"
+  - "Posner, M. I., & Petersen, S. E. (1990). The attention system of the human brain. Annual Review of Neuroscience, 13, 25–42. https://doi.org/10.1146/annurev.ne.13.030190.000325"
 ---
 
 Focus rarely loses to “not knowing the method”; it far more often loses to **distractions within arm’s reach**. The goal of environment design: make distraction one step farther away and real work one step closer. It acts directly on the “cue” stage of the habit loop (see the [Reward Loop primer](/en/principles/reward-loop-short-video/)), and is often a better deal than simply training more with cognitive games.
